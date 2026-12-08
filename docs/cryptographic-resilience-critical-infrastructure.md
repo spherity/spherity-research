@@ -67,12 +67,6 @@ associated_media:
     cover_image: /assets/cryptographic-resilience/v1.0/carousel-no-longer-a-drill-cover.jpg
     cover_image_alt: "First slide of the carousel This is no longer a drill, a guidebook to secure the trust stack."
     publisher: Spherity GmbH
-  - name: "Case study: Fault Lines, Deep Dive 01, BN254 (19 slides, December 2026)"
-    url: /Spherity-Research-Case-Study-BN254-Tornado-Cash-CBOM-to-PQC-Migration-2026-12.pdf
-    description: "Educational case study of the BN254 pairing curve: its cryptographic bill of materials, where it could be weak and what to do."
-    cover_image: /assets/cryptographic-resilience/v1.0/case-study-bn254-cover.jpg
-    cover_image_alt: First slide of the case study Fault Lines, Deep Dive 01, on the BN254 curve.
-    publisher: Spherity GmbH
 research_works:
   - id: https://spherity.github.io/spherity-research/cryptographic-resilience-critical-infrastructure.html#management-summary
     schema_type: Report
@@ -203,7 +197,7 @@ figure_objects:
 robots: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
 license: https://creativecommons.org/licenses/by/4.0/
 license_scope: This topic page, the two version 1.0 papers, the management summary and the three figures
-license_exclusions: "Quotations and third-party material remain the property of their owners. The three educational PDFs are Spherity GmbH material that states no licence; the CC BY 4.0 grant on this page does not extend to them. © 2026 Dr. Carsten Stöcker, Spherity GmbH."
+license_exclusions: "Quotations and third-party material remain the property of their owners. The two educational carousels are Spherity GmbH material that states no licence; the CC BY 4.0 grant on this page does not extend to them. © 2026 Dr. Carsten Stöcker, Spherity GmbH."
 image: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
 image_alt: Cryptographic resilience for critical infrastructure, with the cover of the management summary.
 image_mime: image/webp
@@ -219,16 +213,18 @@ key_takeaways:
 keywords:
   - crypto agility
   - cryptographic emergency plan
+  - AI-assisted cryptanalysis
+  - crypto-agile trust stack
   - post-quantum cryptography
   - critical infrastructure
-  - AI-assisted cryptanalysis
-  - trust stack
   - business wallets
-  - German electricity sector
-  - brainpoolP256r1
-  - PQC migration
-  - quantum-safe cryptography
-  - Kryptoagilität
+  - organisational wallets
+  - emergency planning
+  - electricity sector
+  - smart metering
+  - verifiable data registries
+  - decentralised identifiers
+  - DIDComm
 about:
   - Crypto agility
   - Cryptographic emergency planning
@@ -286,40 +282,50 @@ tags:
   - crypto-agility
   - critical-infrastructure
 search_research:
+  reviewed_on: "2026-12-08"
   source: Google Trends
   source_url: https://trends.google.com/trends/explore
   geographies:
-    - Germany
-    - European Union markets
-    - Worldwide
+    - "Germany: German terms chosen editorially, no comparison was run"
+    - "Worldwide: English terms chosen editorially, no comparison was run"
   time_ranges:
-    - Past 12 months
-    - Past 5 years
+    - "No Trends time range: no comparison was run"
+    - "Terms reflect the wording of the documents as of 8 December 2026"
   search_types:
-    - Web Search
-    - News Search
+    - "Not applicable: no comparison was run"
   authority_terms:
     - crypto agility
     - cryptographic emergency plan
-  discovery_terms:
+    - AI-assisted cryptanalysis
+    - crypto-agile trust stack
     - post-quantum cryptography
+    - critical infrastructure
+    - business wallets
+    - organisational wallets
+    - emergency planning
+  discovery_terms:
     - PQC migration
     - quantum-safe cryptography
+    - AI-resilient cryptography
+    - cryptographic resilience
+    - AI cyber attacks on critical infrastructure
+    - European Business Wallet
     - Kryptoagilität
+    - Post-Quanten-Kryptografie
   audience_questions:
     - What did the US agencies state on 2 December 2026?
     - Which algorithms are affected?
     - What should an operator do in the first 90 days?
   evidence:
-    - comparison: crypto agility; post-quantum cryptography; PQC migration; quantum-safe cryptography (planned comparison)
-      input_type: Planned exact search terms; no comparison has been run
-      geography: Germany and Worldwide (planned)
-      time_range: Past 12 months and past 5 years (planned)
-      search_type: Web Search and News Search (planned)
-      result: "Not run. No Google Trends comparison was carried out for this page, so no observation is recorded. The review is outstanding before publication."
+    - comparison: "None. No Google Trends comparison was run."
+      input_type: "Not applicable: no comparison was run"
+      geography: "Not applicable: no comparison was run"
+      time_range: "Not applicable: no comparison was run"
+      search_type: "Not applicable: no comparison was run"
+      result: "No Google Trends comparison was run. By the author's decision of 8 December 2026, the terms were taken from the keywords and section titles of the two papers and the management summary. No search-demand observation is recorded or claimed."
   editorial_decisions:
-    - "Retain the documents' own terms crypto agility and cryptographic emergency plan as authority terms."
-    - "Use post-quantum cryptography and PQC migration as familiar discovery wording; no search-demand claim is made, because the Trends review has not been run."
+    - "The documents' own terms, each found in the two papers or the management summary, are kept as authority terms."
+    - "Discovery terms are chosen editorially as familiar wording for the same subjects, without demand data."
 toc_items:
   - title: Downloads
     href: "#downloads"
@@ -354,7 +360,6 @@ sitemap_downloads:
   - /Spherity-Research-A-Cryptographic-Emergency-Plan-for-Critical-Infrastructure-v1.0.pdf
   - /Spherity-Research-Carousel-Crypto-Power-Is-Concentrating-2026-12.pdf
   - /Spherity-Research-Carousel-This-Is-No-Longer-A-Drill-Guidebook-to-Secure-the-Trust-Stack-2026-12.pdf
-  - /Spherity-Research-Case-Study-BN254-Tornado-Cash-CBOM-to-PQC-Migration-2026-12.pdf
   - /assets/cryptographic-resilience/v1.0/figures/trust-stack-paper-figure-2-sector-exposure-heat-map.pdf
   - /assets/cryptographic-resilience/v1.0/figures/trust-stack-paper-figure-4-horizon-plus-migration-time.pdf
   - /assets/cryptographic-resilience/v1.0/figures/trust-stack-paper-figure-5-trust-stack-artefact-graph.pdf
@@ -382,7 +387,7 @@ sitemap_images:
     <ol class="paper-download-links is-secondary" role="list">
       <li><a href="https://doi.org/10.5281/zenodo.24966778">Trust-stack paper: doi:10.5281/zenodo.24966778</a></li>
       <li><a href="https://doi.org/10.5281/zenodo.24966780">Emergency-plan paper: doi:10.5281/zenodo.24966780</a></li>
-      <li><a href="#educational-material">Educational material: two carousels and a case study <span aria-hidden="true">↓</span></a></li>
+      <li><a href="#educational-material">Educational material: two carousels <span aria-hidden="true">↓</span></a></li>
     </ol>
   </div>
 </section>
@@ -517,7 +522,7 @@ The emergency-plan paper compares three structural ways out of the single-curve 
 
 <h2 id="educational-material">Educational material</h2>
 
-Three slide documents accompany the papers. They simplify, and some of their wording is shorter than the papers' qualified statements. Cite the papers, not the slides. The documents are shared unchanged. They state no licence, so the CC BY 4.0 grant on this page does not cover them.
+Two slide carousels accompany the papers. They simplify, and some of their wording is shorter than the papers' qualified statements. Cite the papers, not the slides. The carousels are shared unchanged. They state no licence, so the CC BY 4.0 grant on this page does not cover them.
 
 <div class="paper-cover-grid">
 <figure class="paper-figure centered-figure">
@@ -527,10 +532,6 @@ Three slide documents accompany the papers. They simplify, and some of their wor
 <figure class="paper-figure centered-figure">
   <a href="{{ '/Spherity-Research-Carousel-This-Is-No-Longer-A-Drill-Guidebook-to-Secure-the-Trust-Stack-2026-12.pdf' | relative_url }}"><img src="{{ '/assets/cryptographic-resilience/v1.0/carousel-no-longer-a-drill-cover.jpg' | relative_url }}" alt="First slide of the carousel This is no longer a drill, a guidebook to secure the trust stack." width="1080" height="1351" loading="lazy" decoding="async"></a>
   <figcaption><strong>Carousel: This is no longer a drill.</strong> A guidebook to secure the trust stack. 32 slides, 4 December 2026. It reads the statements of early December 2026 and compares the cryptography of three jurisdictions. It then proposes crypto-resilient corridors and discusses the build, its costs and export controls. Every slide is marked as an AI-assisted draft pending review. <a href="{{ '/Spherity-Research-Carousel-This-Is-No-Longer-A-Drill-Guidebook-to-Secure-the-Trust-Stack-2026-12.pdf' | relative_url }}">Download the carousel (PDF)</a></figcaption>
-</figure>
-<figure class="paper-figure centered-figure">
-  <a href="{{ '/Spherity-Research-Case-Study-BN254-Tornado-Cash-CBOM-to-PQC-Migration-2026-12.pdf' | relative_url }}"><img src="{{ '/assets/cryptographic-resilience/v1.0/case-study-bn254-cover.jpg' | relative_url }}" alt="First slide of the case study Fault Lines, Deep Dive 01, on the BN254 curve." width="1080" height="1351" loading="lazy" decoding="async"></a>
-  <figcaption><strong>Case study: Fault Lines, Deep Dive 01, BN254.</strong> 19 slides, December 2026. A case study of the BN254 pairing curve, which checks zero-knowledge proofs in Tornado Cash and other applications. It maps the cryptographic bill of materials, discusses where the curve could be weak and what an attack would take, and ends with what to do. <a href="{{ '/Spherity-Research-Case-Study-BN254-Tornado-Cash-CBOM-to-PQC-Migration-2026-12.pdf' | relative_url }}">Download the case study (PDF)</a></figcaption>
 </figure>
 </div>
 
