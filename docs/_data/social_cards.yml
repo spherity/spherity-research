@@ -659,10 +659,10 @@
     - "Runtime Authority"
   subtitle_size: 25
   subtitle_lines:
-    - "For agentic cyber-physical systems"
+    - "The Agentic CPS Delivery Method"
   deck_lines:
-    - "Delivery method, governance"
-    - "and crypto agility."
+    - "Governance and crypto agility for"
+    - "agentic cyber-physical systems."
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   topics:
     - "Trusted AI"
