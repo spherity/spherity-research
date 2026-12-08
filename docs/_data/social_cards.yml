@@ -655,11 +655,11 @@
   format_label: "PAPER G · ARTICLE + S-MF, S-AP, S-CR + PAT"
   title_size: 44
   title_lines:
-    - "Gate Decisions as"
-    - "Runtime Authority"
+    - "The Agentic CPS"
+    - "Delivery Method"
   subtitle_size: 25
   subtitle_lines:
-    - "The Agentic CPS Delivery Method"
+    - "Gate Decisions as Runtime Authority"
   deck_lines:
     - "Governance and crypto agility for"
     - "agentic cyber-physical systems."

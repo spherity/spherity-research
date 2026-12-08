@@ -233,7 +233,7 @@ license: "https://creativecommons.org/licenses/by/4.0/"
 license_scope: "This research page, the management summary, the research article, supplements S-MF, S-AP and S-CR, the PAT handbook and the figures on this page; the tools in the ZIP archive are licensed under Apache-2.0"
 
 image: "/assets/preview-gate-decisions-runtime-authority-agentic-cps.webp"
-image_alt: "Gate Decisions as Runtime Authority research preview with the research article cover."
+image_alt: "The Agentic CPS Delivery Method: Gate Decisions as Runtime Authority research preview with the research article cover."
 image_mime: "image/webp"
 image_width: 1200
 image_height: 630
