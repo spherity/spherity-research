@@ -20,6 +20,6 @@
     "@digitalbazaar/cborld": "8.1.0",
     "canonicalize": "1.0.8",
     "cborg": "5.1.11",
-    "jsonld": "8.3.3"
+    "jsonld": "9.0.0"
   }
 }
