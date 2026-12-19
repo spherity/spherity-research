@@ -10,7 +10,7 @@
   - Post-quantum cryptography
   - AI risk
   filters: resilience ai infrastructure identity wallets
-  search: cyber defence cyber defense sustained multi-domain pressure exponentially amplified by ai critical infrastructure protection kritis vulnerability management vulnerability repair patching known exploited vulnerabilities kev cisa bod 26-04 remediation deadlines cryptographic migration cryptographic agility crypto agility post-quantum cryptography pqc cbom reviewer capacity demand bound local authority verified recovery bounded delegation ai agents defensive swarm multi-agent systems zero trust trust infrastructure business wallets organisational wallets strategic foresight nis2 operational technology ot energy grid preprint zenodo doi 10.5281/zenodo.25067851 cyberabwehr kritische infrastruktur schwachstellenmanagement kryptoagilität post-quanten-kryptografie carsten stöcker spherity
+  search: cyber defence cyber defense sustained multi-domain pressure exponentially amplified by ai critical infrastructure protection kritis vulnerability management vulnerability repair patching known exploited vulnerabilities kev cisa bod 26-04 remediation deadlines cryptographic migration cryptographic agility crypto agility post-quantum cryptography pqc cbom reviewer capacity demand bound local authority verified recovery bounded delegation ai agents defensive swarm multi-agent systems zero trust trust infrastructure business wallets organisational wallets strategic foresight nis2 operational technology ot energy grid preprint zenodo doi 10.5281/zenodo.25067851 cyberabwehr kritische infrastruktur schwachstellenmanagement kryptoagilität post-quanten-kryptografie reading the fault lines weekly briefing cyber attack map interactive map ai for defence frontier ai cyber defense gemini titanium project glasswing defence overload cyber triage maryland state of emergency carsten stöcker spherity
   image: /assets/preview-cyber-defence-multi-domain-pressure.webp
   image_alt: Research preview of Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI with the first page of the preprint.
   image_width: 1200
@@ -24,6 +24,9 @@
   - label: Preprint PDF
     url: /Stoecker-2026-Cyber-Defence-Under-Sustained-Multi-Domain-Pressure-preprint-v1.0.pdf
     arrow: ↓
+  - label: Weekly briefing and map
+    url: /cyber-defence-fault-lines-weekly-briefing.html
+    secondary: true
 - title: "Cryptographic Resilience for Critical Infrastructure"
   publication_type: paper
   type: Research topic · Two papers and a management summary

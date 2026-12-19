@@ -27,6 +27,39 @@
   byline: "Dr. Carsten Stöcker · Spherity GmbH"
   visual: "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg"
   visual_fit: "contain"
+- publication_url: "/cyber-defence-fault-lines-weekly-briefing.html"
+  output: "/assets/preview-cyber-defence-fault-lines-weekly-briefing.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "WEEKLY BRIEFING · EDITION 5 · INTERACTIVE MAP"
+  title_size: 44
+  title_lines:
+    - "Reading the"
+    - "Fault Lines"
+  deck_lines:
+    - "Cyber pressure on critical infrastructure,"
+    - "the answers, and AI for defence."
+  byline: "Dr. Carsten Stöcker · Spherity GmbH"
+  topics: ["Critical infrastructure", "Cyber defence", "AI for Defence"]
+  visual: "/assets/fault-lines/edition-5/deck-cover.jpg"
+  visual_fit: "contain"
+- publication_url: "/fault-lines/"
+  page_type: website
+  output: "/assets/social/fault-lines-map.webp"
+  style: "research-grid-v1"
+  mode: "generated"
+  format_label: "INTERACTIVE MAP · UPDATED WEEKLY"
+  title_size: 44
+  title_lines:
+    - "Reading the"
+    - "Fault Lines"
+  deck_lines:
+    - "Where cyber pressure hit this week,"
+    - "and how defenders answered."
+  byline: "Spherity Research · Spherity GmbH"
+  topics: ["Weekly register", "Time journey", "AI for Defence"]
+  visual: "/assets/fault-lines/edition-5/deck-page-2-map.jpg"
+  visual_fit: "contain"
 - publication_url: /cryptographic-resilience-critical-infrastructure.html
   output: /assets/preview-cryptographic-resilience-critical-infrastructure.webp
   style: research-grid-v1

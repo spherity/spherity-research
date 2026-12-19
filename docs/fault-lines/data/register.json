@@ -1,0 +1,1171 @@
+{
+  "map": {
+    "title": "Reading the Fault Lines: the weekly map",
+    "last_updated": "2026-12-19",
+    "current_edition": 5,
+    "projection": {
+      "west": -180,
+      "east": 180,
+      "north": 84,
+      "south": -58,
+      "width": 1000
+    },
+    "timeline": {
+      "start": "2026-11-09",
+      "step_days": 7,
+      "counted_sectors": [
+        "government",
+        "energy",
+        "drinking-water",
+        "transport",
+        "banking",
+        "health",
+        "digital-infrastructure"
+      ],
+      "counted_note": "Government and public administration, plus the critical sectors of the EU Critical Entities Resilience Directive (EU) 2022/2557 that appear in the register."
+    },
+    "data_licence": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "editions": [
+    {
+      "number": 5,
+      "date": "2026-12-14",
+      "title": "AI attacks come in bursts. Maryland ran short of responders.",
+      "register_window": "24 Nov–13 Dec 2026",
+      "register_cases": 41,
+      "pdf": "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf",
+      "cover": "/assets/fault-lines/edition-5/deck-cover.jpg",
+      "pages": 26,
+      "weekly_counts": [
+        {
+          "week": "9 Nov",
+          "total": 4,
+          "ai_stated": 0,
+          "week_start": "2026-11-09"
+        },
+        {
+          "week": "16 Nov",
+          "total": 11,
+          "ai_stated": 0,
+          "week_start": "2026-11-16"
+        },
+        {
+          "week": "23 Nov",
+          "total": 3,
+          "ai_stated": 3,
+          "week_start": "2026-11-23"
+        },
+        {
+          "week": "30 Nov",
+          "total": 17,
+          "ai_stated": 3,
+          "week_start": "2026-11-30"
+        },
+        {
+          "week": "7 Dec",
+          "total": 6,
+          "ai_stated": 0,
+          "week_start": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "evidence_labels": [
+    {
+      "id": "documented",
+      "label": "Documented",
+      "meaning": "Primary source, read"
+    },
+    {
+      "id": "reported",
+      "label": "Reported",
+      "meaning": "Named party or outlet"
+    },
+    {
+      "id": "inference",
+      "label": "Inference",
+      "meaning": "Our analysis"
+    },
+    {
+      "id": "scenario",
+      "label": "Scenario",
+      "meaning": "Forward-looking"
+    }
+  ],
+  "kinds": [
+    {
+      "id": "incident",
+      "label": "Incident",
+      "meaning": "An attack or outage in the register"
+    },
+    {
+      "id": "response",
+      "label": "Response",
+      "meaning": "A rule, advisory or statement by an authority"
+    },
+    {
+      "id": "capability",
+      "label": "Defensive capability",
+      "meaning": "AI put to work for defenders, or the rules on who may use it"
+    }
+  ],
+  "severity_scale": [
+    {
+      "level": 1,
+      "label": "Data taken or systems entered; service running"
+    },
+    {
+      "level": 2,
+      "label": "A public-facing service offline"
+    },
+    {
+      "level": 3,
+      "label": "Essential service out for days, or many hit"
+    },
+    {
+      "level": 4,
+      "label": "Emergency declared"
+    }
+  ],
+  "themes": [
+    {
+      "id": "ai-burst",
+      "number": 1,
+      "label": "AI burst",
+      "origin": "deck",
+      "tone": "pressure",
+      "summary": "Many targets of one kind hit within days, with AI use stated by a victim or an authority."
+    },
+    {
+      "id": "defence-overload",
+      "number": 2,
+      "label": "Defence overload",
+      "origin": "deck",
+      "tone": "pressure",
+      "summary": "Incidents outrun the responders: vendor backlogs, firms turning victims away."
+    },
+    {
+      "id": "cyber-triage",
+      "number": 3,
+      "label": "Cyber triage",
+      "origin": "deck",
+      "tone": "pressure",
+      "summary": "Who is defended first when capacity runs out. Only the EU cyber reserve ranks requests today."
+    },
+    {
+      "id": "critical-infrastructure",
+      "number": 4,
+      "label": "Critical infrastructure",
+      "origin": "deck",
+      "tone": "pressure",
+      "summary": "Water, ports, energy and transport: agency warnings and plants run by hand."
+    },
+    {
+      "id": "ai-day-q-day",
+      "number": 5,
+      "label": "AI Day before Q-Day",
+      "origin": "deck",
+      "tone": "pressure",
+      "summary": "No cryptographic break shown, but shorter clocks: browsers, NIST, BSI, ENISA and supervisors set dates."
+    },
+    {
+      "id": "cyber-conflict",
+      "number": 6,
+      "label": "Cyber conflict",
+      "origin": "added",
+      "tone": "pressure",
+      "summary": "Attacks that governments attribute to states, and takedowns of criminal groups.",
+      "added_because": "Added for the web map. It is the only watch at level 3 of 4 in edition 5, yet the edition's cover map has no callout for it."
+    },
+    {
+      "id": "containment",
+      "number": 7,
+      "label": "Contain and keep a trusted channel",
+      "origin": "added",
+      "tone": "response",
+      "summary": "Guidance to isolate, run by hand and keep a verified second channel between operators, suppliers and authorities.",
+      "added_because": "Added for the web map. Three slides of edition 5 cover the defensive answer, but the cover map shows only pressures."
+    },
+    {
+      "id": "ai-for-defence",
+      "number": 8,
+      "label": "AI for Defence",
+      "origin": "added",
+      "tone": "positive",
+      "summary": "Frontier AI used to find and fix flaws before attackers do, and who is allowed to use it.",
+      "added_because": "Added as the positive counterweight. The most capable defensive models are released to a small circle, because the same capability can attack."
+    }
+  ],
+  "watches": [
+    {
+      "id": "ai-fire-sale",
+      "label": "AI fire sale",
+      "level": 2,
+      "level_label": "AI campaign",
+      "steps": [
+        "None",
+        "Ingredients",
+        "AI campaign",
+        "Multi-sector",
+        "Fire sale"
+      ],
+      "next": "One confirmed campaign disrupts two critical sectors."
+    },
+    {
+      "id": "cyber-conflict",
+      "label": "Cyber conflict and crime",
+      "level": 3,
+      "level_label": "State attack",
+      "steps": [
+        "None",
+        "Crime",
+        "Disruption",
+        "State attack",
+        "Open conflict"
+      ],
+      "next": "An attributed attack cuts supply or causes physical damage, or allies invoke a collective response."
+    },
+    {
+      "id": "crypto",
+      "label": "Crypto: quantum and AI",
+      "level": 2,
+      "level_label": "Deadlines",
+      "steps": [
+        "None",
+        "Harvest",
+        "Deadlines",
+        "Break shown",
+        "Q-Day"
+      ],
+      "next": "A verified demonstration breaks a standard key size."
+    },
+    {
+      "id": "defence-overload",
+      "label": "Defence overload",
+      "level": 2,
+      "level_label": "Backlog",
+      "steps": [
+        "None",
+        "Strain",
+        "Backlog",
+        "Triage",
+        "Overwhelmed"
+      ],
+      "next": "An authority rations help and says who is served first."
+    }
+  ],
+  "cases": [
+    {
+      "id": "us-state-jobless-systems",
+      "edition": 5,
+      "kind": "incident",
+      "title": "State unemployment systems",
+      "place": "United States, at least 17 states",
+      "precision": "country",
+      "lat": 39.8,
+      "lon": -98.6,
+      "date": "2026-12-04",
+      "date_label": "From 4 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": true,
+      "evidence": "reported",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Cyber",
+      "summary": "At least 17 states' jobless systems hit in one week, an official tells AP. Nine sites offline. The Labor Department says no federal cyber infrastructure was compromised.",
+      "sources": [
+        {
+          "label": "AP via Maryland Coordination and Analysis Center, 10 Dec",
+          "url": "https://mcac.maryland.gov/2026/12/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+        },
+        {
+          "label": "AP via Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "maryland-state-of-emergency",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Maryland: state of emergency",
+      "place": "Annapolis, Maryland",
+      "precision": "city",
+      "lat": 38.9784,
+      "lon": -76.4922,
+      "date": "2026-12-11",
+      "date_label": "11 Dec",
+      "severity": 4,
+      "ai_stated": true,
+      "burst": true,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst",
+        "defence-overload"
+      ],
+      "pattern": "Frontier AI in attack",
+      "summary": "Executive order: a vendor backlog left the State \"unable to deploy the services of its contractors at the scale needed\". National Guard called in.",
+      "sources": [
+        {
+          "label": "Governor of Maryland, press release, 11 Dec",
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+        },
+        {
+          "label": "Maryland executive order, 11 Dec",
+          "url": "https://governor.maryland.gov/media/1165"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "munich-re-offline",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Munich Re, ERGO, MEAG",
+      "place": "Munich, Germany",
+      "precision": "headquarters",
+      "lat": 48.1374,
+      "lon": 11.5755,
+      "date": "2026-12-07",
+      "date_label": "7 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [],
+      "pattern": "Cyber",
+      "summary": "\"Cyber-attacks on several Group entities.\" As a precaution, all internet-facing systems went offline worldwide. No AI or campaign named.",
+      "sources": [
+        {
+          "label": "Munich Re statement, 7 Dec",
+          "url": "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html"
+        }
+      ],
+      "sector": "insurance"
+    },
+    {
+      "id": "czech-interior-ministry",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Czech Interior Ministry",
+      "place": "Prague, Czechia",
+      "precision": "city",
+      "lat": 50.0755,
+      "lon": 14.4378,
+      "date": "2026-12-10",
+      "date_label": "10 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "cyber-conflict"
+      ],
+      "pattern": "Cyber",
+      "summary": "Network cut. ID and passport services down for days. Attackers unknown.",
+      "sources": [
+        {
+          "label": "Radio Prague International, 13 Dec",
+          "url": "https://english.radio.cz/babis-criticises-national-cybersecurity-agency-over-response-cyberattacks-8905118"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "apexx-airline-data",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Ryanair and Jet2 via APEXX",
+      "place": "Dublin, Ireland",
+      "precision": "headquarters",
+      "lat": 53.3498,
+      "lon": -6.2603,
+      "date": "2026-12-11",
+      "date_label": "11 Dec",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [],
+      "pattern": "Dependency",
+      "summary": "Customer data exposed via the payment processor APEXX. One shared supplier, several airlines.",
+      "sources": [
+        {
+          "label": "AeroTime, 13 Dec",
+          "url": "https://www.aerotime.aero/articles/cyberattacks-put-airline-passenger-data-at-risk-across"
+        }
+      ],
+      "sector": "payments"
+    },
+    {
+      "id": "uk-dwp-services",
+      "edition": 5,
+      "kind": "incident",
+      "title": "UK Department for Work and Pensions",
+      "place": "London, United Kingdom",
+      "precision": "city",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "date": "2026-11-26",
+      "date_label": "From 26 Nov",
+      "severity": 2,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "summary": "Online services disrupted by \"a deliberate cyber-attack which was enabled by AI tools\".",
+      "sources": [
+        {
+          "label": "GOV.UK, DWP, 8 Dec",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "transnet-durban-terminals",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Transnet container terminals",
+      "place": "Durban, South Africa",
+      "precision": "city",
+      "lat": -29.8587,
+      "lon": 31.0218,
+      "date": "2026-12-04",
+      "date_label": "From 4 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "summary": "Malware in the terminal operating system. Force majeure declared for five container terminals, Durban hardest hit. Phased restart from 7 Dec.",
+      "sources": [
+        {
+          "label": "Eyewitness News, 6 Dec",
+          "url": "https://ewn.co.za/2026/12/06/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals"
+        }
+      ],
+      "sector": "transport"
+    },
+    {
+      "id": "us-water-utilities",
+      "edition": 5,
+      "kind": "incident",
+      "title": "U.S. water utilities",
+      "place": "United States, over a hundred utilities",
+      "precision": "country",
+      "lat": 36.5,
+      "lon": -89.5,
+      "date": "2026-12-09",
+      "date_label": "9 Dec",
+      "severity": 3,
+      "ai_stated": false,
+      "burst": true,
+      "evidence": "reported",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber",
+      "summary": "Malware hit \"over a hundred water utilities across the United States\": manual operation, boil-water advisories, shutdowns. Vendor report; no U.S. attribution.",
+      "sources": [
+        {
+          "label": "Dragos, 9 Dec (vendor report)",
+          "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite"
+        }
+      ],
+      "sector": "drinking-water"
+    },
+    {
+      "id": "uk-industrial-devices-iran",
+      "edition": 5,
+      "kind": "incident",
+      "title": "UK: industrial devices attacked",
+      "place": "United Kingdom",
+      "precision": "country",
+      "lat": 52.6,
+      "lon": -1.6,
+      "date": "2026-12-09",
+      "date_label": "9 Dec (attack in July)",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "documented",
+      "themes": [
+        "cyber-conflict",
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber conflict",
+      "summary": "The Security Minister: Iranian state actors \"highly likely\" attacked industrial devices in July. \"A UK company was disrupted.\"",
+      "sources": [
+        {
+          "label": "GOV.UK, Security Minister, 9 Dec",
+          "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan"
+        }
+      ],
+      "sector": "industry"
+    },
+    {
+      "id": "poland-grid-attribution",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Poland's grid: attribution to Russia's FSB",
+      "place": "Poland",
+      "precision": "country",
+      "lat": 52.1,
+      "lon": 19.4,
+      "date": "2026-11-03",
+      "date_label": "Attribution reported 3 Nov",
+      "severity": 2,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "cyber-conflict",
+        "critical-infrastructure"
+      ],
+      "pattern": "Cyber conflict",
+      "summary": "Governments attributed the attack on Poland's grid to Russia's FSB. The UK NCSC says it could have cut off 500,000 people. This is what put the cyber-conflict watch at level 3.",
+      "sources": [
+        {
+          "label": "UK NCSC Annual Review 2026",
+          "url": "https://www.ncsc.gov.uk/collection/annual-review-2026/understanding-threat/cyber-threat-uk"
+        }
+      ],
+      "sector": "energy"
+    },
+    {
+      "id": "eu-commission-ai-campaign",
+      "edition": 5,
+      "kind": "incident",
+      "title": "European Commission targeted",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2026-11-19",
+      "date_label": "19 Nov",
+      "severity": 1,
+      "ai_stated": true,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "summary": "The Commission confirms an \"AI-generated\" cyber campaign against it, detected on 22 October.",
+      "sources": [
+        {
+          "label": "Reuters via RTÉ, 19 Nov",
+          "url": "https://www.rte.ie/news/technology/2026/1119/1599850-eu-cyberattack/"
+        }
+      ],
+      "sector": "government"
+    },
+    {
+      "id": "sygnia-turns-victims-away",
+      "edition": 5,
+      "kind": "incident",
+      "title": "Response firms turn victims away",
+      "place": "Sygnia, Tel Aviv",
+      "precision": "headquarters",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "date": "2026-11-30",
+      "date_label": "30 Nov",
+      "severity": 1,
+      "ai_stated": false,
+      "burst": false,
+      "evidence": "reported",
+      "themes": [
+        "defence-overload"
+      ],
+      "pattern": "Dependency",
+      "summary": "Sygnia rejected as many victims in one day as from January to June, Reuters finds. Placed at the firm's headquarters; the victims are worldwide.",
+      "sources": [
+        {
+          "label": "Reuters via Business Insurance, 30 Nov",
+          "url": "https://www.businessinsurance.com/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+        }
+      ],
+      "sector": "incident-response"
+    },
+    {
+      "id": "fbi-automated-campaigns",
+      "edition": 5,
+      "kind": "response",
+      "title": "FBI: largely automated campaigns",
+      "place": "Washington, D.C.",
+      "precision": "headquarters",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "date": "2026-12-05",
+      "date_label": "5 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst",
+        "critical-infrastructure"
+      ],
+      "pattern": "Frontier AI in attack",
+      "summary": "AI frameworks run \"largely automated cyberattacks\" \"across multiple critical infrastructure sectors\", since at least October.",
+      "sources": [
+        {
+          "label": "FBI IC3 PSA, 5 Dec",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        }
+      ]
+    },
+    {
+      "id": "white-house-nspm-19",
+      "edition": 5,
+      "kind": "response",
+      "title": "White House: NSPM-19",
+      "place": "Washington, D.C.",
+      "precision": "city",
+      "lat": 38.8977,
+      "lon": -77.0365,
+      "date": "2026-12-11",
+      "date_label": "11 Dec",
+      "evidence": "documented",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "Agencies must inventory internet-facing IT and OT \"within 30 days\" and replace end-of-life systems within 12 months.",
+      "sources": [
+        {
+          "label": "White House, NSPM-19, 11 Dec",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+        }
+      ]
+    },
+    {
+      "id": "cisa-dotnet-nemesiis",
+      "edition": 5,
+      "kind": "response",
+      "title": "CISA: patch ASP.NET now",
+      "place": "Arlington, Virginia",
+      "precision": "headquarters",
+      "lat": 38.8816,
+      "lon": -77.091,
+      "date": "2026-12-10",
+      "date_label": "10 Dec",
+      "evidence": "documented",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "Flaws in ASP.NET and .NET Framework \"Require Immediate Patching\". Patched on 8 Dec, exploited from 9 Dec.",
+      "sources": [
+        {
+          "label": "CISA alert, 10 Dec",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+        }
+      ]
+    },
+    {
+      "id": "cert-eu-advisory-2026-024",
+      "edition": 5,
+      "kind": "response",
+      "title": "CERT-EU: patch as soon as possible",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2026-12-10",
+      "date_label": "10 Dec",
+      "evidence": "documented",
+      "themes": [
+        "critical-infrastructure"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "Advisory 2026-024 on flaws in IIS, .NET and HTTP.sys: patch \"as soon as possible\". Four more advisories that week.",
+      "sources": [
+        {
+          "label": "CERT-EU security advisories",
+          "url": "https://www.cert.europa.eu/publications/security-advisories"
+        }
+      ]
+    },
+    {
+      "id": "eu-cybersecurity-reserve",
+      "edition": 5,
+      "kind": "response",
+      "title": "EU Cybersecurity Reserve ranks requests",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2025-01-15",
+      "date_label": "Standing rule since 2025",
+      "evidence": "documented",
+      "themes": [
+        "cyber-triage"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "When requests compete, incidents at \"essential entities\" get \"higher priority\" (Cyber Solidarity Act, Art. 16). No national rule for who is served first was found.",
+      "sources": [
+        {
+          "label": "Regulation (EU) 2025/38",
+          "url": "https://eur-lex.europa.eu/eli/reg/2025/38/oj/eng"
+        }
+      ]
+    },
+    {
+      "id": "cisa-nciss",
+      "edition": 5,
+      "kind": "response",
+      "title": "CISA incident scoring",
+      "place": "Arlington, Virginia",
+      "precision": "headquarters",
+      "lat": 38.8816,
+      "lon": -77.091,
+      "date": "2026-12-14",
+      "date_label": "Standing practice, recorded 14 Dec",
+      "evidence": "documented",
+      "themes": [
+        "cyber-triage"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "CISA scores incidents to prioritise \"limited incident response resources\".",
+      "sources": [
+        {
+          "label": "CISA National Cyber Incident Scoring System",
+          "url": "https://www.cisa.gov/news-events/news/cisa-national-cyber-incident-scoring-system-nciss"
+        }
+      ]
+    },
+    {
+      "id": "uk-national-cyber-action-plan",
+      "edition": 5,
+      "kind": "response",
+      "title": "UK National Cyber Action Plan",
+      "place": "London, United Kingdom",
+      "precision": "city",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "date": "2026-12-09",
+      "date_label": "9 Dec",
+      "evidence": "documented",
+      "themes": [
+        "containment"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "Plan \"how you would continue to operate without digital systems and rebuild at pace\".",
+      "sources": [
+        {
+          "label": "GOV.UK, National Cyber Action Plan, 9 Dec",
+          "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html"
+        }
+      ]
+    },
+    {
+      "id": "poland-manual-control",
+      "edition": 5,
+      "kind": "response",
+      "title": "Poland: water on local or manual control",
+      "place": "Warsaw, Poland",
+      "precision": "city",
+      "lat": 52.2297,
+      "lon": 21.0122,
+      "date": "2026-11-30",
+      "date_label": "30 Nov",
+      "evidence": "documented",
+      "themes": [
+        "containment"
+      ],
+      "pattern": "Pressure to change",
+      "summary": "Guidance for water operators to keep local or manual control.",
+      "sources": [
+        {
+          "label": "Government of Poland, guidance, 30 Nov",
+          "url": "https://www.gov.pl/attachment/44620e31-f3bb-40ff-931f-48ddbbdd05f9"
+        }
+      ]
+    },
+    {
+      "id": "chaos-ransomware-takedown",
+      "edition": 5,
+      "kind": "response",
+      "title": "Chaos ransomware sites seized",
+      "place": "Germany",
+      "precision": "country",
+      "lat": 50.3,
+      "lon": 9.0,
+      "date": "2026-12-11",
+      "date_label": "11 Dec",
+      "evidence": "reported",
+      "themes": [
+        "cyber-conflict"
+      ],
+      "pattern": "Cyber conflict",
+      "summary": "German police and partners seize the Chaos ransomware sites. Four arrests in Ukraine.",
+      "sources": [
+        {
+          "label": "Security Affairs, 11 Dec",
+          "url": "https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html"
+        }
+      ]
+    },
+    {
+      "id": "nist-pqc-statement",
+      "edition": 5,
+      "kind": "response",
+      "title": "NIST: a more aggressive timeline",
+      "place": "Gaithersburg, Maryland",
+      "precision": "headquarters",
+      "lat": 39.1434,
+      "lon": -77.2014,
+      "date": "2026-12-03",
+      "date_label": "3 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "NIST \"remains confident\" in its post-quantum standards. A \"more aggressive deprecation timeline\" will follow. No dates yet.",
+      "sources": [
+        {
+          "label": "NIST statement, 3 Dec",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+        }
+      ]
+    },
+    {
+      "id": "nsa-harvest-now",
+      "edition": 5,
+      "kind": "response",
+      "title": "NSA: move to post-quantum now",
+      "place": "Fort Meade, Maryland",
+      "precision": "headquarters",
+      "lat": 39.1086,
+      "lon": -76.7433,
+      "date": "2026-12-02",
+      "date_label": "2 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "Time",
+      "summary": "Adversaries already collect encrypted data to decrypt it later. The NSA advises an immediate transition.",
+      "sources": [
+        {
+          "label": "NSA press release, 2 Dec",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ]
+    },
+    {
+      "id": "browsers-p256",
+      "edition": 5,
+      "kind": "response",
+      "title": "Chrome and Firefox drop P-256 authority keys",
+      "place": "Mountain View, California",
+      "precision": "headquarters",
+      "lat": 37.422,
+      "lon": -122.0841,
+      "date": "2026-12-04",
+      "date_label": "4 Dec",
+      "evidence": "reported",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "From 15 March 2027 the browsers reject P-256 certificate-authority keys and recommend P-384 or RSA of at least 3072 bits.",
+      "sources": [
+        {
+          "label": "The Record, 4 Dec",
+          "url": "https://therecord.media/cryptography-google-chrome-security"
+        }
+      ]
+    },
+    {
+      "id": "enisa-ai-pqc",
+      "edition": 5,
+      "kind": "response",
+      "title": "ENISA: crypto agility and hybrid schemes",
+      "place": "Athens, Greece",
+      "precision": "headquarters",
+      "lat": 37.9838,
+      "lon": 23.7275,
+      "date": "2026-12-07",
+      "date_label": "7 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "A \"risk-based approach\": crypto agility from vendors and hybrid schemes. No deadline, no immediate threat.",
+      "sources": [
+        {
+          "label": "ENISA, 7 Dec",
+          "url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "bsi-agentic-ai",
+      "edition": 5,
+      "kind": "response",
+      "title": "BSI: agentic AI sharpens the threat",
+      "place": "Bonn, Germany",
+      "precision": "headquarters",
+      "lat": 50.7374,
+      "lon": 7.0982,
+      "date": "2026-11-26",
+      "date_label": "26 Nov",
+      "evidence": "documented",
+      "themes": [
+        "ai-burst"
+      ],
+      "pattern": "Frontier AI in attack",
+      "summary": "Artex, CAIRN and PentAGI orchestrate AI agents, also with open-weight models. The BSI advises an emergency programme, quick wins first. Annual report: 8 days from disclosure to exploitation, down from 53.",
+      "sources": [
+        {
+          "label": "BSI press release, 26 Nov (German)",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261126_agentische-KI.html"
+        },
+        {
+          "label": "BSI annual report 2026",
+          "url": "https://bsi-lagebericht.de/"
+        }
+      ]
+    },
+    {
+      "id": "bsi-quantum-safe",
+      "edition": 5,
+      "kind": "response",
+      "title": "BSI: three steps for cryptography now",
+      "place": "Bonn, Germany",
+      "precision": "headquarters",
+      "lat": 50.7374,
+      "lon": 7.0982,
+      "date": "2026-12-03",
+      "date_label": "3 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "Inventory, assess risk, prioritise and start. A threat \"cannot be reliably ruled out\"; if AI advances further, quantum deadlines must be cut \"significantly\".",
+      "sources": [
+        {
+          "label": "BSI press release, 3 Dec (German)",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html"
+        }
+      ]
+    },
+    {
+      "id": "bafin-quantum-roadmap",
+      "edition": 5,
+      "kind": "response",
+      "title": "BaFin: board-approved quantum roadmap",
+      "place": "Bonn, Germany",
+      "precision": "headquarters",
+      "lat": 50.7374,
+      "lon": 7.0982,
+      "date": "2026-12-07",
+      "date_label": "7 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "Financial firms need a board-approved roadmap by 30 June 2027, including an emergency plan for cryptographic failure.",
+      "sources": [
+        {
+          "label": "BaFin supervisory notice, 7 Dec (German)",
+          "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html"
+        }
+      ]
+    },
+    {
+      "id": "ecb-no-breakthrough",
+      "edition": 5,
+      "kind": "response",
+      "title": "ECB: no practical breakthrough yet",
+      "place": "Frankfurt, Germany",
+      "precision": "headquarters",
+      "lat": 50.1109,
+      "lon": 8.6821,
+      "date": "2026-12-09",
+      "date_label": "9 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-day-q-day"
+      ],
+      "pattern": "PQC migration",
+      "summary": "On AI-found crypto flaws: \"no practical breakthrough has yet been demonstrated\", but threats \"do not necessarily follow predictable timelines\".",
+      "sources": [
+        {
+          "label": "ECB Banking Supervision speech, 9 Dec",
+          "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-titanium",
+      "edition": 5,
+      "kind": "capability",
+      "title": "Google: Gemini Titanium",
+      "place": "Mountain View, California",
+      "precision": "headquarters",
+      "lat": 37.422,
+      "lon": -122.0841,
+      "date": "2026-12-16",
+      "date_label": "16 Dec",
+      "evidence": "documented",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "Google DeepMind's \"frontier cybersecurity model\" for defence. Only available in the Fairwind Beacon tier, \"reserved for approved critical infrastructure operators, allied governments, and authorized red-team\" and security research providers. Named Beacon partners: Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, Zscaler. Google's vulnerability counts are its own claims.",
+      "access": "restricted",
+      "sources": [
+        {
+          "label": "Google blog, 16 Dec",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-project-glasswing",
+      "edition": 5,
+      "kind": "capability",
+      "title": "Anthropic: Project Glasswing",
+      "place": "San Francisco, California",
+      "precision": "headquarters",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "date": "2026-04-07",
+      "date_label": "7 Apr, widened 2 Jun",
+      "evidence": "documented",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "A gated research preview of Claude Mythos Preview for finding and fixing flaws in critical software. Launch partners: Amazon Web Services, Apple, Broadcom, Cisco, CrowdStrike, Google, JPMorganChase, the Linux Foundation, Microsoft, NVIDIA and Palo Alto Networks, plus more than 40 software maintainers. On 2 June about 150 more organisations in over 15 countries joined, unnamed, from power, water, health and communications. Anthropic says general release needs safeguards still to be developed.",
+      "access": "restricted",
+      "sources": [
+        {
+          "label": "Anthropic, Project Glasswing, 7 Apr",
+          "url": "https://www.anthropic.com/project/glasswing"
+        },
+        {
+          "label": "Anthropic, Expanding Project Glasswing, 2 Jun",
+          "url": "https://www.anthropic.com/news/expanding-project-glasswing"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-6-cyber",
+      "edition": 5,
+      "kind": "capability",
+      "title": "OpenAI: GPT-6 Cyber and Daybreak tiers",
+      "place": "San Francisco, California",
+      "precision": "headquarters",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "date": "2026-11-05",
+      "date_label": "5 Nov",
+      "evidence": "documented",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "GPT-6 Cyber for \"a select group of approved Daybreak Red customers\", IP allowlisting by default. Tiers for verified defenders, critical infrastructure and subsidised frontline defenders follow the Trusted Access for Cyber programme of 5 February. Named: Mozilla, Calif, Cognition, Palo Alto Networks, Cisco, SentinelOne, CrowdStrike, Perplexity, CodeRabbit, and Dragos for OT evaluation.",
+      "access": "restricted",
+      "sources": [
+        {
+          "label": "OpenAI, Introducing GPT-6 Cyber, 5 Nov",
+          "url": "https://openai.com/index/introducing-gpt-6-cyber/"
+        },
+        {
+          "label": "OpenAI, Trusted Access for Cyber, 5 Feb",
+          "url": "https://openai.com/index/trusted-access-for-cyber/"
+        }
+      ]
+    },
+    {
+      "id": "us-bis-frontier-model-letter",
+      "edition": 5,
+      "kind": "capability",
+      "title": "U.S. Commerce: licence for foreign access to frontier models",
+      "place": "Washington, D.C.",
+      "precision": "headquarters",
+      "lat": 38.8938,
+      "lon": -77.0261,
+      "date": "2026-06-12",
+      "date_label": "12 Jun",
+      "evidence": "reported",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "Reported by a law firm: a BIS letter to Anthropic required a licence for any foreign person to use its most capable models, including remote access, and a second letter exempted certain trusted partners. A company-specific letter, not a published rule; it is challenged in court and its status since July is unclear. We could not read the letters.",
+      "access": "export-control",
+      "sources": [
+        {
+          "label": "Mayer Brown, 30 Jun (secondary)",
+          "url": "https://www.mayerbrown.com/en/insights/publications/2026/06/commerce-department-extends-export-controls-to-advanced-ai-models-authorizes-release-to-specific-trusted-partners"
+        }
+      ]
+    },
+    {
+      "id": "us-bis-remote-access-rule",
+      "edition": 5,
+      "kind": "capability",
+      "title": "U.S. Commerce: remote-access rule for advanced chips",
+      "place": "Washington, D.C.",
+      "precision": "headquarters",
+      "lat": 38.8938,
+      "lon": -77.0261,
+      "date": "2026-11-16",
+      "date_label": "16 Nov",
+      "evidence": "documented",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "An interim final rule controls remote access to advanced chips and rescinds the AI Diffusion Framework. A law-firm analysis reports that it also removes the control on model weights (ECCN 4E091); the BIS press release does not say so. No published rule governs access to frontier cyber models as such.",
+      "access": "export-control",
+      "sources": [
+        {
+          "label": "BIS press release, 16 Nov",
+          "url": "https://bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+        },
+        {
+          "label": "Gibson Dunn, 18 Nov (secondary)",
+          "url": "https://www.gibsondunn.com/wp-content/uploads/2026/11/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eu-action-plan-cyber-ai",
+      "edition": 5,
+      "kind": "capability",
+      "title": "EU Action Plan on Cybersecurity and AI",
+      "place": "Brussels, Belgium",
+      "precision": "city",
+      "lat": 50.8467,
+      "lon": 4.3525,
+      "date": "2026-07-07",
+      "date_label": "7 Jul",
+      "evidence": "documented",
+      "themes": [
+        "ai-for-defence"
+      ],
+      "summary": "The Commission's plan on AI for cyber defence, COM(2026) 577. How Europeans get access to restricted frontier defence models is not settled in it.",
+      "access": "policy",
+      "sources": [
+        {
+          "label": "European Commission, 7 Jul",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-presents-eu-action-plan-cybersecurity-and-artificial-intelligence"
+        }
+      ]
+    }
+  ]
+}
