@@ -45,13 +45,19 @@ associated_media:
     cover_image: "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg"
     cover_image_alt: "Title page and abstract of the preprint Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI, version 1.0, 10 December 2026."
     license: "https://creativecommons.org/licenses/by/4.0/"
+  - name: "Reading the Fault Lines, Critical Infrastructure Edition 5 (26 slides, 14 December 2026)"
+    description: "Weekly briefing deck that follows the preprint's questions in the news: AI attacks in bursts, overloaded responders, cyber triage and shorter cryptographic clocks."
+    url: "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf"
+    cover_image: "/assets/fault-lines/edition-5/deck-cover.jpg"
+    cover_image_alt: "First slide of Reading the Fault Lines edition 5: a world map of register cases with five numbered themes, AI burst, defence overload, cyber triage, critical infrastructure and AI Day before Q-Day."
+    publisher: "Spherity GmbH"
 cover_image: "/assets/cyber-defence-multi-domain-pressure/paper-cover.jpg"
 cover_image_alt: "Title page and abstract of the preprint Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI."
 
 robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
 license: "https://creativecommons.org/licenses/by/4.0/"
 license_scope: "The research summary on this page, the preprint PDF and the six original figures"
-license_exclusions: "Publications, standards, catalogues and other third-party sources cited in the preprint retain their own terms. The Creative Commons badge is provided by Creative Commons. Spherity names and logos are excluded from the research licence."
+license_exclusions: "Publications, standards, catalogues and other third-party sources cited in the preprint retain their own terms. The Creative Commons badge is provided by Creative Commons. Spherity names and logos are excluded from the research licence. The Reading the Fault Lines deck is Spherity GmbH material that states no licence; the CC BY 4.0 grant does not extend to it."
 copyright_notice: "© 2026 Carsten Stöcker"
 
 image: "/assets/preview-cyber-defence-multi-domain-pressure.webp"
@@ -143,6 +149,9 @@ questions_answered:
     answer: "No. It is a Spherity Research preprint, version 1.0 of 10 December 2026, deposited on Zenodo under DOI 10.5281/zenodo.25067851 and licensed CC BY 4.0. The author is founder and CEO of Spherity GmbH, which operates in a product category the paper recommends investing in. The preprint declares this interest and its use of generative AI."
 
 related_publications:
+  - title: "Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure"
+    url: "/cyber-defence-fault-lines-weekly-briefing.html"
+    context: "The weekly companion: a register of incidents, responses and defensive AI, with the edition 5 deck, an interactive map and four watch levels."
   - title: "Cryptographic Resilience for Critical Infrastructure"
     url: "/cryptographic-resilience-critical-infrastructure.html"
     context: "Topic page for the two papers on concentrating cryptanalytic power and a cryptographic emergency plan. This preprint cites both for continuity under changing cryptographic assumptions."
@@ -171,6 +180,8 @@ related_publications:
 toc_items:
   - title: "Preprint and record"
     href: "#preprint-and-record"
+  - title: "Weekly briefing: Reading the Fault Lines"
+    href: "#weekly-briefing"
   - title: "Abstract"
     href: "#abstract"
   - title: "A hypothesis to test"
@@ -500,6 +511,17 @@ The PDF offered here is byte-identical to the file deposited on Zenodo. Its SHA-
 <figure class="paper-figure centered-figure">
   <a href="{{ page.pdf_url | relative_url }}"><img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_image_alt }}" width="1132" height="1600" loading="lazy" decoding="async"></a>
   <figcaption><strong>Preprint, version 1.0.</strong> <cite>Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI</cite>, Carsten Stöcker, Spherity GmbH, 10 December 2026. Title page with abstract. Not peer reviewed. CC BY 4.0.</figcaption>
+</figure>
+
+<h2 id="weekly-briefing">Weekly briefing: Reading the Fault Lines, and it is accelerating every day</h2>
+
+The preprint asks when qualified defenders run out and who must decide. Since 10 December the news has been answering in its own way, and **in our assessment the pressure is accelerating every day**. That is an inference, and the tempo is the clearest evidence for it: the BSI reports 8 days from disclosure to first exploitation, down from 53, and a flaw in ASP.NET patched on 8 December was exploited from 9 December. On 11 December Maryland declared a state of emergency because a vendor backlog left it "unable to deploy the services of its contractors at the scale needed", the capacity shortfall the preprint models.
+
+The weekly briefing **Reading the Fault Lines** follows these cases in a register with sources and evidence labels. [Edition 5 of 14 December 2026]({{ '/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf' | relative_url }}) has 26 slides. The [briefing page]({{ '/cyber-defence-fault-lines-weekly-briefing.html' | relative_url }}) explains its themes, its four watches and AI for defence, and the [interactive map]({{ '/fault-lines/' | relative_url }}) is updated every week, with a time journey through the register.
+
+<figure class="paper-figure centered-figure">
+  <a href="{{ '/cyber-defence-fault-lines-weekly-briefing.html' | relative_url }}"><img src="{{ '/assets/fault-lines/edition-5/deck-cover.jpg' | relative_url }}" alt="First slide of Reading the Fault Lines edition 5: a world map of register cases with five numbered themes, AI burst, defence overload, cyber triage, critical infrastructure and AI Day before Q-Day." width="1080" height="1351" loading="lazy" decoding="async"></a>
+  <figcaption><strong>Reading the Fault Lines, edition 5, 14 December 2026.</strong> AI attacks come in bursts; Maryland ran short of responders. Each dot is a case in the register, not an attack rate. The deck is Spherity GmbH material and states no licence. <a href="{{ '/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf' | relative_url }}">Download the deck (PDF, 26 slides)</a> · <a href="{{ '/cyber-defence-fault-lines-weekly-briefing.html' | relative_url }}">Briefing page</a> · <a href="{{ '/fault-lines/' | relative_url }}">Interactive map</a></figcaption>
 </figure>
 
 <section class="abstract-box">

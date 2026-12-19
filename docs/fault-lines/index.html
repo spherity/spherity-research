@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the Fault Lines: weekly map of cyber pressure on critical infrastructure · Spherity Research</title>
+<meta name="description" content="Interactive weekly map of cyberattacks on critical infrastructure and government, the responses of authorities and the rise of AI for defence, with a week-by-week time journey and sources.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://spherity.github.io/spherity-research/fault-lines/">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spherity Research">
+<meta property="og:url" content="https://spherity.github.io/spherity-research/fault-lines/">
+<meta property="og:title" content="Reading the Fault Lines: the weekly map">
+<meta property="og:description" content="Where cyber pressure on critical infrastructure and government hit this week, how authorities answered, and who may use frontier AI for defence. Updated every week.">
+<meta property="og:image" content="https://spherity.github.io/spherity-research/assets/social/fault-lines-map.webp">
+<meta property="og:image:secure_url" content="https://spherity.github.io/spherity-research/assets/social/fault-lines-map.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reading the Fault Lines: a weekly map of cyber pressure on critical infrastructure, by Spherity Research.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reading the Fault Lines: the weekly map">
+<meta name="twitter:description" content="Where cyber pressure on critical infrastructure and government hit this week, how authorities answered, and who may use frontier AI for defence. Updated every week.">
+<meta name="twitter:image" content="https://spherity.github.io/spherity-research/assets/social/fault-lines-map.webp">
+<meta name="twitter:image:alt" content="Reading the Fault Lines: a weekly map of cyber pressure on critical infrastructure, by Spherity Research.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#fl-main">Skip to the map</a>
+<header class="site">
+  <div class="wrap">
+    <p class="kicker"><a href="https://spherity.github.io/spherity-research/">Spherity Research</a> · Reading the Fault Lines · Updated weekly</p>
+    <h1>Cyber pressure on critical infrastructure, <span class="accent">week by week.</span></h1>
+    <p class="lede">Each marker is an entry in our register: an incident, an authority's response, or a defensive AI capability and the rules on who may use it. Every entry links to its source. This is a register of named cases, not an attack rate.</p>
+    <p class="meta-links"><!-- fault-lines:meta:start --><span>Edition 5 · 14 December 2026 · map updated 19 December 2026</span> <a href="../Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf">Edition 5 deck (PDF, 26 pages)</a> <a href="data/register.json">Data (JSON)</a><!-- fault-lines:meta:end --></p>
+  </div>
+</header>
+
+<main id="fl-main" class="wrap">
+  <div id="fault-lines-app" data-src="data/register.json" data-basemap="world-basemap.svg">
+    <noscript><p>The interactive map needs JavaScript. The full list of entries, the themes and the watch levels are below, and the data is available as <a href="data/register.json">JSON</a>.</p></noscript>
+    <p id="fl-status" role="status" hidden></p>
+
+    <div class="toolbar">
+      <fieldset><legend>Themes</legend><div class="chips" id="fl-themes"></div></fieldset>
+      <fieldset><legend>Show</legend><div class="chips" id="fl-kinds"></div></fieldset>
+      <fieldset><legend>Region</legend><div class="chips" id="fl-regions"></div></fieldset>
+    </div>
+
+    <div class="layout">
+      <div>
+        <div class="map-box">
+          <svg id="fl-map" viewBox="0 0 1000 394.4" role="group" aria-label="World map of register entries. Use Tab to move between markers and Enter to open one. The same entries are listed in the table below."></svg>
+        </div>
+        <p class="map-note">Map: Natural Earth, equirectangular. Markers fanned out around a dot share that place.</p>
+
+        <section class="journey" aria-labelledby="fl-journey-title">
+          <div class="journey-head">
+            <h2 id="fl-journey-title">Time journey</h2>
+            <button type="button" class="btn" id="fl-play" aria-pressed="false">▶ Play</button>
+            <label class="sr-only" for="fl-slider">Week</label>
+            <input type="range" id="fl-slider" min="0" max="0" step="1" value="0">
+            <span class="week" id="fl-week" aria-live="polite"></span>
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="stat-value" id="fl-stat-register">–</div><div class="stat-label">Cases added to our register, cumulative (all kinds) <span id="fl-stat-register-note"></span></div></div>
+            <div class="stat mint"><div class="stat-value" id="fl-stat-mapped">–</div><div class="stat-label">Incidents at critical-infrastructure and government entities on this map, cumulative</div></div>
+            <div class="stat sky"><div class="stat-value" id="fl-stat-defence">–</div><div class="stat-label">AI-for-Defence entries on this map</div></div>
+          </div>
+          <div class="chart" id="fl-chart"></div>
+          <p class="caption">Bars: cases added to the register per week, summed. Line: mapped incidents at government bodies and at critical sectors of the EU Critical Entities Resilience Directive (energy, transport, drinking water, banking, health, digital infrastructure). Counts of cases in our register, not an attack rate. The register grew more thorough over time, so the trend is indicative.</p>
+        </section>
+      </div>
+      <aside class="detail" id="fl-detail" tabindex="-1" aria-live="polite" aria-label="Selected entry"></aside>
+    </div>
+
+    <h2 id="fl-list-title">Entries in this view <span class="mono" id="fl-list-count"></span></h2>
+    <div class="table-scroll" role="region" aria-labelledby="fl-list-title" tabindex="0">
+      <table class="case-list" id="fl-list">
+        <thead><tr><th scope="col">Date</th><th scope="col">Entry</th><th scope="col">Place</th><th scope="col">Kind</th><th scope="col">Themes</th><th scope="col">Evidence</th></tr></thead>
+        <tbody><!-- fault-lines:cases:start --><tr><td class="mono">16 Dec</td><td><a href="?case=google-gemini-titanium">Google: Gemini Titanium</a></td><td>Mountain View, California</td><td>Defensive capability</td><td>8</td><td>Documented</td></tr><tr><td class="mono">Standing practice, recorded 14 Dec</td><td><a href="?case=cisa-nciss">CISA incident scoring</a></td><td>Arlington, Virginia</td><td>Response</td><td>3</td><td>Documented</td></tr><tr><td class="mono">11 Dec</td><td><a href="?case=apexx-airline-data">Ryanair and Jet2 via APEXX</a></td><td>Dublin, Ireland</td><td>Incident</td><td>–</td><td>Reported</td></tr><tr><td class="mono">11 Dec</td><td><a href="?case=chaos-ransomware-takedown">Chaos ransomware sites seized</a></td><td>Germany</td><td>Response</td><td>6</td><td>Reported</td></tr><tr><td class="mono">11 Dec</td><td><a href="?case=maryland-state-of-emergency">Maryland: state of emergency</a></td><td>Annapolis, Maryland</td><td>Incident</td><td>1, 2</td><td>Documented</td></tr><tr><td class="mono">11 Dec</td><td><a href="?case=white-house-nspm-19">White House: NSPM-19</a></td><td>Washington, D.C.</td><td>Response</td><td>4</td><td>Documented</td></tr><tr><td class="mono">10 Dec</td><td><a href="?case=cert-eu-advisory-2026-024">CERT-EU: patch as soon as possible</a></td><td>Brussels, Belgium</td><td>Response</td><td>4</td><td>Documented</td></tr><tr><td class="mono">10 Dec</td><td><a href="?case=cisa-dotnet-nemesiis">CISA: patch ASP.NET now</a></td><td>Arlington, Virginia</td><td>Response</td><td>4</td><td>Documented</td></tr><tr><td class="mono">10 Dec</td><td><a href="?case=czech-interior-ministry">Czech Interior Ministry</a></td><td>Prague, Czechia</td><td>Incident</td><td>6</td><td>Reported</td></tr><tr><td class="mono">9 Dec</td><td><a href="?case=ecb-no-breakthrough">ECB: no practical breakthrough yet</a></td><td>Frankfurt, Germany</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">9 Dec (attack in July)</td><td><a href="?case=uk-industrial-devices-iran">UK: industrial devices attacked</a></td><td>United Kingdom</td><td>Incident</td><td>6, 4</td><td>Documented</td></tr><tr><td class="mono">9 Dec</td><td><a href="?case=uk-national-cyber-action-plan">UK National Cyber Action Plan</a></td><td>London, United Kingdom</td><td>Response</td><td>7</td><td>Documented</td></tr><tr><td class="mono">9 Dec</td><td><a href="?case=us-water-utilities">U.S. water utilities</a></td><td>United States, over a hundred utilities</td><td>Incident</td><td>4</td><td>Reported</td></tr><tr><td class="mono">7 Dec</td><td><a href="?case=bafin-quantum-roadmap">BaFin: board-approved quantum roadmap</a></td><td>Bonn, Germany</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">7 Dec</td><td><a href="?case=enisa-ai-pqc">ENISA: crypto agility and hybrid schemes</a></td><td>Athens, Greece</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">7 Dec</td><td><a href="?case=munich-re-offline">Munich Re, ERGO, MEAG</a></td><td>Munich, Germany</td><td>Incident</td><td>–</td><td>Documented</td></tr><tr><td class="mono">5 Dec</td><td><a href="?case=fbi-automated-campaigns">FBI: largely automated campaigns</a></td><td>Washington, D.C.</td><td>Response</td><td>1, 4</td><td>Documented</td></tr><tr><td class="mono">4 Dec</td><td><a href="?case=browsers-p256">Chrome and Firefox drop P-256 authority keys</a></td><td>Mountain View, California</td><td>Response</td><td>5</td><td>Reported</td></tr><tr><td class="mono">From 4 Dec</td><td><a href="?case=transnet-durban-terminals">Transnet container terminals</a></td><td>Durban, South Africa</td><td>Incident</td><td>4</td><td>Reported</td></tr><tr><td class="mono">From 4 Dec</td><td><a href="?case=us-state-jobless-systems">State unemployment systems</a></td><td>United States, at least 17 states</td><td>Incident</td><td>1</td><td>Reported</td></tr><tr><td class="mono">3 Dec</td><td><a href="?case=bsi-quantum-safe">BSI: three steps for cryptography now</a></td><td>Bonn, Germany</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">3 Dec</td><td><a href="?case=nist-pqc-statement">NIST: a more aggressive timeline</a></td><td>Gaithersburg, Maryland</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">2 Dec</td><td><a href="?case=nsa-harvest-now">NSA: move to post-quantum now</a></td><td>Fort Meade, Maryland</td><td>Response</td><td>5</td><td>Documented</td></tr><tr><td class="mono">30 Nov</td><td><a href="?case=poland-manual-control">Poland: water on local or manual control</a></td><td>Warsaw, Poland</td><td>Response</td><td>7</td><td>Documented</td></tr><tr><td class="mono">30 Nov</td><td><a href="?case=sygnia-turns-victims-away">Response firms turn victims away</a></td><td>Sygnia, Tel Aviv</td><td>Incident</td><td>2</td><td>Reported</td></tr><tr><td class="mono">26 Nov</td><td><a href="?case=bsi-agentic-ai">BSI: agentic AI sharpens the threat</a></td><td>Bonn, Germany</td><td>Response</td><td>1</td><td>Documented</td></tr><tr><td class="mono">From 26 Nov</td><td><a href="?case=uk-dwp-services">UK Department for Work and Pensions</a></td><td>London, United Kingdom</td><td>Incident</td><td>1</td><td>Documented</td></tr><tr><td class="mono">19 Nov</td><td><a href="?case=eu-commission-ai-campaign">European Commission targeted</a></td><td>Brussels, Belgium</td><td>Incident</td><td>1</td><td>Reported</td></tr><tr><td class="mono">16 Nov</td><td><a href="?case=us-bis-remote-access-rule">U.S. Commerce: remote-access rule for advanced chips</a></td><td>Washington, D.C.</td><td>Defensive capability</td><td>8</td><td>Documented</td></tr><tr><td class="mono">5 Nov</td><td><a href="?case=openai-gpt-6-cyber">OpenAI: GPT-6 Cyber and Daybreak tiers</a></td><td>San Francisco, California</td><td>Defensive capability</td><td>8</td><td>Documented</td></tr><tr><td class="mono">Attribution reported 3 Nov</td><td><a href="?case=poland-grid-attribution">Poland&#39;s grid: attribution to Russia&#39;s FSB</a></td><td>Poland</td><td>Incident</td><td>6, 4</td><td>Reported</td></tr><tr><td class="mono">7 Jul</td><td><a href="?case=eu-action-plan-cyber-ai">EU Action Plan on Cybersecurity and AI</a></td><td>Brussels, Belgium</td><td>Defensive capability</td><td>8</td><td>Documented</td></tr><tr><td class="mono">12 Jun</td><td><a href="?case=us-bis-frontier-model-letter">U.S. Commerce: licence for foreign access to frontier models</a></td><td>Washington, D.C.</td><td>Defensive capability</td><td>8</td><td>Reported</td></tr><tr><td class="mono">7 Apr, widened 2 Jun</td><td><a href="?case=anthropic-project-glasswing">Anthropic: Project Glasswing</a></td><td>San Francisco, California</td><td>Defensive capability</td><td>8</td><td>Documented</td></tr><tr><td class="mono">Standing rule since 2025</td><td><a href="?case=eu-cybersecurity-reserve">EU Cybersecurity Reserve ranks requests</a></td><td>Brussels, Belgium</td><td>Response</td><td>3</td><td>Documented</td></tr><!-- fault-lines:cases:end --></tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 id="themes">Eight themes</h2>
+  <!-- fault-lines:themes:start --><ol class="themes-list"><li><strong>1 · AI burst</strong> Many targets of one kind hit within days, with AI use stated by a victim or an authority. <a href="?theme=ai-burst">Show on map</a></li><li><strong>2 · Defence overload</strong> Incidents outrun the responders: vendor backlogs, firms turning victims away. <a href="?theme=defence-overload">Show on map</a></li><li><strong>3 · Cyber triage</strong> Who is defended first when capacity runs out. Only the EU cyber reserve ranks requests today. <a href="?theme=cyber-triage">Show on map</a></li><li><strong>4 · Critical infrastructure</strong> Water, ports, energy and transport: agency warnings and plants run by hand. <a href="?theme=critical-infrastructure">Show on map</a></li><li><strong>5 · AI Day before Q-Day</strong> No cryptographic break shown, but shorter clocks: browsers, NIST, BSI, ENISA and supervisors set dates. <a href="?theme=ai-day-q-day">Show on map</a></li><li><strong>6 · Cyber conflict</strong> Attacks that governments attribute to states, and takedowns of criminal groups. <a href="?theme=cyber-conflict">Show on map</a><span class="added">Added for the web map. It is the only watch at level 3 of 4 in edition 5, yet the edition&#39;s cover map has no callout for it.</span></li><li><strong>7 · Contain and keep a trusted channel</strong> Guidance to isolate, run by hand and keep a verified second channel between operators, suppliers and authorities. <a href="?theme=containment">Show on map</a><span class="added">Added for the web map. Three slides of edition 5 cover the defensive answer, but the cover map shows only pressures.</span></li><li><strong>8 · AI for Defence</strong> Frontier AI used to find and fix flaws before attackers do, and who is allowed to use it. <a href="?theme=ai-for-defence">Show on map</a><span class="added">Added as the positive counterweight. The most capable defensive models are released to a small circle, because the same capability can attack.</span></li></ol><!-- fault-lines:themes:end -->
+
+  <h2 id="watches">The four watches</h2>
+  <!-- fault-lines:watches:start --><p>Levels set in edition 5, 14 December 2026. A level moves only when its named next step is documented.</p><ul class="watches"><li><strong>AI fire sale</strong><span class="steps" aria-hidden="true"><span class="on">0</span><span class="on">1</span><span class=" now">2</span><span class="">3</span><span class="">4</span></span><span>Level 2 of 4: AI campaign. Next: One confirmed campaign disrupts two critical sectors.</span></li><li><strong>Cyber conflict and crime</strong><span class="steps" aria-hidden="true"><span class="on">0</span><span class="on">1</span><span class="on">2</span><span class=" now hot">3</span><span class="">4</span></span><span>Level 3 of 4: State attack. Next: An attributed attack cuts supply or causes physical damage, or allies invoke a collective response.</span></li><li><strong>Crypto: quantum and AI</strong><span class="steps" aria-hidden="true"><span class="on">0</span><span class="on">1</span><span class=" now">2</span><span class="">3</span><span class="">4</span></span><span>Level 2 of 4: Deadlines. Next: A verified demonstration breaks a standard key size.</span></li><li><strong>Defence overload</strong><span class="steps" aria-hidden="true"><span class="on">0</span><span class="on">1</span><span class=" now">2</span><span class="">3</span><span class="">4</span></span><span>Level 2 of 4: Backlog. Next: An authority rations help and says who is served first.</span></li></ul><!-- fault-lines:watches:end -->
+
+  <h2 id="legend">How to read the map</h2>
+  <div class="legend-grid">
+    <div>
+      <h3>Marker</h3>
+      <ul>
+        <li><svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><circle r="6" fill="#0b2f4a" stroke="#f8a86b" stroke-width="1.6"/></svg> Incident. Size is severity, 1 to 4.</li>
+        <li><svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><circle r="6" fill="#f8a86b" stroke="#f8a86b" stroke-width="1.6"/></svg> Filled: AI use stated by the victim or an authority.</li>
+        <li><svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><circle r="9" fill="none" stroke="#f8a86b" stroke-width="1.2"/><circle r="5" fill="#0b2f4a" stroke="#f8a86b" stroke-width="1.6"/></svg> Outer ring: burst, five or more of one kind hit within seven days.</li>
+        <li><svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><rect x="-5" y="-5" width="10" height="10" transform="rotate(45)" fill="#2ef0bf"/></svg> Response: a rule, an advisory or a statement.</li>
+        <li><svg width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><rect x="-7" y="-7" width="14" height="14" rx="2" fill="#8fd0ff"/><path d="M-4 0H4M0-4V4" stroke="#0b2f4a" stroke-width="1.6"/></svg> AI for Defence: a defensive capability, or the rules on who may use it.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Severity of incidents</h3>
+      <!-- fault-lines:severity:start --><ul><li><strong>1</strong> Data taken or systems entered; service running</li><li><strong>2</strong> A public-facing service offline</li><li><strong>3</strong> Essential service out for days, or many hit</li><li><strong>4</strong> Emergency declared</li></ul><!-- fault-lines:severity:end -->
+    </div>
+    <div>
+      <h3>Evidence labels</h3>
+      <!-- fault-lines:evidence:start --><ul><li><span class="badge documented">Documented</span> Primary source, read</li><li><span class="badge reported">Reported</span> Named party or outlet</li><li><span class="badge inference">Inference</span> Our analysis</li><li><span class="badge scenario">Scenario</span> Forward-looking</li></ul><!-- fault-lines:evidence:end -->
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Reading the Fault Lines</strong> is a weekly briefing by <a href="https://spherity.github.io/spherity-research/">Spherity Research</a>. The register behind it is updated every Sunday; this map follows the same week. <a href="../cyber-defence-fault-lines-weekly-briefing.html">About the briefing, the deck and the method</a> · <a href="../cyber-defence-multi-domain-pressure-amplified-by-ai.html">The research preprint on cyber defence under multi-domain pressure</a></p>
+    <p>Places are approximate where an entry is marked as a country or a headquarters. Quotations and linked sources belong to their publishers. Vendor figures are the vendors' own claims. This map is analysis, not operational or legal advice.</p>
+    <p>Register data and map: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, Spherity Research / Spherity GmbH. Base map made with <a href="https://www.naturalearthdata.com/" rel="external">Natural Earth</a> (public domain). Code: MIT. Spherity names and logos are not licensed. <a href="data/register.json">Download the data (JSON)</a> · <a href="https://www.spherity.com/contact" rel="external">Contact Spherity</a></p>
+  </div>
+</footer>
+</body>
+</html>
