@@ -14,6 +14,12 @@ Canonical library: {{ "/" | absolute_url }}
 - [{{ publication.title }}]({{ primary_link.url | absolute_url }}): {{ publication.description }}
 {% endfor %}
 
+## Weekly briefings and interactive maps
+
+- [Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure]({{ "/cyber-defence-fault-lines-weekly-briefing.html" | absolute_url }}): Weekly register of cyber incidents, responses and defensive AI at critical infrastructure and government; deck, themes, watches and method.
+- [Reading the Fault Lines interactive map]({{ "/fault-lines/" | absolute_url }}): Weekly map of the register with theme, kind and region filters and a week-by-week time journey. Counts are named cases, not an attack rate.
+- [Reading the Fault Lines register data (JSON, CC BY 4.0)]({{ "/fault-lines/data/register.json" | absolute_url }}): Machine-readable register behind the map, with sources and evidence labels.
+
 ## PDF editions
 
 {% assign paper_pages = site.pages | where: "layout", "research-respec" | sort: "date" | reverse %}

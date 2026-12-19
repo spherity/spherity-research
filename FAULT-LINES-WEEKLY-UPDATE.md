@@ -81,8 +81,8 @@ time journey from week 1 to the last week, and a case's source links.
 
 `docs/fault-lines/` has no Jekyll, build step or third-party dependency: copy
 the folder into a new repository, enable GitHub Pages and it runs unchanged.
-Then change the canonical and `og:url` in `index.html`, the `../` links in
-its footer and header, and add a `CNAME` file for a custom domain. Keep
+Then change the canonical and `og:url` in `index.html` and the `../` links in
+its footer (the "Spherity Research" links are absolute and keep working), and add a `CNAME` file for a custom domain. Keep
 `scripts/fault-lines.mjs` (adjust its two paths) so the register stays
 validated. The base map is regenerated with
 `scripts/generate-fault-lines-basemap.mjs` from Natural Earth data in the

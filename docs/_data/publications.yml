@@ -1,3 +1,32 @@
+- title: "Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure"
+  publication_type: paper
+  type: Weekly briefing · Cyber pressure on critical infrastructure
+  date_label: Edition 5 · 14 December 2026 · map updated 19 December 2026
+  date_iso: '2026-12-19'
+  description: "A weekly register of cyber incidents, responses and defensive AI at critical infrastructure and government, with the deck and an interactive map."
+  byline: Dr. Carsten Stöcker · Spherity GmbH
+  topics:
+  - Cyber resilience
+  - Critical infrastructure
+  - AI for defence
+  filters: resilience ai infrastructure
+  search: reading the fault lines weekly briefing cyber attack map interactive map time journey cyberattacks critical infrastructure government ai-driven cyberattacks ai burst defence overload cyber triage cyber conflict containment trusted channel ai day before q-day ai for defence frontier ai cyber defense gemini titanium project glasswing gpt-6 cyber export controls maryland state of emergency transnet durban kritische infrastruktur cyberangriff carsten stöcker spherity
+  image: /assets/preview-cyber-defence-fault-lines-weekly-briefing.webp
+  image_alt: Reading the Fault Lines weekly briefing, with the first slide of edition 5.
+  image_width: 1200
+  image_height: 630
+  media_class: card-media-wide
+  format: HTML + PDF deck + interactive map
+  links:
+  - label: Read the briefing
+    url: /cyber-defence-fault-lines-weekly-briefing.html
+    arrow: →
+  - label: Interactive map
+    url: /fault-lines/
+    arrow: →
+  - label: Deck PDF
+    url: /Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf
+    arrow: ↓
 - title: "Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI"
   publication_type: paper
   type: Research preprint · Cyber defence of critical infrastructure
@@ -10,7 +39,7 @@
   - Post-quantum cryptography
   - AI risk
   filters: resilience ai infrastructure identity wallets
-  search: cyber defence cyber defense sustained multi-domain pressure exponentially amplified by ai critical infrastructure protection kritis vulnerability management vulnerability repair patching known exploited vulnerabilities kev cisa bod 26-04 remediation deadlines cryptographic migration cryptographic agility crypto agility post-quantum cryptography pqc cbom reviewer capacity demand bound local authority verified recovery bounded delegation ai agents defensive swarm multi-agent systems zero trust trust infrastructure business wallets organisational wallets strategic foresight nis2 operational technology ot energy grid preprint zenodo doi 10.5281/zenodo.25067851 cyberabwehr kritische infrastruktur schwachstellenmanagement kryptoagilität post-quanten-kryptografie reading the fault lines weekly briefing cyber attack map interactive map ai for defence frontier ai cyber defense gemini titanium project glasswing defence overload cyber triage maryland state of emergency carsten stöcker spherity
+  search: cyber defence cyber defense sustained multi-domain pressure exponentially amplified by ai critical infrastructure protection kritis vulnerability management vulnerability repair patching known exploited vulnerabilities kev cisa bod 26-04 remediation deadlines cryptographic migration cryptographic agility crypto agility post-quantum cryptography pqc cbom reviewer capacity demand bound local authority verified recovery bounded delegation ai agents defensive swarm multi-agent systems zero trust trust infrastructure business wallets organisational wallets strategic foresight nis2 operational technology ot energy grid preprint zenodo doi 10.5281/zenodo.25067851 cyberabwehr kritische infrastruktur schwachstellenmanagement kryptoagilität post-quanten-kryptografie carsten stöcker spherity
   image: /assets/preview-cyber-defence-multi-domain-pressure.webp
   image_alt: Research preview of Cyber Defence Under Sustained Multi-Domain Pressure Exponentially Amplified by AI with the first page of the preprint.
   image_width: 1200
