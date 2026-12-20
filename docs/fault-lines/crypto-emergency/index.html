@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="A method for cryptographic emergency planning: inventory, risk and timing, three migration paths and a five-phase plan that keeps critical services running.">
+<meta name="author" content="Dr. Carsten Stöcker, Spherity Research">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Spherity Research">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/">
+<meta property="og:title" content="Cryptographic emergency planning for critical infrastructure">
+<meta property="og:description" content="A method for cryptographic emergency planning: inventory, risk and timing, three migration paths and a five-phase plan that keeps critical services running.">
+<meta property="og:image" content="https://spherity.github.io/spherity-research/fault-lines/social/crypto-emergency-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spherity Research card: “Cryptographic emergency planning. Black-start planning for trust.” above five phases (prepare, contain, degraded mode, recover, rebuild) and the banner “Availability first.”">
+<meta property="article:modified_time" content="2026-12-20">
+<meta property="article:published_time" content="2026-12-20">
+<meta property="article:author" content="Dr. Carsten Stöcker">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cryptographic emergency planning for critical infrastructure">
+<meta name="twitter:description" content="A method for cryptographic emergency planning: inventory, risk and timing, three migration paths and a five-phase plan that keeps critical services running.">
+<meta name="twitter:image" content="https://spherity.github.io/spherity-research/fault-lines/social/crypto-emergency-card.png">
+<meta name="twitter:image:alt" content="Spherity Research card: “Cryptographic emergency planning. Black-start planning for trust.” above five phases (prepare, contain, degraded mode, recover, rebuild) and the banner “Availability first.”">
+<meta name="citation_title" content="Cryptographic emergency planning for critical infrastructure: black-start planning for trust">
+<meta name="citation_author" content="Stöcker, Carsten">
+<meta name="citation_publication_date" content="2026/12/20">
+<meta name="citation_publisher" content="Spherity GmbH">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/#article",
+   "url": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/",
+   "mainEntityOfPage": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/",
+   "headline": "Cryptographic emergency planning for critical infrastructure",
+   "name": "Cryptographic emergency planning for critical infrastructure: black-start planning for trust",
+   "description": "A method for cryptographic emergency planning: inventory, risk and timing, three migration paths and a five-phase plan that keeps critical services running.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://spherity.github.io/spherity-research/#website"
+   },
+   "publisher": {
+    "@id": "https://www.spherity.com/#organization"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://spherity.github.io/spherity-research/#dr-carsten-stoecker",
+    "name": "Dr. Carsten Stöcker"
+   },
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://spherity.github.io/spherity-research/fault-lines/social/crypto-emergency-card.png",
+    "width": 1200,
+    "height": 630,
+    "caption": "Spherity Research card: “Cryptographic emergency planning. Black-start planning for trust.” above five phases (prepare, contain, degraded mode, recover, rebuild) and the banner “Availability first.”",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/",
+    "creditText": "Spherity Research / Spherity GmbH",
+    "copyrightNotice": "© 2026 Spherity GmbH",
+    "creator": {
+     "@type": "Organization",
+     "name": "Spherity GmbH",
+     "url": "https://www.spherity.com/"
+    }
+   },
+   "keywords": [
+    "cryptographic emergency plan",
+    "crypto agility",
+    "post-quantum cryptography",
+    "PQC migration",
+    "AI-assisted cryptanalysis",
+    "CBOM",
+    "critical infrastructure",
+    "black start"
+   ],
+   "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.24966780",
+    "url": "https://doi.org/10.5281/zenodo.24966780",
+    "name": "A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case",
+    "author": {
+     "@type": "Person",
+     "@id": "https://spherity.github.io/spherity-research/#dr-carsten-stoecker",
+     "name": "Dr. Carsten Stöcker"
+    }
+   },
+   "breadcrumb": {
+    "@id": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/#breadcrumbs"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/#breadcrumbs",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Spherity Research",
+     "item": "https://spherity.github.io/spherity-research/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Reading the Fault Lines",
+     "item": "https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cyber Pressure Map",
+     "item": "https://spherity.github.io/spherity-research/fault-lines/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Emergency Planning",
+     "item": "https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>Crypto Emergency Planning for Critical Infrastructure | Spherity</title>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://spherity.github.io/spherity-research/fault-lines/crypto-emergency/">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../app.css">
+<style>
+/* Page-specific styles for crypto-emergency/ only (20 Dec 2026). app.css is not changed. */
+.ce-main{max-width:68rem}
+.ce-main p,.ce-main li{max-width:62rem}
+.ce-main h2{scroll-margin-top:1rem}
+.ce-sec{border-top:1px solid var(--line);margin-top:2.2rem;padding-top:.3rem}
+.ce-sec h2 .pc-num{margin-right:.5rem}
+.ce-sec h3{font-size:1.05rem;margin:1.3rem 0 .4rem}
+.ce-short{font-size:1.12rem;color:var(--mint);margin:.1rem 0 .9rem}
+.ce-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;max-width:68rem}
+.ce-toc a{display:flex;align-items:center;gap:.55rem;min-height:2.6rem;padding:.35rem .6rem;border:1px solid var(--line);border-radius:3px;background:var(--navy-2);color:var(--text);text-decoration:none}
+.ce-toc a:hover{border-color:var(--mint)}
+.ce-glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:1rem 0 0;padding:0;list-style:none}
+.ce-glance li{border:1px solid var(--line);border-radius:3px;background:var(--navy-2);padding:.6rem .75rem;font-size:.95rem}
+.ce-glance strong{display:block;color:var(--mint);font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.25rem}
+.ce-do{border-left:3px solid var(--orange);padding:.45rem .8rem;margin:1rem 0 0;background:#0e3a5a;max-width:62rem}
+.ce-do strong.tag{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#062236;background:var(--orange);border-radius:2px;padding:.08rem .35rem;margin-right:.4rem}
+.ce-box{border:1px solid var(--line);border-radius:3px;padding:.7rem .9rem;margin:1rem 0;background:var(--navy-2);max-width:62rem}
+.ce-box h3{margin-top:.2rem}
+.ce-box.wallet{border-style:dotted;border-color:var(--orange)}
+.ce-limit{color:var(--muted);font-size:.92rem}
+.ce-limit strong{color:var(--text)}
+.ref{font-family:var(--mono);font-size:.78em;text-decoration:none;white-space:nowrap}
+.ref:hover{text-decoration:underline}
+.badge.reported{color:var(--sky);border-color:var(--sky)}
+.badge.statement{color:var(--text);border-color:var(--muted)}
+.badge{white-space:nowrap}
+.ce-steps{list-style:none;padding:0;margin:.8rem 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;counter-reset:st}
+.ce-steps li{border:1px solid var(--line);border-top:3px solid var(--mint);border-radius:3px;background:var(--navy-2);padding:.55rem .65rem;font-size:.9rem}
+.ce-steps li b{display:block;font-size:1rem;margin-bottom:.2rem}
+.ce-steps .n{font-family:var(--mono);color:var(--mint);font-size:.8rem}
+.ce-steps .res{display:block;margin-top:.35rem;color:var(--muted);font-size:.84rem}
+.ce-cross{font-size:.92rem;border:1px dashed var(--line);border-radius:3px;padding:.4rem .7rem;max-width:62rem}
+table.ce-table{border-collapse:collapse;width:100%;margin:.7rem 0 .4rem;font-size:.9rem}
+.ce-table caption{text-align:left;font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;color:var(--muted);padding:.2rem 0 .45rem;caption-side:top}
+.ce-table th,.ce-table td{border-top:1px solid var(--line);padding:.45rem .55rem;text-align:left;vertical-align:top}
+.ce-table thead th{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:0;border-bottom:1px solid var(--line)}
+.ce-table tbody th{font-weight:600}
+.ce-table .hi{color:var(--orange);font-weight:600}
+.ce-table .md{color:var(--text)}
+.ce-table .lo{color:var(--muted)}
+.ce-check{list-style:none;padding-left:0}
+.ce-check li{position:relative;padding-left:1.7rem;margin:.35rem 0}
+.ce-check li::before{content:"";position:absolute;left:0;top:.2rem;width:1rem;height:1rem;border:2px solid var(--mint);border-radius:2px}
+.ce-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem 1.2rem}
+.ce-cols>div{border:1px solid var(--line);border-radius:3px;padding:.5rem .8rem;background:var(--navy-2)}
+.ce-cols h3{margin-top:.3rem;font-family:var(--mono);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mint)}
+.ce-fig{margin:1rem 0;max-width:68rem}
+.ce-fig svg{width:100%;height:auto;display:block}
+.ce-fig figcaption{font-size:.88rem;color:var(--muted);margin-top:.4rem}
+.ce-fig .tall{display:none}
+.fx-lane{font-family:var(--mono);font-size:13px;letter-spacing:.12em;fill:#a9bfd0}
+.fx-box{fill:#0e3a5a;stroke:#2a6a96;stroke-width:1.5}
+.fx-box.prep{stroke:#2ef0bf;stroke-width:2}
+.fx-box.react{stroke:#eef3f7;stroke-dasharray:5 4}
+.fx-mig{fill:#10466b;stroke:#2a6a96;stroke-width:1.5}
+.fx-t{fill:#eef3f7;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;font-weight:600}
+.fx-s{fill:#a9bfd0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:13.5px}
+.fx-n{fill:#2ef0bf;font-family:var(--mono);font-size:13px}
+.fx-o{fill:#f8a86b;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em}
+.fx-trig{stroke:#f8a86b;stroke-width:2.5;stroke-dasharray:7 5}
+.fx-ban{fill:none;stroke:#2ef0bf;stroke-width:2}
+.fx-bt{fill:#2ef0bf;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;font-weight:700}
+.fx-arrow{stroke:#a9bfd0;stroke-width:1.6;fill:none}
+.ce-sources{padding-left:2.2rem;font-size:.9rem}
+.ce-sources li{margin:.35rem 0;overflow-wrap:anywhere;scroll-margin-top:1rem}
+.ce-sources li:target{outline:2px solid var(--focus);outline-offset:3px}
+.ce-byline{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin:.3rem 0 .6rem}
+@media (width<=960px){.ce-glance{grid-template-columns:repeat(2,minmax(0,1fr))}.ce-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ce-cols{grid-template-columns:1fr}.ce-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (width<=700px){
+ .ce-fig .wide{display:none}.ce-fig .tall{display:block;max-width:24rem}
+ .ce-glance,.ce-steps,.ce-toc ol{grid-template-columns:1fr}
+ table.ce-table,.ce-table tbody,.ce-table tr,.ce-table td,.ce-table tbody th{display:block;width:100%}
+ .ce-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .ce-table caption{display:block;width:100%}
+ .ce-table tr{border-top:2px solid var(--line);padding:.3rem 0}
+ .ce-table td,.ce-table tbody th{border-top:0;padding:.2rem 0}
+ .ce-table td[data-label]::before,.ce-table tbody th[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400}
+}
+</style>
+</head>
+<body class="pp-page">
+<a class="skip" href="#ce-main">Skip to the content</a>
+<header class="site"> <div class="wrap">
+<nav class="kicker fl-crumbs" aria-label="Breadcrumb"><a class="brand" href="https://www.spherity.com/contact" title="Contact Spherity"><img src="../spherity-logo-white.webp" alt="Spherity: contact us" width="2000" height="1125"></a> <a href="https://spherity.github.io/spherity-research/">Spherity Research</a> <span class="fl-sep" aria-hidden="true">·</span> <a href="https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html">Reading the Fault Lines</a> <span class="fl-sep" aria-hidden="true">·</span> <a href="../">Cyber Pressure Map</a> <span class="fl-sep" aria-hidden="true">·</span> <span aria-current="page">Emergency Planning</span></nav>
+<h1>Cryptographic emergency planning for critical infrastructure. <span class="accent">Black-start planning for trust.</span></h1>
+<p class="lede">Moving critical infrastructure to new cryptography takes years. A doubt about an algorithm can arrive within days. This page sets out a method for both: a migration ordered by risk and switch time, and an emergency plan that keeps the essential service running until the migration is done. It is written for operators and their CISOs, for sector bodies and for regulators.</p>
+<p class="ce-byline">Dr. Carsten Stöcker, Spherity Research · 20 December 2026 · Method source: <a href="#s1">Stöcker, “A cryptographic emergency plan for critical infrastructure”, Zenodo, 8 Dec 2026</a></p>
+<p class="meta-links"><a href="../patterns/#pqc-migration">Pattern 09: PQC and AI cryptanalysis</a> <a href="https://doi.org/10.5281/zenodo.24966780">The method paper (PDF, CC BY 4.0)</a> <a href="https://www.spherity.com/contact">Contact Spherity</a></p>
+<!-- fl-sections:start --><nav class="fl-sections" aria-label="Reading the Fault Lines: pages"><ul><li><a class="fl-tab" href="../">Cyber Pressure Map</a></li><li><a class="fl-tab" href="../patterns/">Nine Patterns</a></li><li><span class="fl-tab" aria-current="page">Emergency Planning</span></li><li><a class="fl-tab" href="../business-wallet/">Business Wallet</a></li></ul></nav><!-- fl-sections:end --></div> </header>
+
+<main id="ce-main" class="wrap ce-main">
+
+<section aria-labelledby="ce-glance-title">
+<h2 id="ce-glance-title" class="sr-only">At a glance</h2>
+<ul class="ce-glance">
+<li><strong>Plan for agility</strong>Plan to be able to change algorithms, not for one date. Dates come from outside and move.</li>
+<li><strong>Segment by segment</strong>Risk and switch time set the order. Where the switch takes years, it starts now.</li>
+<li><strong>Identity stays</strong>The organisation, its roles and its authority stay. Only the algorithm behind the signature changes.</li>
+<li><strong>Availability first</strong>A doubt about an algorithm never switches off the essential service. Authority moves to channels that do not depend on it.</li>
+</ul>
+<p class="ce-limit">These four principles are the <span class="badge inference">Assessment</span> of Spherity Research, derived from the method paper <a class="ref" href="#s1">[1]</a>. The emergency plan is a proposal. It has not yet been tested in a sector exercise.</p>
+</section>
+
+<nav class="ce-toc" aria-labelledby="ce-toc-title">
+<h2 id="ce-toc-title">On this page</h2>
+<ol>
+<li><a href="#what"><span class="pc-num">01</span><span>What this is</span></a></li>
+<li><a href="#why-now"><span class="pc-num">02</span><span>Why now</span></a></li>
+<li><a href="#method"><span class="pc-num">03</span><span>The method in five steps</span></a></li>
+<li><a href="#risk"><span class="pc-num">04</span><span>Risk and timing</span></a></li>
+<li><a href="#paths"><span class="pc-num">05</span><span>Three migration paths</span></a></li>
+<li><a href="#plan"><span class="pc-num">06</span><span>The emergency plan</span></a></li>
+<li><a href="#sectors"><span class="pc-num">07</span><span>Across sectors</span></a></li>
+<li><a href="#authorities"><span class="pc-num">08</span><span>What authorities recommend</span></a></li>
+<li><a href="#roadmap"><span class="pc-num">09</span><span>90 days, 12 months, 36 months</span></a></li>
+<li><a href="#maturity"><span class="pc-num">10</span><span>Self-assessment of crypto agility</span></a></li>
+<li><a href="#limits"><span class="pc-num">11</span><span>Limits and open questions</span></a></li>
+<li><a href="#sources"><span class="pc-num">12</span><span>Sources</span></a></li>
+</ol>
+</nav>
+
+<!-- 01 -->
+<section class="ce-sec" id="what" aria-labelledby="h-what">
+<h2 id="h-what"><span class="pc-num">01</span>What this is</h2>
+<p class="ce-short">Two answers to one problem: a migration that takes years, and a plan for the time in between.</p>
+<p>A <strong>migration</strong> replaces vulnerable algorithms with new ones, mostly post-quantum cryptography (PQC). In critical infrastructure it runs for years, because field devices are updated slowly or not at all. A <strong>cryptographic emergency plan</strong> answers a different question: what does an operator do if an algorithm it relies on is in doubt before the migration is finished? The plan keeps the system stable and its commands authentic while the cryptography is in doubt. It bridges the migration. It does not replace it <a class="ref" href="#s1">[1]</a>.</p>
+<p>The model is black start. Grid operators prepare the restoration of the system after a blackout in advance and test it on a schedule. In the EU, black-start capability must be tested at least every three years, and voice systems with 24 hours of backup power and a backup control room are required <a class="ref" href="#s26">[26]</a>. The method paper found that this discipline had not yet been applied to cryptography in the public rules it examined <a class="ref" href="#s1">[1]</a>. “Black-start planning for trust” means the same discipline for trust: built in advance, exercised regularly. It is an analogy. It does not replace restoration plans.</p>
+<p>The German electricity sector serves as the worked case. It is described here in generic terms and transferred to other sectors in <a href="#sectors">section 07</a>. A summary of the method paper and its companion is on the Spherity Research topic page <a class="ref" href="#s3">[3]</a>.</p>
+<table class="ce-table">
+<caption>Who does what with this page</caption>
+<thead><tr><th scope="col">Reader</th><th scope="col">Main use</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Reader">Operator, CISO</th><td data-label="Main use">Inventory by process, an emergency plan with an out-of-band fallback, a yearly drill, and the operator's own migration plan.</td></tr>
+<tr><th scope="row" data-label="Reader">Sector body, profile owner</th><td data-label="Main use">A common inventory template, a second algorithm and an algorithm field in sector profiles, the drill programme.</td></tr>
+<tr><th scope="row" data-label="Reader">Regulator, national cybersecurity authority</th><td data-label="Main use">Trigger levels and who declares them, a standing rule to defer non-urgent processes, binding deadlines, a yearly sector exercise.</td></tr>
+</tbody>
+</table>
+<p class="ce-do"><strong class="tag">Do now</strong>Name one accountable executive for cryptographic emergencies this month. Canada's Cyber Centre asks organisations to “Designate an executive lead, establish governance” <a class="ref" href="#s14">[14]</a>.</p>
+</section>
+
+<!-- 02 -->
+<section class="ce-sec" id="why-now" aria-labelledby="h-why">
+<h2 id="h-why"><span class="pc-num">02</span>Why now</h2>
+<p class="ce-short">The date can come from outside. In December 2026 it did.</p>
+<h3>Three weeks in December 2026</h3>
+<table class="ce-table">
+<caption>What was said, by date. Labels: Documented = primary source read; Reported = press; Statement = a company's own statement.</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Who</th><th scope="col">What</th><th scope="col">Label</th></tr></thead>
+<tbody>
+<tr><td data-label="Date">2 Dec</td><td data-label="Who">US National Cyber Director, NSA, CISA</td><td data-label="What">US AI companies “have disclosed discoveries that impact the security of some cryptography currently in use”. Current assessment: they “do not present an immediate and widespread threat” <a class="ref" href="#s4">[4]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">2 Dec</td><td data-label="Who">NSA</td><td data-label="What">Advisory to owners, operators and vendors of national security systems to accelerate the move to PQC immediately; inventory public-key algorithms, triage equipment that cannot be patched <a class="ref" href="#s5">[5]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">2 Dec</td><td data-label="Who">UK NCSC</td><td data-label="What">“Urgent action” on PQC migration, with a focus on the highest-priority actions by 1 January 2031 <a class="ref" href="#s6">[6]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">3 Dec</td><td data-label="Who">BSI (Germany)</td><td data-label="What">Advises a swift and consistent move to quantum-safe cryptography; high-risk use cases “as early as possible”; no immediate and widespread threat at present <a class="ref" href="#s8">[8]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">3 Dec</td><td data-label="Who">NIST (US)</td><td data-label="What">Organisations should “aggressively accelerate” their planned transition; NIST will release “a revised and more aggressive deprecation timeline” <a class="ref" href="#s9">[9]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">3 Dec</td><td data-label="Who">Google Chrome</td><td data-label="What">Chrome intends to stop trusting certificate authorities with P-256 keys from 15 March 2027 <a class="ref" href="#s10">[10]</a>, <a class="ref" href="#s11">[11]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">4 Dec</td><td data-label="Who">CERT-In (India)</td><td data-label="What">Advisory rated critical: inventory, prioritisation, crypto agility, hybrid cryptography <a class="ref" href="#s12">[12]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">5 Dec</td><td data-label="Who">Anthropic and OpenAI</td><td data-label="What">Researchers found weaknesses in some internet cryptography while testing unreleased models; NIST's post-quantum standards are not affected; no immediate threat to the public; own migration brought forward to the first half of 2027 <a class="ref" href="#s13">[13]</a>.</td><td data-label="Label"><span class="badge statement">Statement</span></td></tr>
+<tr><td data-label="Date">5 Dec</td><td data-label="Who">Canadian Centre for Cyber Security</td><td data-label="What">“Waiting is not an option.” <a class="ref" href="#s14">[14]</a></td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">6 Dec</td><td data-label="Who">National Cyber Directorate (Israel)</td><td data-label="What">Urges a faster move to PQC; prepares an action plan for critical infrastructure <a class="ref" href="#s15">[15]</a>.</td><td data-label="Label"><span class="badge reported">Reported</span></td></tr>
+<tr><td data-label="Date">7 Dec</td><td data-label="Who">ENISA (EU)</td><td data-label="What">Recommends crypto agility, hybridisation and mapping of cryptographic dependencies, “a solid first step” <a class="ref" href="#s16">[16]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">7 Dec</td><td data-label="Who">BaFin (German financial supervisor)</td><td data-label="What">Dated expectations for financial firms, including emergency plans for cryptographic failure <a class="ref" href="#s17">[17]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">9 Dec</td><td data-label="Who">ECB Banking Supervision</td><td data-label="What">“no practical breakthrough has yet been demonstrated”; banks should build crypto agility now <a class="ref" href="#s18">[18]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">15 Dec, updated 18 Dec</td><td data-label="Who">BSI</td><td data-label="What">Where a direct move to PQC is not possible soon, replace 256-bit curves promptly with curves of at least 384 bits. The AI-assisted results are not yet scientifically validated; no acute threat <a class="ref" href="#s19">[19]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+<tr><td data-label="Date">18 Dec</td><td data-label="Who">ANSSI (France)</td><td data-label="What">Curves of at least 384 bits and RSA of at least 3072 bits as a transitional precaution, hybrid post-quantum key exchange as soon as possible <a class="ref" href="#s20">[20]</a>.</td><td data-label="Label"><span class="badge documented">Documented</span></td></tr>
+</tbody>
+</table>
+<p><strong>No break of a standard key size has been shown.</strong> The content of the discoveries reported to the US government is not public, and no algorithm was named <a class="ref" href="#s4">[4]</a>, <a class="ref" href="#s13">[13]</a>. The urgency is about being ready before the next result, not about a break today.</p>
+
+<h3>The external date setter: 102 days</h3>
+<p>On 3 December 2026 Google announced that Chrome intends to stop trusting certificate authorities that use P-256 keys <a class="ref" href="#s10">[10]</a>. The Chrome Root Program set the date at 15 March 2027, 00:00 UTC, from Chrome 164. About 330 subordinate CAs and 3 roots of 8 CA owners were affected, about 25% of unexpired TLS certificates trusted by Chrome. CA owners must send weekly status updates and “practice heightened CA agility”. Chrome wrote that this “could mean moving this date earlier” <a class="ref" href="#s11">[11]</a>. From announcement to block: 102 days. Chrome cited the post-quantum transition, not a verified break <a class="ref" href="#s10">[10]</a>. The BSI reports that Microsoft plans to withdraw Windows trust for P-256 root CA paths on 23 February 2027 <a class="ref" href="#s19">[19]</a>.</p>
+<p><span class="badge inference">Assessment</span> Three lessons for critical infrastructure:</p>
+<ol>
+<li><strong>A fixed date moves more than a recommendation.</strong> Whoever owns a profile can set one.</li>
+<li><strong>Count first, then set the deadline.</strong> Chrome named the number and share of affected authorities. That needs an inventory per profile.</li>
+<li><strong>Chrome could afford a short deadline.</strong> More than 99% of the affected certificates were due to expire before the date anyway <a class="ref" href="#s11">[11]</a>. Embedded infrastructure without remote update runs 15 to 25 years <a class="ref" href="#s1">[1]</a>. It needs a much earlier start.</li>
+</ol>
+
+<h3>AI-assisted cryptanalysis: why timelines may shorten</h3>
+<p>Two routes lead to the same weakness. Quantum computers could one day break today's public-key cryptography. AI-assisted cryptanalysis may find weaknesses sooner, without a quantum computer. The authorities say this in their own words:</p>
+<ul>
+<li>The BSI expects that timelines would have to be shortened considerably (“deutlich verkürzt”) if AI models make further substantial progress. Its president said a threat to current methods cannot be reliably ruled out in the foreseeable future (“in absehbarer Zeit nicht zuverlässig auszuschließen”) <a class="ref" href="#s8">[8]</a>.</li>
+<li>The BSI later wrote that, if the AI-assisted results are confirmed and optimised, 256-bit and 384-bit curves could fall below the 120-bit security target of its guideline. It adds that the work is not yet scientifically validated <a class="ref" href="#s19">[19]</a>.</li>
+<li>CERT-In: AI is “increasingly demonstrating the potential to identify weaknesses in existing cryptographic systems” <a class="ref" href="#s12">[12]</a>.</li>
+<li>Israel's National Cyber Directorate, as reported: “Recent developments may bring forward threats to the encryption systems” <a class="ref" href="#s15">[15]</a>.</li>
+</ul>
+<p><span class="badge inference">Assessment</span> New mathematics needs no new hardware and can, in principle, affect any family of algorithms, post-quantum ones included. The method paper therefore treats cryptography as a perishable asset: plan as if any algorithm in use could lose its security margin with little warning <a class="ref" href="#s1">[1]</a>, <a class="ref" href="#s2">[2]</a>. This is a planning stance, not a finding about any algorithm.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>List the outside parties that can set a date for you: browser and operating-system vendors, certificate authorities, cloud providers, sector profile owners, supervisors. Ask each for its plan in writing.</p>
+</section>
+
+<!-- 03 -->
+<section class="ce-sec" id="method" aria-labelledby="h-method">
+<h2 id="h-method"><span class="pc-num">03</span>The method in five steps</h2>
+<p class="ce-short">From inventory to timeline. Each step has a result; each result becomes a work package.</p>
+<ol class="ce-steps">
+<li><span class="n">1</span><b>Segment</b>Divide the organisation or sector into segments with similar switch times. Capture every function, also those without known cryptography.<span class="res">Result: a segment map.</span></li>
+<li><span class="n">2</span><b>Inventory</b>A cryptographic bill of materials (CBOM) per segment, by process.<span class="res">Result: a CBOM per segment.</span></li>
+<li><span class="n">3</span><b>Assess</b>Risk per segment and the time a switch takes.<span class="res">Result: a ranked list.</span></li>
+<li><span class="n">4</span><b>Choose a path</b>Upgrade, retrofit or substitution, per segment.<span class="res">Result: a path per segment.</span></li>
+<li><span class="n">5</span><b>Schedule and exercise</b>Dates, evidence, and a drill.<span class="res">Result: a timeline and a drill report.</span></li>
+</ol>
+<p class="ce-cross"><strong>Across all steps:</strong> the identity and trust layer (who an organisation is and what it may do), the trust anchors (root certificates and registers that every check depends on), and the emergency plan.</p>
+<p class="ce-limit">The five-step structure is the <span class="badge inference">Assessment</span> of Spherity Research. Its parts (inventory per process, exposure classes, update channels, the time rule, agility levels) come from the method paper <a class="ref" href="#s1">[1]</a>. The first three steps match the BSI's three steps: inventory dependencies, assess risk, prioritise and begin <a class="ref" href="#s8">[8]</a>.</p>
+
+<h3>Step 1: Segments</h3>
+<p>In the worked case, five segments and one cross-cutting layer cover the sector <span class="badge inference">Assessment</span>:</p>
+<ul>
+<li><strong>Office IT and web:</strong> websites, portals, file transfer, e-mail. Switch time: weeks to months.</li>
+<li><strong>B2B market communication:</strong> regulated data exchange between market participants. Switch time: months for a classical change; no post-quantum path specified.</li>
+<li><strong>Metering and edge gateways:</strong> smart-metering gateways and their PKI. Switch time: years.</li>
+<li><strong>Grid and system operation:</strong> control centres, schedules, grid-stability instructions, dispatch and control plans. Switch time: years.</li>
+<li><strong>Field devices and control:</strong> controllable loads, inverters, control boxes. Switch time: years, often hardware replacement.</li>
+</ul>
+
+<h3>Step 2: A CBOM by process</h3>
+<p>Record, for each process: the mechanism (TLS, signed messages, a security module), the algorithm and key size, the exposure, the update channel, how agile it is today, the fallback, and the owner. ENISA calls mapping cryptographic dependencies with a CBOM “a solid first step” <a class="ref" href="#s16">[16]</a>. The EU roadmap recommends a standard format such as CBOM <a class="ref" href="#s21">[21]</a>. Germany's federal guideline names CycloneDX-based CBOMs and asks for the initial inventory by the end of 2026 <a class="ref" href="#s22">[22]</a>.</p>
+<table class="ce-table">
+<caption>Update channels: how fast an algorithm can be changed (method paper, Table 2 <a class="ref" href="#s1">[1]</a>)</caption>
+<thead><tr><th scope="col">Channel</th><th scope="col">Example</th><th scope="col">Time to change an algorithm</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Channel">U1 Server configuration</th><td data-label="Example">Market-communication servers, cloud key management, organisational wallets</td><td data-label="Time to change an algorithm">Days to weeks</td></tr>
+<tr><th scope="row" data-label="Channel">U2 Software with over-the-air update</th><td data-label="Example">Phones, browsers, apps</td><td data-label="Time to change an algorithm">Weeks to months</td></tr>
+<tr><th scope="row" data-label="Channel">U3 Firmware with a fixed root of trust</th><td data-label="Example">Controllers, gateways, vehicles, IoT devices</td><td class="hi" data-label="Time to change an algorithm">Years; may need hardware replacement</td></tr>
+<tr><th scope="row" data-label="Channel">U4 Issued physical credentials</th><td data-label="Example">Identity cards, health cards, payment cards</td><td data-label="Time to change an algorithm">One reissue cycle, about 3 to 10 years</td></tr>
+<tr><th scope="row" data-label="Channel">U5 Embedded infrastructure without remote update</th><td data-label="Example">Meters, industrial plant, satellites</td><td class="hi" data-label="Time to change an algorithm">15 to 25 years</td></tr>
+<tr><th scope="row" data-label="Channel">U6 Records already signed</th><td data-label="Example">Contracts, certificates, logs</td><td data-label="Time to change an algorithm">Cannot be changed; only re-anchored before a break</td></tr>
+<tr><th scope="row" data-label="Channel">U7 Systems without an upgrade authority</th><td data-label="Example">Public ledgers</td><td data-label="Time to change an algorithm">Bounded by social coordination</td></tr>
+</tbody>
+</table>
+<p>One trap: the update paradox. A device with remote update trusts a firmware signature. If that signature algorithm falls, the update channel becomes the attack path <a class="ref" href="#s1">[1]</a>.</p>
+<div class="ce-box">
+<h3>Worked case: what an inventory of one electricity sector showed</h3>
+<p>From public specifications, not measured on devices <a class="ref" href="#s1">[1]</a>:</p>
+<ul>
+<li><strong>One curve carries three segments.</strong> A single 256-bit curve (brainpoolP256r1) secures the B2B market communication between market participants, the smart-metering gateways and the gateway channel to controllable devices.</li>
+<li><strong>No second algorithm.</strong> The market-communication profile states that the curve “MUST” be this one and names no alternative. A revision of the profile is the only mechanism; no documented fallback was found.</li>
+<li><strong>Foresight in the hardware.</strong> Gateway security modules must already support larger curves (384 and 512 bits, and P-384). Whether deployed firmware can use them is not verified.</li>
+<li><strong>No post-quantum path in the field.</strong> The guideline for the gateways names no post-quantum mechanism.</li>
+<li><strong>Rehearsed manual procedures exist.</strong> Voice systems with backup power, a backup control room and a cascade between grid levels. The emergency plan builds on them.</li>
+</ul>
+<p>The paper's summary: the sector is fast where it has not prepared, and prepared where it is slow. That this curve is affected by the December reports is a <strong>planning assumption, not a fact</strong>. No published finding names it <a class="ref" href="#s1">[1]</a>.</p>
+</div>
+<p class="ce-do"><strong class="tag">Do now</strong>Start the CBOM with the processes that carry physical effect or authority between organisations. Ask your three most important suppliers for algorithm, key size and update path per product.</p>
+</section>
+
+<!-- 04 -->
+<section class="ce-sec" id="risk" aria-labelledby="h-risk">
+<h2 id="h-risk"><span class="pc-num">04</span>Risk and timing</h2>
+<p class="ce-short">Deadline minus switch time gives the start. Where the switch takes years, it starts now.</p>
+<h3>Two threats</h3>
+<p>The method paper names the two risks <a class="ref" href="#s1">[1]</a>. <strong>Harvest now, decrypt later (HNDL):</strong> traffic recorded today is decrypted once the algorithm falls; this is a loss of confidentiality. <strong>Trust now, forge later (TNFL):</strong> once a signature algorithm falls, commands, firmware and certificates can be forged; this is a loss of authenticity. The NSA points at both: adversaries “are already collecting encrypted information to decrypt once the capabilities become available”, and firmware signatures and hardware roots of trust “may be difficult to update throughout a device’s operational lifetime” <a class="ref" href="#s5">[5]</a>. For infrastructure the second weighs more. A decrypted archive is a later loss. A forged command acts at once, with physical effect <a class="ref" href="#s1">[1]</a>.</p>
+<table class="ce-table">
+<caption>Risk per segment in the worked case. Spherity Research assessment after the method paper; each operator must check its own.</caption>
+<thead><tr><th scope="col">Segment</th><th scope="col">HNDL (confidentiality)</th><th scope="col">TNFL (authenticity)</th><th scope="col">Switch time</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Segment">Office IT and web</th><td class="hi" data-label="HNDL (confidentiality)">High: contracts, customer data</td><td class="md" data-label="TNFL (authenticity)">Medium</td><td data-label="Switch time">Weeks to months</td></tr>
+<tr><th scope="row" data-label="Segment">B2B market communication</th><td class="md" data-label="HNDL (confidentiality)">Medium</td><td class="md" data-label="TNFL (authenticity)">Medium: processes can be deferred</td><td data-label="Switch time">Months (classical); post-quantum path open</td></tr>
+<tr><th scope="row" data-label="Segment">Metering and edge gateways</th><td class="md" data-label="HNDL (confidentiality)">Medium</td><td class="hi" data-label="TNFL (authenticity)">High: administration, firmware, PKI</td><td data-label="Switch time">Years</td></tr>
+<tr><th scope="row" data-label="Segment">Grid and system operation</th><td class="lo" data-label="HNDL (confidentiality)">Low: short-lived operating data</td><td class="hi" data-label="TNFL (authenticity)">High: commands, schedules</td><td data-label="Switch time">Years</td></tr>
+<tr><th scope="row" data-label="Segment">Field devices and control</th><td class="lo" data-label="HNDL (confidentiality)">Low</td><td class="hi" data-label="TNFL (authenticity)">High: switching many devices at once</td><td data-label="Switch time">Years; hardware replacement</td></tr>
+</tbody>
+</table>
+<p>Two rules follow <span class="badge inference">Assessment</span>:</p>
+<ol>
+<li><strong>Confidentiality first where an update suffices.</strong> Recording already happens. Switch on hybrid key exchange where a software update allows it.</li>
+<li><strong>Authenticity early where a forged command acts at once.</strong> Build a second route for critical messages before any break.</li>
+</ol>
+<h3>The time rule</h3>
+<p>Let <em>H</em> be the time an asset must stay confidential or verifiable, <em>M</em> the time needed to migrate it, and <em>T</em> the earliest credible date of the threat. Migrate first where <em>H</em> + <em>M</em> &gt; <em>T</em>. Most operators cannot observe <em>T</em>; <em>M</em> is the only variable they control. Where <em>M</em> cannot be made short, as in fielded hardware, the sector needs a way to operate while <em>M</em> runs. That is the emergency plan <a class="ref" href="#s1">[1]</a>.</p>
+<p>In plain words: the deadline minus the switch time gives the start date. The BSI asks that high-risk use cases move “as early as possible” <a class="ref" href="#s8">[8]</a>. For a segment whose switch takes eight years, a 2035 deadline means a start in 2027 at the latest.</p>
+<h3>The deadlines that exist</h3>
+<table class="ce-table">
+<caption>Published milestones (Documented). They are outer limits, and several authorities say they may move earlier.</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Milestone</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Source">EU coordinated roadmap (NIS Cooperation Group)</th><td data-label="Milestone">First steps and national roadmaps by 31 Dec 2026; high-risk use cases by the end of 2030; medium-risk by the end of 2035. For high-risk use cases, quantum-vulnerable public-key mechanisms “shall not be used stand-alone after the end of 2030” <a class="ref" href="#s21">[21]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">German federal guideline (BMDS, BMI, BSI)</th><td data-label="Milestone">Initial inventory by the end of 2026. The responsible bodies should adopt the deadlines as binding by the end of 2026, critical infrastructure included. A risk analysis must lead to a clear prioritisation and an emergency plan (“Notfallplan”) <a class="ref" href="#s22">[22]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">BSI TR-02102-1 (Jan 2026)</th><td data-label="Milestone">Classical key agreement alone recommended only until the end of 2031 (end of 2030 for very high protection needs); classical signatures expected only until the end of 2035 <a class="ref" href="#s23">[23]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">NIST IR 8547 (final, Oct 2026)</th><td data-label="Milestone">Quantum-vulnerable algorithms deprecated after 2030 and disallowed after 2035 <a class="ref" href="#s24">[24]</a>. A more aggressive timeline was announced on 3 Dec 2026 <a class="ref" href="#s9">[9]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">UK NCSC</th><td data-label="Milestone">Discovery and an initial plan by 2028; highest-priority migration by 2031; complete by 2035 <a class="ref" href="#s7">[7]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">Canadian Centre for Cyber Security</th><td data-label="Milestone">High-priority systems by 2031, the rest by 2035 <a class="ref" href="#s14">[14]</a>.</td></tr>
+<tr><th scope="row" data-label="Source">BaFin, for financial firms</th><td data-label="Milestone">A first board-approved roadmap by 30 Jun 2027; complete inventory by the end of 2028; critical systems by the end of 2030; all by the end of 2035 <a class="ref" href="#s17">[17]</a>.</td></tr>
+</tbody>
+</table>
+<p class="ce-limit"><span class="badge inference">Assessment</span> These dates will have to move earlier. The BSI already says so for the case of further AI progress <a class="ref" href="#s8">[8]</a>. How far is open.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>For each segment write down <em>H</em> and <em>M</em>. Mark every segment where the deadline minus the switch time lies in the past or within two years. Those start this quarter.</p>
+</section>
+
+<!-- 05 -->
+<section class="ce-sec" id="paths" aria-labelledby="h-paths">
+<h2 id="h-paths"><span class="pc-num">05</span>Three migration paths</h2>
+<p class="ce-short">The identity stays, the algorithm changes. Legacy is hardened; new systems are built crypto-agile from the start.</p>
+<div class="ce-cols">
+<div><h3>Upgrade</h3><p>A new profile or a software update in the existing system. Examples: hybrid key exchange in TLS 1.3 and SSH by update; a larger curve and an algorithm field in a sector profile; post-quantum mechanisms in control-system standards once they exist.</p><p class="ce-limit">Architecture, operators and legal basis stay <a class="ref" href="#s1">[1]</a>.</p></div>
+<div><h3>Retrofit (overlay)</h3><p>Existing messages and protocols stay unchanged. The sender's organisational wallet adds a detached signature over the message, with keys in a second algorithm family. The receiver matches it by message identifier and accepts only if both signatures are valid.</p><p class="ce-limit">In a pilot, a missing overlay signature triggers a call-back. It does not by itself reject a stability-critical message <a class="ref" href="#s1">[1]</a>.</p></div>
+<div><h3>Substitution</h3><p>A wallet-to-wallet exchange or a data space replaces the channel, first for new data exchanges.</p><p class="ce-limit">Waits for the proposed EU business-wallet regulation, its implementing acts and post-quantum profiles <a class="ref" href="#s1">[1]</a>.</p></div>
+</div>
+<p>The method paper's assessment: start upgrade and retrofit side by side now, and decide on substitution later. Field devices follow their own track: a field test of larger curves, post-quantum-capable procurement, and replacement in the device cycle <a class="ref" href="#s1">[1]</a>.</p>
+<h3>Rules that hold on every path</h3>
+<ul>
+<li><strong>Both must be valid.</strong> The BSI treats a hybrid signature as valid only “wenn sämtliche einzelnen Signaturen gültig sind” (if all individual signatures are valid) <a class="ref" href="#s23">[23]</a>. A verifier that accepts either proof alone is as weak as the weaker one <a class="ref" href="#s1">[1]</a>.</li>
+<li><strong>Agility is not negotiation.</strong> The EU roadmap warns not to confuse crypto agility with negotiating the cipher suite during a session, which “often leads to downgrade attacks” <a class="ref" href="#s21">[21]</a>.</li>
+<li><strong>Secure the update path first.</strong> Products with a lifetime beyond 2030 should be upgradable, and software and firmware updates should use post-quantum signatures <a class="ref" href="#s21">[21]</a>.</li>
+<li><strong>Interim step-up is not the goal.</strong> Larger classical curves are a hedge. The BSI: increasing key lengths cannot replace the move to quantum-safe cryptography and should not delay it <a class="ref" href="#s19">[19]</a>.</li>
+</ul>
+<div class="ce-box wallet">
+<h3>Where business wallets fit</h3>
+<p>An organisational wallet holds the identity, roles and authority of an organisation, with keys in two algorithm families. It is software on a fast update channel (U1), so it can change its algorithm without changing the identity. That makes it a candidate for the retrofit path and for the authorised second channel of the emergency plan <span class="badge proposition">Proposal</span> <a class="ref" href="#s1">[1]</a>. It does not reach field devices. It complements call-back, pre-shared keys and paper; it does not replace them. Not yet tested in a sector exercise. The EU business-wallet regulation is a proposal; its status and the channel design are on the <a href="../business-wallet/">business-wallet page</a>.</p>
+<p class="ce-limit"><strong>Disclosure.</strong> Spherity develops wallet and identity software and has a commercial interest in this path.</p>
+</div>
+<p class="ce-do"><strong class="tag">Do now</strong>Assign one path to each segment. Where the answer is “upgrade”, ask the profile owner or vendor for a date. Where no update path exists, write the field device into the procurement and replacement plan.</p>
+</section>
+
+<!-- 06 -->
+<section class="ce-sec" id="plan" aria-labelledby="h-plan">
+<h2 id="h-plan"><span class="pc-num">06</span>The emergency plan</h2>
+<p class="ce-short">Built in advance, run in parallel to the migration, declared by the authorities, exercised every year.</p>
+<p><strong>Design goal.</strong> Keep the system stable and commands authentic when a signature or key-agreement algorithm can no longer be trusted. <strong>Availability comes first:</strong> the plan never answers a cryptographic doubt by switching off the essential service. It moves authority to channels that do not depend on the doubted algorithm. Operation keeps running; processes that can wait may be suspended by the regulator <a class="ref" href="#s1">[1]</a>. Germany's federal guideline already asks for an emergency plan based on each organisation's risk analysis <a class="ref" href="#s22">[22]</a>; BaFin asks financial firms for emergency plans for cryptographic failure <a class="ref" href="#s17">[17]</a>.</p>
+
+<figure class="ce-fig">
+<svg class="wide" viewBox="0 0 1000 480" role="img" aria-labelledby="fx-w-title fx-w-desc">
+<title id="fx-w-title">The emergency plan runs in parallel to the migration</title>
+<desc id="fx-w-desc">Top lane, migration over years: CBOM, segments and risk, planning, phased implementation by upgrade, retrofit and substitution. Bottom lane, the emergency plan in parallel. Phase 0, prepare, is proactive and starts now: an accountable owner, a contact directory with call-back, an authorised second channel, a yearly exercise. A dashed line marks the declaration of a level by the authorities. After it, four reactive phases stand ready: 1 contain, within hours, critical operation keeps running; 2 operate in degraded mode, days to weeks, over independent channels; 3 recover, weeks to months, new trust anchors; 4 rebuild, months to years, two algorithm families. A banner reads: availability first, a doubt about an algorithm never switches off the essential service.</desc>
+<text class="fx-lane" x="20" y="28">MIGRATION · YEARS</text>
+<path class="fx-mig" d="M20 42 H210 L230 77 L210 112 H20 Z"/>
+<text class="fx-t" x="40" y="83">CBOM</text>
+<path class="fx-mig" d="M220 42 H420 L440 77 L420 112 H220 L240 77 Z"/>
+<text class="fx-t" x="258" y="83">Segments and risk</text>
+<path class="fx-mig" d="M430 42 H600 L620 77 L600 112 H430 L450 77 Z"/>
+<text class="fx-t" x="472" y="83">Planning</text>
+<path class="fx-mig" d="M610 42 H980 L980 112 H610 L630 77 Z"/>
+<text class="fx-t" x="650" y="72">Phased implementation</text>
+<text class="fx-s" x="650" y="94">upgrade · retrofit · substitution</text>
+<text class="fx-lane" x="20" y="160">EMERGENCY PLAN · RUNS IN PARALLEL</text>
+<text class="fx-n" x="20" y="186">PROACTIVE · FROM NOW</text>
+<rect class="fx-box prep" x="20" y="196" width="290" height="176" rx="4"/>
+<text class="fx-n" x="36" y="222">0</text>
+<text class="fx-t" x="56" y="222">Prepare</text>
+<text class="fx-s" x="36" y="252">· Accountable owner, inventory</text>
+<text class="fx-s" x="36" y="276">· Contact directory with call-back</text>
+<text class="fx-s" x="36" y="300">· Authorised second channel</text>
+<text class="fx-s" x="36" y="324">· Pre-shared keys, hash commitments</text>
+<text class="fx-s" x="36" y="348">· Yearly exercise, measured</text>
+<line class="fx-trig" x1="330" y1="150" x2="330" y2="380"/>
+<text class="fx-o" x="342" y="160">LEVEL DECLARED BY THE AUTHORITIES</text>
+<text class="fx-n" x="342" y="186">REACTIVE · STANDS READY</text>
+<rect class="fx-box react" x="342" y="196" width="148" height="176" rx="4"/>
+<text class="fx-n" x="356" y="222">1 · hours</text>
+<text class="fx-t" x="356" y="250">Contain</text>
+<text class="fx-s" x="356" y="280">Critical</text>
+<text class="fx-s" x="356" y="300">operation keeps</text>
+<text class="fx-s" x="356" y="320">running</text>
+<rect class="fx-box react" x="502" y="196" width="148" height="176" rx="4"/>
+<text class="fx-n" x="516" y="222">2 · days–weeks</text>
+<text class="fx-t" x="516" y="250">Degraded</text>
+<text class="fx-t" x="516" y="270">mode</text>
+<text class="fx-s" x="516" y="300">Over independent</text>
+<text class="fx-s" x="516" y="320">channels</text>
+<rect class="fx-box react" x="662" y="196" width="148" height="176" rx="4"/>
+<text class="fx-n" x="676" y="222">3 · weeks–months</text>
+<text class="fx-t" x="676" y="250">Recover</text>
+<text class="fx-s" x="676" y="280">New trust</text>
+<text class="fx-s" x="676" y="300">anchors</text>
+<rect class="fx-box react" x="822" y="196" width="158" height="176" rx="4"/>
+<text class="fx-n" x="836" y="222">4 · months–years</text>
+<text class="fx-t" x="836" y="250">Rebuild</text>
+<text class="fx-s" x="836" y="280">Two algorithm</text>
+<text class="fx-s" x="836" y="300">families</text>
+<path class="fx-arrow" d="M490 284 h10 M495 279 l5 5 -5 5 M650 284 h10 M655 279 l5 5 -5 5 M810 284 h10 M815 279 l5 5 -5 5"/>
+<rect class="fx-ban" x="20" y="404" width="960" height="56" rx="4"/>
+<text class="fx-bt" x="40" y="438">Availability first. A doubt about an algorithm never switches off the essential service.</text>
+</svg>
+<svg class="tall" viewBox="0 0 360 980" role="img" aria-labelledby="fx-t-title fx-t-desc">
+<title id="fx-t-title">The emergency plan runs in parallel to the migration</title>
+<desc id="fx-t-desc">Migration over years: CBOM, segments and risk, planning, phased implementation. In parallel the emergency plan: phase 0 prepare, from now, with an owner, a directory with call-back, an authorised second channel and a yearly exercise. After a level is declared by the authorities: 1 contain within hours, 2 degraded mode for days to weeks, 3 recover over weeks to months, 4 rebuild over months to years. Availability first.</desc>
+<text class="fx-lane" x="10" y="24">MIGRATION · YEARS</text>
+<rect class="fx-mig" x="10" y="36" width="340" height="130" rx="4"/>
+<text class="fx-t" x="26" y="64">CBOM</text>
+<text class="fx-t" x="26" y="90">→ Segments and risk</text>
+<text class="fx-t" x="26" y="116">→ Planning</text>
+<text class="fx-t" x="26" y="142">→ Phased implementation</text>
+<text class="fx-lane" x="10" y="200">EMERGENCY PLAN · IN PARALLEL</text>
+<text class="fx-n" x="10" y="224">PROACTIVE · FROM NOW</text>
+<rect class="fx-box prep" x="10" y="234" width="340" height="170" rx="4"/>
+<text class="fx-t" x="26" y="262">0 · Prepare</text>
+<text class="fx-s" x="26" y="290">· Accountable owner, inventory</text>
+<text class="fx-s" x="26" y="314">· Contact directory with call-back</text>
+<text class="fx-s" x="26" y="338">· Authorised second channel</text>
+<text class="fx-s" x="26" y="362">· Pre-shared keys, hash commitments</text>
+<text class="fx-s" x="26" y="386">· Yearly exercise, measured</text>
+<line class="fx-trig" x1="10" y1="428" x2="350" y2="428"/>
+<text class="fx-o" x="10" y="452">LEVEL DECLARED BY THE AUTHORITIES</text>
+<text class="fx-n" x="10" y="476">REACTIVE · STANDS READY</text>
+<rect class="fx-box react" x="10" y="488" width="340" height="80" rx="4"/>
+<text class="fx-t" x="26" y="516">1 · Contain</text><text class="fx-n" x="334" y="516" text-anchor="end">hours</text>
+<text class="fx-s" x="26" y="546">Critical operation keeps running</text>
+<rect class="fx-box react" x="10" y="580" width="340" height="80" rx="4"/>
+<text class="fx-t" x="26" y="608">2 · Degraded mode</text><text class="fx-n" x="334" y="608" text-anchor="end">days–weeks</text>
+<text class="fx-s" x="26" y="638">Over independent channels</text>
+<rect class="fx-box react" x="10" y="672" width="340" height="80" rx="4"/>
+<text class="fx-t" x="26" y="700">3 · Recover</text><text class="fx-n" x="334" y="700" text-anchor="end">weeks–months</text>
+<text class="fx-s" x="26" y="730">New trust anchors</text>
+<rect class="fx-box react" x="10" y="764" width="340" height="80" rx="4"/>
+<text class="fx-t" x="26" y="792">4 · Rebuild</text><text class="fx-n" x="334" y="792" text-anchor="end">months–years</text>
+<text class="fx-s" x="26" y="822">Two algorithm families</text>
+<rect class="fx-ban" x="10" y="870" width="340" height="92" rx="4"/>
+<text class="fx-bt" x="26" y="902">Availability first.</text>
+<text class="fx-s" x="26" y="928" style="fill:#2ef0bf">A doubt about an algorithm never</text>
+<text class="fx-s" x="26" y="948" style="fill:#2ef0bf">switches off the essential service.</text>
+</svg>
+<figcaption>The emergency plan runs in parallel to the migration. Phase 0 is built now; phases 1 to 4 stand ready until the authorities declare a level. After the method paper <a class="ref" href="#s1">[1]</a>; the figure is a <span class="badge proposition">Proposal</span>, not yet exercised.</figcaption>
+</figure>
+
+<h3>Proactive now, reactive after a declaration</h3>
+<p>The plan has three trigger levels <a class="ref" href="#s1">[1]</a>: <strong>Watch</strong> (a credible report of a weakness), <strong>Prepare</strong> (an agency advisory, with or without content) and <strong>Act</strong> (a confirmed break or active exploitation). In critical infrastructure, the national authorities declare and withdraw the levels, bound to their own advisories. A declaration counts only when it is confirmed on a second channel against the directory, so that a forged declaration cannot suspend processes or close interfaces. The method paper reads December 2026 as level “prepare” for 256-bit curves, and leaves the declaration to the authorities <a class="ref" href="#s1">[1]</a>.</p>
+
+<h3>The five phases</h3>
+<table class="ce-table">
+<caption>The plan by phase, in generic terms (method paper, section 6.2 <a class="ref" href="#s1">[1]</a>). Proposal, not exercised.</caption>
+<thead><tr><th scope="col">Phase</th><th scope="col">When</th><th scope="col">What happens</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Phase">0 Prepare</th><td data-label="When">Now; quick wins within 90 days</td><td data-label="What happens">Inventory, and every message type marked stability-critical or deferrable. An authenticated directory of who may instruct whom, with call-back numbers, exchanged in person or on paper; its hash published; one-time code lists for voice confirmation. Pre-shared symmetric keys between control centres and key counterparts, distributed physically and kept in hardware. Hash commitments to restoration plans, the directory, firmware images and the next public keys. Trigger levels agreed. Limits that need no cryptography: rate limits, plausibility checks, a ceiling on the load that any one channel can switch, enforced in the device or at the access point. A first table-top drill.</td></tr>
+<tr><th scope="row" data-label="Phase">1 Contain</th><td data-label="When">Hours after “act”</td><td data-label="What happens">Stop accepting the doubted algorithm where a second one is deployed. <strong>Two-channel rule:</strong> a digital instruction with physical effect between organisations counts only with a call-back to the directory number and a code from the paper list, or with a code under the pre-shared key. Freeze remote firmware updates and certificate issuance that rest only on the doubted algorithm; keep certificates that expire during the freeze accepted. Close only external interfaces that rest solely on that algorithm and that operation does not need, such as remote maintenance, vendor access and office links. Hold small devices on their last valid schedule or a safe default. The regulator may suspend processes that can wait.</td></tr>
+<tr><th scope="row" data-label="Phase">2 Degraded mode</th><td data-label="When">Days to weeks</td><td data-label="What happens">Operation runs through the symmetric overlay and the existing voice and manual procedures. Commercial processes run on a reduced, manual set. A daily situation report goes to operators, the regulator and the national cybersecurity authority.</td></tr>
+<tr><th scope="row" data-label="Phase">3 Recover</th><td data-label="When">Weeks to months</td><td data-label="What happens">The sector PKI issues new roots: hash-based signatures for roots, two families for end entities. The second channel is extended from its existing base; it is never introduced from nothing weeks after a break. Onboarding uses the out-of-band directory. Devices that received larger-curve keys before the event switch to them; the rest are replaced in the order of the power behind them.</td></tr>
+<tr><th scope="row" data-label="Phase">4 Rebuild</th><td data-label="When">Months to years</td><td data-label="What happens">Sector rules require two algorithm families, algorithm policy as data, an inventory duty and a yearly drill. Procurement requires an upgrade path in every security module. The target architecture is built; voice, paper and pre-shared keys stay as the independent route.</td></tr>
+</tbody>
+</table>
+
+<h3>What must stay authentic, and what can wait</h3>
+<p>In the worked case, seven kinds of information are stability-critical <a class="ref" href="#s1">[1]</a>: switching and control commands, set-points and reserve activation; grid-stability instructions; schedules; restoration and black-start coordination; device administration and firmware; certificates and trust anchors; contact and authority lists (who may instruct whom). Commercial messages such as customer switching, metering data and billing can be deferred and settled later.</p>
+
+<h3>Roles fixed in advance</h3>
+<table class="ce-table">
+<caption>Roles in generic terms (after the method paper, Table 9 <a class="ref" href="#s1">[1]</a>)</caption>
+<thead><tr><th scope="col">Actor</th><th scope="col">Task</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Actor">Regulator and national cybersecurity authority</th><td data-label="Task">Trigger levels, their declaration and withdrawal, confirmed on a second channel; the standing rule on suspending deferrable processes and the order of catch-up; sector rules; governance of the shared hash log.</td></tr>
+<tr><th scope="row" data-label="Actor">System operators (transmission level)</th><td data-label="Task">Lead for system operation; the directory; pre-shared keys with connected operators and large producers.</td></tr>
+<tr><th scope="row" data-label="Actor">Network operators (distribution level)</th><td data-label="Task">The cascade downwards; ceilings on switchable power; replacement of field devices.</td></tr>
+<tr><th scope="row" data-label="Actor">Producers and aggregators</th><td data-label="Task">Call-back procedures; safe defaults for remote control.</td></tr>
+<tr><th scope="row" data-label="Actor">Device administrators</th><td data-label="Task">Firmware freeze; device inventory; update or replacement.</td></tr>
+<tr><th scope="row" data-label="Actor">Sector PKI</th><td data-label="Task">New roots; cross-certification; emergency revocation; a rule for certificates that expire during a freeze.</td></tr>
+<tr><th scope="row" data-label="Actor">Associations</th><td data-label="Task">The reduced process set for commercial exchange; the drill programme.</td></tr>
+</tbody>
+</table>
+
+<h3>The exercise</h3>
+<p>A plan that has not been exercised is a document. Run a yearly drill with a measured switch-over time: internally for every organisation, and as a sector exercise with the regulator for critical infrastructure <a class="ref" href="#s1">[1]</a>. The model exists: EU rules require yearly tests of communication systems and of the power supply to the main and backup control rooms in the electricity sector <a class="ref" href="#s26">[26]</a>. The exercise should test the call-back against the directory, the two-channel rule, a forged declaration, and the time to switch one critical exchange to the second channel.</p>
+<p class="ce-limit"><strong>What the plan does not claim.</strong> It is a design and has not been exercised. Isolation and manual operation reduce efficiency and, in the method paper's assessment, cannot run for long with today's share of distributed generation. Contact lists, key material and site-specific switching sequences stay with each operator <a class="ref" href="#s1">[1]</a>.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>Check the call-back numbers of your five most important counterparts this month, on a channel that does not depend on your office IT. Then hold a two-hour table-top drill: “Level act declared for one algorithm at 06:00.”</p>
+</section>
+
+<!-- 07 -->
+<section class="ce-sec" id="sectors" aria-labelledby="h-sectors">
+<h2 id="h-sectors"><span class="pc-num">07</span>Across sectors</h2>
+<p class="ce-short">Every sector has a system that must keep running, messages between organisations that must stay authentic, and someone outside who can set the date.</p>
+<table class="ce-table">
+<caption>Transfer of the method. Cells with a source are Documented; all other cells are Spherity Research assessment.</caption>
+<thead><tr><th scope="col">Sector</th><th scope="col">Critical system that keeps running</th><th scope="col">Cross-organisation messages that must stay authentic</th><th scope="col">External date setter</th><th scope="col">Availability rule</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Sector">Energy</th><td data-label="Critical system that keeps running">Control centres, substations, generation, smart-metering gateways</td><td data-label="Cross-organisation messages that must stay authentic">Grid-stability instructions, schedules, dispatch and control plans, reserve activation, restoration coordination <a class="ref" href="#s1">[1]</a></td><td data-label="External date setter">Sector regulator and profile owner; national cybersecurity authority; browser and OS vendors for web systems <a class="ref" href="#s11">[11]</a></td><td data-label="Availability rule">Never switch the grid off because of a cryptographic doubt <a class="ref" href="#s1">[1]</a></td></tr>
+<tr><th scope="row" data-label="Sector">Water and wastewater</th><td data-label="Critical system that keeps running">Treatment, pumping and dosing control</td><td data-label="Cross-organisation messages that must stay authentic">Operating instructions to contractors, quality alerts to health authorities, mutual aid between utilities</td><td data-label="External date setter">Regulator, national authority, vendor firmware cycles</td><td data-label="Availability rule">Supply and treatment continue; hold safe set-points</td></tr>
+<tr><th scope="row" data-label="Sector">Health</th><td data-label="Critical system that keeps running">Hospital and practice systems, the national health network, medical devices</td><td data-label="Cross-organisation messages that must stay authentic">Prescriptions, referrals, access to records, lab results</td><td data-label="External date setter">National health-network operator: RSA-only connectors were still counted after the switch to elliptic curves, 1,449 on 2 Jan 2026 <a class="ref" href="#s25">[25]</a></td><td data-label="Availability rule">Care continues; a cryptographic doubt never blocks treatment <a class="ref" href="#s1">[1]</a></td></tr>
+<tr><th scope="row" data-label="Sector">Transport and logistics</th><td data-label="Critical system that keeps running">Signalling and train control, vehicle and tachograph PKIs, ports and airports</td><td data-label="Cross-organisation messages that must stay authentic">Train-control key distribution, safety messages, cargo and customs declarations</td><td data-label="External date setter">EU-level root authorities: the tachograph root in use is on a 256-bit curve, its certificate runs to 14 Sep 2052 <a class="ref" href="#s1">[1]</a></td><td data-label="Availability rule">Degraded operating modes and manual checks (not verified <a class="ref" href="#s1">[1]</a>)</td></tr>
+<tr><th scope="row" data-label="Sector">Telecoms</th><td data-label="Critical system that keeps running">Core network, signalling, network management</td><td data-label="Cross-organisation messages that must stay authentic">Interconnection between carriers, emergency-call routing, notices to authorities</td><td data-label="External date setter">Standards bodies, equipment vendors, the national regulator</td><td data-label="Availability rule">Emergency calls and core routing stay up</td></tr>
+<tr><th scope="row" data-label="Sector">Finance</th><td data-label="Critical system that keeps running">Payment, clearing and settlement</td><td data-label="Cross-organisation messages that must stay authentic">Payment instructions, settlement messages, supervisory reports</td><td data-label="External date setter">The supervisor: a board-approved roadmap by 30 Jun 2027, emergency plans for cryptographic failure <a class="ref" href="#s17">[17]</a></td><td data-label="Availability rule">Settlement continues; deferrable processes wait</td></tr>
+<tr><th scope="row" data-label="Sector">Public administration (B2G)</th><td data-label="Critical system that keeps running">Registers, electronic identity, tax and customs portals</td><td data-label="Cross-organisation messages that must stay authentic">Warnings and orders from authorities to operators, registrations, reporting duties</td><td data-label="External date setter">National guidelines with binding deadlines <a class="ref" href="#s22">[22]</a>; for US federal systems, OMB M-26-15 via NIST IR 8547 <a class="ref" href="#s24">[24]</a></td><td data-label="Availability rule">The authority's warning must stay authentic and reachable</td></tr>
+</tbody>
+</table>
+<p>Three elements transfer to every sector the method paper examined: the inventory, the authenticated out-of-band directory, and hash commitments made in advance. None of them needs a new algorithm. All three can start now <a class="ref" href="#s1">[1]</a>. The paper tested health and transport; water, telecoms, finance and public administration are a transfer by Spherity Research and not studied in detail <span class="badge inference">Assessment</span>.</p>
+<p>The exposure differs by sector. In electricity the main threat is a forged command. In health it is recorded traffic and stored records that stay sensitive for decades, so hybrid key establishment belongs in phase 0, not in recovery <a class="ref" href="#s1">[1]</a>.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>Fill in this table for your own organisation, one row per critical service. If a cell stays empty, that is the first task.</p>
+</section>
+
+<!-- 08 -->
+<section class="ce-sec" id="authorities" aria-labelledby="h-auth">
+<h2 id="h-auth"><span class="pc-num">08</span>What authorities recommend now</h2>
+<p class="ce-short">Begin now. Inventory first. High risk first. Build agility. Be ready to act.</p>
+<table class="ce-table">
+<caption>Recommendations, as published (Documented unless marked)</caption>
+<thead><tr><th scope="col">Authority</th><th scope="col">Recommendation</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Authority">BSI (Germany)</th><td data-label="Recommendation">Three steps: inventory cryptographic dependencies; assess the risk; prioritise and begin. High-risk use cases as early as possible. Where PQC is not possible soon, curves of at least 384 bits. Its guideline requires crypto agility for systems with confidential data that need long-term protection; hybrid signatures count only if all are valid.</td><td data-label="Source"><a class="ref" href="#s8">[8]</a> <a class="ref" href="#s19">[19]</a> <a class="ref" href="#s23">[23]</a></td></tr>
+<tr><th scope="row" data-label="Authority">BMDS, BMI, BSI (German federal guideline)</th><td data-label="Recommendation">Inventory by the end of 2026; deadlines to be made binding, critical infrastructure included; a prioritisation and an emergency plan based on a risk analysis; PQC and crypto agility in procurement.</td><td data-label="Source"><a class="ref" href="#s22">[22]</a></td></tr>
+<tr><th scope="row" data-label="Authority">ANSSI (France)</th><td data-label="Recommendation">Curves of at least 384 bits and RSA of at least 3072 bits as a transitional precaution; hybrid post-quantum key exchange as soon as possible; an inventory of cryptographic uses now.</td><td data-label="Source"><a class="ref" href="#s20">[20]</a></td></tr>
+<tr><th scope="row" data-label="Authority">UK NCSC</th><td data-label="Recommendation">Urgent action; PQC profiles for TLS; ask cloud providers for their plans; highest-priority actions by 1 Jan 2031.</td><td data-label="Source"><a class="ref" href="#s6">[6]</a> <a class="ref" href="#s7">[7]</a></td></tr>
+<tr><th scope="row" data-label="Authority">NIST (US)</th><td data-label="Recommendation">Aggressively accelerate, prioritise high-risk and critical systems; deprecate after 2030, disallow after 2035; a more aggressive timeline announced; build long-term cryptographic agility.</td><td data-label="Source"><a class="ref" href="#s9">[9]</a> <a class="ref" href="#s24">[24]</a></td></tr>
+<tr><th scope="row" data-label="Authority">NSA (US)</th><td data-label="Recommendation">Immediately accelerate for national security systems; inventory public-key algorithms; triage equipment that cannot be patched. <span class="badge documented">Documented</span></td><td data-label="Source"><a class="ref" href="#s5">[5]</a></td></tr>
+<tr><th scope="row" data-label="Authority">EU roadmap (NIS Cooperation Group)</th><td data-label="Recommendation">First steps by the end of 2026; high risk by 2030; medium by 2035; standardised hybrid solutions where feasible; CBOM; a quantum-safe upgrade path; involve the supply chain. Inventories are a “no-regret” move.</td><td data-label="Source"><a class="ref" href="#s21">[21]</a></td></tr>
+<tr><th scope="row" data-label="Authority">ENISA (EU)</th><td data-label="Recommendation">Crypto agility; hybridisation; map dependencies with a CBOM; a risk-based approach; “be ready to act if and when needed”; follow national authorities.</td><td data-label="Source"><a class="ref" href="#s16">[16]</a></td></tr>
+<tr><th scope="row" data-label="Authority">Canadian Centre for Cyber Security</th><td data-label="Recommendation">An executive lead and governance; inventory across systems, hardware, firmware and third-party products; high priority by 2031; crypto agility.</td><td data-label="Source"><a class="ref" href="#s14">[14]</a></td></tr>
+<tr><th scope="row" data-label="Authority">CERT-In (India)</th><td data-label="Recommendation">Inventory of algorithms, certificates, keys and protocols; prioritise systems with quantum-vulnerable algorithms; crypto agility across applications, hardware and firmware; hybrid during the transition.</td><td data-label="Source"><a class="ref" href="#s12">[12]</a></td></tr>
+<tr><th scope="row" data-label="Authority">BaFin and ECB (finance)</th><td data-label="Recommendation">Board ownership; dated roadmap and inventory; crypto agility; emergency plans for cryptographic failure.</td><td data-label="Source"><a class="ref" href="#s17">[17]</a> <a class="ref" href="#s18">[18]</a></td></tr>
+</tbody>
+</table>
+<div class="ce-cols">
+<div><h3>Where they agree</h3><ul><li>Begin now; inventory first.</li><li>High-risk and critical systems first.</li><li>Build crypto agility.</li><li>2035 as the outer date for most systems.</li></ul></div>
+<div><h3>Where they differ</h3><ul><li>Intermediate dates: 2030 or 2031.</li><li>Larger classical curves as an interim step: the BSI and ANSSI advise it; most others say nothing.</li><li>Wording of urgency: from “immediately” to “a measured approach”.</li></ul></div>
+<div><h3>What few say yet</h3><ul><li>What an operator does if an algorithm falls before it is replaced.</li><li>Who declares that, and how the declaration is authenticated.</li><li>Exceptions: the German guideline and BaFin name an emergency plan <a class="ref" href="#s17">[17]</a> <a class="ref" href="#s22">[22]</a>.</li></ul></div>
+</div>
+<p class="ce-do"><strong class="tag">Do now</strong>Follow your national authority first, as ENISA advises <a class="ref" href="#s16">[16]</a>. Where it has not yet spoken on emergency planning, ask it who will declare a trigger level for your sector.</p>
+</section>
+
+<!-- 09 -->
+<section class="ce-sec" id="roadmap" aria-labelledby="h-roadmap">
+<h2 id="h-roadmap"><span class="pc-num">09</span>First 90 days, 12 months, 36 months</h2>
+<p class="ce-short">Decide the order once. Start with what helps whatever the threat turns out to be.</p>
+<p class="ce-limit"><span class="badge proposition">Proposal</span> Spherity Research, after the method paper's priorities and its first 30 and 90 days <a class="ref" href="#s1">[1]</a>. Dates are planning assumptions, not forecasts. Each operator must test this against its own systems.</p>
+<div class="ce-cols">
+<div><h3>First 90 days</h3>
+<ul class="ce-check">
+<li>Board names one accountable lead (day 30).</li>
+<li>Suppliers of critical systems state algorithm, key size and update path (day 30).</li>
+<li>Call-back numbers checked with each direct counterpart (day 30).</li>
+<li>Inventory of the stability-critical processes complete.</li>
+<li>Directory and code lists exchanged; the two-channel rule in the operating instructions.</li>
+<li>Hash commitments to own records made; exchange of pre-shared keys started.</li>
+<li>Ceilings on switchable power defined.</li>
+<li>One table-top drill held.</li>
+<li>Draft of the own migration plan, with a key-rotation concept.</li>
+</ul></div>
+<div><h3>12 months</h3>
+<ul class="ce-check">
+<li>Sector profiles admit a larger curve and an algorithm field for a second family.</li>
+<li>Field test of larger curves in deployed security modules.</li>
+<li>Pilot of an authorised second channel among a few operators, with a drill.</li>
+<li>Trigger levels, who declares them, and how a declaration is authenticated.</li>
+<li>Standing rule to suspend deferrable processes, with the order of catch-up.</li>
+<li>Upgrade path, update rights and recovery as conditions of purchase.</li>
+<li>Hybrid key exchange where an update allows it.</li>
+</ul></div>
+<div><h3>36 months</h3>
+<ul class="ce-check">
+<li>Decision on the target architecture by regulator and authority.</li>
+<li>Second algorithm family in the sector profiles.</li>
+<li>Post-quantum path for field devices agreed with vendors.</li>
+<li>Hybrid or post-quantum certificates in the next root cycle.</li>
+<li>Second channel on all stability-critical exchanges.</li>
+<li>Yearly sector exercise, with measured switch-over times.</li>
+</ul></div>
+</div>
+<h3>Who decides</h3>
+<table class="ce-table">
+<caption>Who can act alone and who needs a sector decision (after the method paper, Table 10 <a class="ref" href="#s1">[1]</a>)</caption>
+<thead><tr><th scope="col">Who</th><th scope="col">Decides on</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Who">Operators and market participants, alone or with direct counterparts</th><td data-label="Decides on">Inventory; out-of-band fallback (directory, call-back, two-channel rule); pre-shared keys and hash commitments; limits that need no cryptography; procurement questions; the yearly internal drill.</td></tr>
+<tr><th scope="row" data-label="Who">Sector bodies and associations, profile owners</th><td data-label="Decides on">A second algorithm in sector profiles; a common inventory template; the reduced process set; the drill programme.</td></tr>
+<tr><th scope="row" data-label="Who">Regulator and national cybersecurity authority</th><td data-label="Decides on">Trigger levels and their declaration; binding deadlines; the rule to suspend deferrable processes; the target architecture; the yearly sector exercise.</td></tr>
+</tbody>
+</table>
+<p class="ce-limit">What can wait: a post-quantum path for field devices cannot be started by one operator, because none is specified; new sector roots are recovery measures. Waiting on these is cheap. Waiting on the inventory, the out-of-band fallback and the anchors set in advance is not, because they help only if they exist before a break <a class="ref" href="#s1">[1]</a>.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>Copy the 90-day list into your next management meeting. Give each line an owner and a date.</p>
+</section>
+
+<!-- 10 -->
+<section class="ce-sec" id="maturity" aria-labelledby="h-maturity">
+<h2 id="h-maturity"><span class="pc-num">10</span>Self-assessment of crypto agility</h2>
+<p class="ce-short">Where do your critical processes stand today? Most critical infrastructure sits at G0 or G1.</p>
+<p class="ce-limit"><span class="badge inference">Assessment</span> A self-assessment aid, not a certification or an audit result. Levels from the companion paper as restated in the method paper, Table 4 <a class="ref" href="#s1">[1]</a>, <a class="ref" href="#s2">[2]</a>.</p>
+<table class="ce-table">
+<caption>Agility levels G0 to G6, with a question to ask per process</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">Property</th><th scope="col">Ask</th></tr></thead>
+<tbody>
+<tr><th scope="row" data-label="Level">G0</th><td data-label="Property">Algorithm fixed in the design</td><td data-label="Ask">Does changing the algorithm need a new profile, release or device?</td></tr>
+<tr><th scope="row" data-label="Level">G1</th><td data-label="Property">Algorithm identified and negotiable</td><td data-label="Ask">Is the algorithm named in each message, and is downgrade prevented?</td></tr>
+<tr><th scope="row" data-label="Level">G2</th><td data-label="Property">Several algorithms in parallel; the verifier requires all</td><td data-label="Ask">Can a critical message carry two signatures from different families, and does the receiver reject it if one fails?</td></tr>
+<tr><th scope="row" data-label="Level">G3</th><td data-label="Property">Key and algorithm rotation without change of identifier</td><td data-label="Ask">Can you rotate to a new key type and keep your identity and registrations?</td></tr>
+<tr><th scope="row" data-label="Level">G4</th><td data-label="Property">Algorithm policy published as data and enforced by verifiers, with sunrise and sunset dates</td><td data-label="Ask">Can you withdraw an algorithm by changing configuration, not code?</td></tr>
+<tr><th scope="row" data-label="Level">G5</th><td data-label="Property">Root of trust can migrate without a single external party</td><td data-label="Ask">If your root provider is slow, can you still move?</td></tr>
+<tr><th scope="row" data-label="Level">G6</th><td data-label="Property">Evidence renewal: old signatures re-anchored before the break</td><td data-label="Ask">Are long-lived signed records re-anchored, for example by hash commitments made now?</td></tr>
+</tbody>
+</table>
+<p>In the worked case the method paper found G0 for B2B market communication, G1 for gateway TLS, and a step within one curve family for the sector PKI root <a class="ref" href="#s1">[1]</a>.</p>
+<p><span class="badge proposition">Proposal</span> Five pieces of evidence can make crypto agility testable in a rule or a contract: (1) a current inventory; (2) two algorithm families in place for critical messages; (3) a switch of algorithm without a change of identity; (4) a defined algorithm policy that verifiers enforce, without silent negotiation; (5) an emergency procedure that has been exercised.</p>
+<p class="ce-do"><strong class="tag">Do now</strong>Rate your five most critical processes from G0 to G6. Any process at G0 with a switch time of years goes to the top of the list.</p>
+</section>
+
+<!-- 11 -->
+<section class="ce-sec" id="limits" aria-labelledby="h-limits">
+<h2 id="h-limits"><span class="pc-num">11</span>Limits and open questions</h2>
+<ul>
+<li><strong>No break shown.</strong> No break of a standard key size has been shown. The content of the discoveries reported in December 2026 is not public. Everything said about 256-bit curves here is conditional.</li>
+<li><strong>A design, not a tested plan.</strong> The emergency plan and the second channel are proposals. Neither has been tested in a sector exercise.</li>
+<li><strong>Specifications, not fleets.</strong> The worked case reads public specifications. It shows what is permitted or required, not what is installed. Fleet data by key type are not published.</li>
+<li><strong>Transfer is assessment.</strong> The method paper studied electricity in depth and tested health and transport; the other sectors on this page are a transfer by Spherity Research.</li>
+<li><strong>Manual operation has limits.</strong> It cannot run for long with today's share of distributed generation.</li>
+<li><strong>Legal readings.</strong> Readings of rules on this page are not legal advice.</li>
+<li><strong>Interest.</strong> Spherity develops wallet and identity software and has a commercial interest in the retrofit path and the second channel.</li>
+</ul>
+<h3>Open questions</h3>
+<ul>
+<li>Who declares a trigger level in each sector, and how is the declaration authenticated?</li>
+<li>Which deployed security modules can use larger curves, and which chips can run post-quantum signatures at all?</li>
+<li>How are processes caught up after a suspension, and who sets the order?</li>
+<li>How much regulated traffic travels on each route, and in which algorithm family?</li>
+</ul>
+<p class="ce-do"><strong class="tag">Do now</strong>If you can answer one of these for your sector, the method paper invites that input <a class="ref" href="#s1">[1]</a>. <a href="https://www.spherity.com/contact">Contact Spherity Research</a>.</p>
+</section>
+
+<!-- 12 -->
+<section class="ce-sec" id="sources" aria-labelledby="h-sources">
+<h2 id="h-sources"><span class="pc-num">12</span>Sources</h2>
+<p class="ce-limit">All sources were opened on 20 December 2026 unless noted. Quotations belong to their publishers; German and French quotations are given with our translation.</p>
+<ol class="ce-sources">
+<li id="s1">C. Stöcker (Spherity GmbH): “A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case”, v1.0, Zenodo, 8 Dec 2026, CC BY 4.0. The method source of this page. <a href="https://doi.org/10.5281/zenodo.24966780">https://doi.org/10.5281/zenodo.24966780</a></li>
+<li id="s2">C. Stöcker (Spherity GmbH): “Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure”, v1.0, Zenodo, 8 Dec 2026, CC BY 4.0. <a href="https://doi.org/10.5281/zenodo.24966778">https://doi.org/10.5281/zenodo.24966778</a></li>
+<li id="s3">Spherity Research: “Cryptographic Resilience for Critical Infrastructure”, 8 Dec 2026. <a href="https://spherity.github.io/spherity-research/cryptographic-resilience-critical-infrastructure.html">https://spherity.github.io/spherity-research/cryptographic-resilience-critical-infrastructure.html</a></li>
+<li id="s4">Office of the National Cyber Director, NSA, CISA: “Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities”, 2 Dec 2026. <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities</a></li>
+<li id="s5">NSA: “NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”, press release, 2 Dec 2026, <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</a>; and Cybersecurity Advisory “Immediate Actions to Push Toward Post-Quantum”, PP-26-4956, version 1.0, December 2026, sections 1 and 6. <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF</a></li>
+<li id="s6">UK National Cyber Security Centre: “NCSC advises urgent action on migration to post-quantum cryptography”, 2 Dec 2026. <a href="https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography">https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography</a></li>
+<li id="s7">UK National Cyber Security Centre: “Timelines for migration to post-quantum cryptography”, 20 Mar 2025. <a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines">https://www.ncsc.gov.uk/guidance/pqc-migration-timelines</a></li>
+<li id="s8">BSI: “BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie”, press release, 3 Dec 2026 (German). <a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html">https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html</a></li>
+<li id="s9">NIST: “NIST Statement on Implications of Recent Research on Cryptographic Security”, 3 Dec 2026. <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security</a></li>
+<li id="s10">Google: “Keeping HTTPS Connections Safe in Chrome”, 3 Dec 2026, updated 11 Dec 2026. <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></li>
+<li id="s11">Chrome Root Program: announcement on the public CCADB list, 4 Dec 2026. <a href="https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o">https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o</a></li>
+<li id="s12">CERT-In: Advisory CIAD-2026-0063, “Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing”, 4 Dec 2026. <a href="https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&amp;VLCODE=CIAD-2026-0063">https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&amp;VLCODE=CIAD-2026-0063</a></li>
+<li id="s13">Anthropic and OpenAI: “Joint statement from Anthropic and OpenAI on recent advances in cryptography”, 5 Dec 2026. <a href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a></li>
+<li id="s14">Canadian Centre for Cyber Security: “Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats”, 5 Dec 2026. <a href="https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats">https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats</a></li>
+<li id="s15">The Times of Israel: “Israel urges faster shift to advanced encryption after AI finds weaknesses”, 6 Dec 2026 (press report on the National Cyber Directorate). <a href="https://www.timesofisrael.com/israel-urges-faster-shift-to-advanced-encryption-after-ai-finds-weaknesses/">https://www.timesofisrael.com/israel-urges-faster-shift-to-advanced-encryption-after-ai-finds-weaknesses/</a></li>
+<li id="s16">ENISA: “Impact of AI on Post Quantum Cryptography”, news item, 7 Dec 2026. <a href="https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography">https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography</a></li>
+<li id="s17">BaFin: Aufsichtsmitteilung 11/2026 (BA), “IKT-Risiken in Finanzunternehmen beim Übergang zur Post-Quanten-Kryptografie”, 7 Dec 2026 (German). <a href="https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html">https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html</a></li>
+<li id="s18">ECB Banking Supervision: F. Elderson, “Bank resilience in the age of AI and emerging risks to cryptography”, speech, 9 Dec 2026. <a href="https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html">https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html</a></li>
+<li id="s19">BSI: “Update: Auswirkungen fortschrittlicher KI-Modelle auf Kryptografie”, 15 Dec 2026, updated 18 Dec 2026 (German). <a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html">https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html</a></li>
+<li id="s20">ANSSI: “Courbes elliptiques et transition post-quantique”, 18 Dec 2026 (French). <a href="https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/">https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/</a></li>
+<li id="s21">NIS Cooperation Group, EU PQC Workstream: “A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography”, Part 1, v1.1, 11 Jun 2025, published by the European Commission. <a href="https://ec.europa.eu/newsroom/dae/redirection/document/117507">https://ec.europa.eu/newsroom/dae/redirection/document/117507</a></li>
+<li id="s22">BMDS, BMI, BSI: “Nationale Umsetzung der EU-Roadmap zur Umstellung auf Post-Quanten-Kryptografie”, joint guideline, 11 Sep 2026 (German). <a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf">https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf</a></li>
+<li id="s23">BSI: Technical Guideline TR-02102-1, “Kryptographische Verfahren: Empfehlungen und Schlüssellängen”, version 2026-01, 23 Jan 2026 (German). <a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR02102/BSI-TR-02102.pdf">https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR02102/BSI-TR-02102.pdf</a></li>
+<li id="s24">NIST: IR 8547, “Transition to Post-Quantum Cryptography Standards”, final, October 2026. <a href="https://csrc.nist.gov/pubs/ir/8547/final">https://csrc.nist.gov/pubs/ir/8547/final</a></li>
+<li id="s25">gematik: “TI-Verschlüsselung RSA/ECC: Hilfestellung für Einrichtungen”, news, 2 Jan 2026 (German). <a href="https://www.gematik.de/newsroom/news-detail/ti-verschluesselung-rsa-ecc-hilfestellung-fuer-einrichtungen">https://www.gematik.de/newsroom/news-detail/ti-verschluesselung-rsa-ecc-hilfestellung-fuer-einrichtungen</a></li>
+<li id="s26">European Commission: Commission Regulation (EU) 2017/2196 of 24 November 2017 establishing a network code on electricity emergency and restoration, Articles 41, 42, 44, 46, 48 and 49. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2196">https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2196</a></li>
+</ol>
+<h3>Evidence labels</h3>
+<ul class="pp-evidence"><li><span class="badge documented">Documented</span> Primary source, read</li><li><span class="badge reported">Reported</span> Named outlet</li><li><span class="badge statement">Statement</span> A company's own statement</li><li><span class="badge inference">Assessment</span> Spherity Research analysis</li><li><span class="badge proposition">Proposal</span> A design, not tested</li></ul>
+<p class="ce-limit">This page is analysis, not operational, legal or investment advice. Spherity develops wallet and identity software. Related: <a href="../patterns/#pqc-migration">pattern 09, PQC and AI cryptanalysis</a> · <a href="../business-wallet/">the business wallet as an authorised channel</a> · <a href="../">the map</a>.</p>
+</section>
+</main>
+
+<!-- fl-related:start --><section class="fl-related" aria-labelledby="fl-related-title"><div class="wrap"><h2 id="fl-related-title">Related Spherity Research</h2><ul><li><a href="https://spherity.github.io/spherity-research/cryptographic-resilience-critical-infrastructure.html">Cryptographic Resilience for Critical Infrastructure</a> <span class="fl-rel-d">the research topic: two papers and a management summary</span></li><li><a href="https://spherity.github.io/spherity-research/Spherity-Research-A-Cryptographic-Emergency-Plan-for-Critical-Infrastructure-v1.0.pdf">A cryptographic emergency plan for critical infrastructure</a> <span class="fl-rel-d">the method paper this page builds on (PDF, 65 pages)</span></li><li><a href="https://spherity.github.io/spherity-research/quantum-resilient-organizational-identity.html">Quantum-Resilient Organizational Identity</a> <span class="fl-rel-d">the PQC Corridor paper</span></li><li><a href="https://spherity.github.io/spherity-research/Securing-Digital-Identity-Quantum-Vulnerabilities.html">Securing Digital Identity and Verifiable Credential Wallets against Quantum Vulnerabilities</a> <span class="fl-rel-d">research paper</span></li><li><a href="https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html">Reading the Fault Lines</a> <span class="fl-rel-d">the weekly briefing, deck and method</span></li></ul></div></section><!-- fl-related:end -->
+<footer class="site"> <div class="wrap">
+<p><strong>Reading the Fault Lines</strong> is a weekly briefing by <a href="https://spherity.github.io/spherity-research/">Spherity Research</a>. This page sets out a method; the register and the map follow the week. <a href="../../cyber-defence-fault-lines-weekly-briefing.html">About the briefing, the deck and the method</a> · <a href="../">Back to the map</a></p>
+<p>Quotations and linked sources belong to their publishers. This page is analysis, not operational or legal advice. Spherity develops wallet and identity software.</p>
+<p>Text: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, Spherity Research / Spherity GmbH. Code: MIT. Spherity names and logos are not licensed. <a href="https://www.spherity.com/contact" rel="external">Contact Spherity</a></p>
+</div> </footer>
+</body>
+</html>

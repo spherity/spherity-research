@@ -250,6 +250,9 @@ related_publications:
   - title: Securing Digital Identity and Verifiable Credential Wallets against Quantum Vulnerabilities
     url: /Securing-Digital-Identity-Quantum-Vulnerabilities.html
     context: Explains the crypto-agility and end-to-end trust dependencies that wallet ecosystems must migrate.
+  - title: "Critical operations: the wallet as an authorised channel"
+    url: /fault-lines/business-wallet/
+    context: Applies the business wallet to containment, IT/OT separation and black start in critical infrastructure. Its regulatory status is later than this roadmap's 31 October 2026 cut-off.
 toc_items:
   - title: Overview and PDF
     href: "#abstract"

@@ -81,6 +81,9 @@ related_publications:
   - title: "AI-Cyber, Quantum Risk, Hybrid Warfare, and Physical AI"
     url: "/threat-escalation-model-germany-eu.html"
     context: "Explains why agent authority and trust evidence belong in a wider operational-readiness model."
+  - title: "Critical operations: the wallet as an authorised channel"
+    url: "/fault-lines/business-wallet/"
+    context: "Applies the business wallet as an authorised second channel for containment, IT/OT separation and black start in critical infrastructure."
 
 toc_items:
   - title: "About the whitepaper"

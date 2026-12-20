@@ -6,10 +6,10 @@ css: "/assets/spherity-research-respec.css"
 title: "Reading the Fault Lines: Weekly Briefing on Cyber Pressure on Critical Infrastructure"
 seo_title: "Weekly Cyber Attack Map for Critical Infrastructure | Spherity"
 og_title: "Reading the Fault Lines: weekly briefing and interactive map"
-og_description: "Edition 5 of the weekly briefing on AI-driven cyberattacks, overloaded responders and shorter cryptographic clocks, with an interactive map, a time journey and an AI-for-Defence theme."
+og_description: "The weekly briefing on AI-driven cyberattacks, overloaded responders and shorter cryptographic clocks, with an interactive map, a time journey, nine patterns and an AI-for-Defence theme."
 subtitle: "A weekly register of incidents, responses and defensive AI, with the deck, an interactive map and four watch levels"
-description: "Weekly briefing on cyberattacks against critical infrastructure and government: edition 5 deck, interactive map with time journey, four watches and AI for defence."
-paper_status: "Weekly briefing · Edition 5 · 14 December 2026 · Map updated 19 December 2026"
+description: "Weekly briefing on cyberattacks against critical infrastructure and government: edition 6 deck, interactive map with time journey, four watches and AI for defence."
+paper_status: "Weekly briefing · Edition 6 · 21 December 2026 · Map updated 21 December 2026"
 authors:
   - "Dr. Carsten Stöcker"
 author_entities:
@@ -23,9 +23,9 @@ author_affiliations:
 affiliation: "Spherity GmbH"
 
 date: "2026-12-19"
-last_modified_at: "2026-12-19"
-research_cutoff: "2026-12-19"
-research_cutoff_label: "Deck register to 13 December 2026; AI-for-Defence entries on the map checked to 19 December 2026"
+last_modified_at: "2026-12-21"
+research_cutoff: "2026-12-20"
+research_cutoff_label: "Edition 6 deck and map register to 20 December 2026; the edition 5 analysis below covers the register to 13 December 2026"
 lang: "en"
 
 permalink: /cyber-defence-fault-lines-weekly-briefing.html
@@ -33,25 +33,31 @@ canonical_url: "https://spherity.github.io/spherity-research/cyber-defence-fault
 latest_version: "https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html"
 downloads_before_summary: true
 
-pdf_url: "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf"
+pdf_url: "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-6-2026-12-21.pdf"
 associated_media:
+  - name: "Reading the Fault Lines, Critical Infrastructure Edition 6 (28 slides, 21 December 2026)"
+    url: "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-6-2026-12-21.pdf"
+    description: "Weekly briefing deck, Christmas edition. Iran named for 15 fires in France, conflict watch moves to level 4: maps of the register from 30 November to 20 December 2026, themes, four watches and nine patterns."
+    cover_image: "/assets/fault-lines/edition-6/deck-cover.jpg"
+    cover_image_alt: "First slide of Reading the Fault Lines edition 6, the Christmas edition: a world map of register cases with six numbered callouts, named with damage, AI on the record, help by contract, plan for days offline, bigger curves now and thin cover at peak."
+    publisher: "Spherity GmbH"
   - name: "Reading the Fault Lines, Critical Infrastructure Edition 5 (26 slides, 14 December 2026)"
     url: "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf"
     description: "Weekly briefing deck. AI attacks come in bursts, Maryland ran short of responders: maps of the register, five themes, three capitals, four watches and nine patterns."
     cover_image: "/assets/fault-lines/edition-5/deck-cover.jpg"
     cover_image_alt: "First slide of Reading the Fault Lines edition 5: a world map of register cases with five numbered themes, AI burst, defence overload, cyber triage, critical infrastructure and AI Day before Q-Day."
     publisher: "Spherity GmbH"
-cover_image: "/assets/fault-lines/edition-5/deck-cover.jpg"
-cover_image_alt: "First slide of Reading the Fault Lines edition 5, with a world map of register cases and five numbered themes."
+cover_image: "/assets/fault-lines/edition-6/deck-cover.jpg"
+cover_image_alt: "First slide of Reading the Fault Lines edition 6, with a world map of register cases and six numbered callouts."
 
 robots: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
 license: "https://creativecommons.org/licenses/by/4.0/"
 license_scope: "The text of this page and the register data and map at /fault-lines/"
-license_exclusions: "The edition 5 deck is Spherity GmbH material that states no licence; the CC BY 4.0 grant on this page does not extend to it. Quotations, vendor figures and linked third-party sources remain the property of their owners. Spherity names and logos are excluded."
+license_exclusions: "The edition 5 and edition 6 decks are Spherity GmbH material that states no licence; the CC BY 4.0 grant on this page does not extend to it. Quotations, vendor figures and linked third-party sources remain the property of their owners. Spherity names and logos are excluded."
 copyright_notice: "© 2026 Dr. Carsten Stöcker, Spherity GmbH"
 
 image: "/assets/preview-cyber-defence-fault-lines-weekly-briefing.webp"
-image_alt: "Reading the Fault Lines weekly briefing, with the first slide of edition 5."
+image_alt: "Reading the Fault Lines weekly briefing, with the first slide of edition 6."
 image_mime: "image/webp"
 image_width: 1200
 image_height: 630
@@ -207,17 +213,23 @@ tags:
 
 image_sitemap: true
 sitemap_downloads:
+  - "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-6-2026-12-21.pdf"
   - "/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf"
 sitemap_images:
+  - "/assets/fault-lines/edition-6/deck-cover.jpg"
+  - "/assets/fault-lines/edition-6/deck-page-4-map.jpg"
   - "/assets/fault-lines/edition-5/deck-cover.jpg"
   - "/assets/fault-lines/edition-5/deck-page-2-map.jpg"
 ---
 
 <section class="paper-download-grid is-tiered" id="downloads" aria-labelledby="downloads-title">
   <div class="paper-download">
-    <h2 id="downloads-title">Edition 5 · 14 December 2026</h2>
-    <a class="paper-download-primary" href="{{ page.pdf_url | relative_url }}">Download the deck <span class="paper-download-meta">PDF, 26 slides</span></a>
-    <p><strong>AI attacks come in bursts. Maryland ran short of responders.</strong> The register from 24 November to 13 December 2026: maps, five themes, three capitals, four watches and nine patterns.</p>
+    <h2 id="downloads-title">Edition 6 · 21 December 2026</h2>
+    <a class="paper-download-primary" href="{{ page.pdf_url | relative_url }}">Download the deck <span class="paper-download-meta">PDF, 28 slides</span></a>
+    <p><strong>Iran named for 15 fires in France. Conflict watch moves to level 4.</strong> The Christmas edition. The register from 30 November to 20 December 2026: maps, themes, four watches and nine patterns.</p>
+    <ol class="paper-download-links is-secondary" role="list">
+      <li><a href="{{ '/Spherity-Research-Reading-the-Fault-Lines-Critical-Infrastructure-Edition-5-2026-12-14.pdf' | relative_url }}">Edition 5 · 14 December 2026 (PDF, 26 slides)</a></li>
+    </ol>
   </div>
   <div class="paper-download">
     <h2>Explore the weekly map</h2>
@@ -233,12 +245,12 @@ sitemap_images:
 
 <div class="paper-cover-grid">
 <figure class="paper-figure centered-figure">
-  <a href="{{ page.pdf_url | relative_url }}"><img src="{{ '/assets/fault-lines/edition-5/deck-cover.jpg' | relative_url }}" alt="{{ page.cover_image_alt }}" width="1080" height="1351" loading="lazy" decoding="async"></a>
-  <figcaption><strong>Edition 5, slide 1.</strong> Each dot is a case in the register, 24 November to 13 December 2026. Size is severity, filled means AI use was stated, orange marks incidents and mint marks responses. <a href="{{ page.pdf_url | relative_url }}">Download the deck (PDF)</a></figcaption>
+  <a href="{{ page.pdf_url | relative_url }}"><img src="{{ '/assets/fault-lines/edition-6/deck-cover.jpg' | relative_url }}" alt="{{ page.cover_image_alt }}" width="1080" height="1350" loading="lazy" decoding="async"></a>
+  <figcaption><strong>Edition 6, slide 1.</strong> Each dot is a case in the register, 30 November to 20 December 2026. Size is severity, filled means AI use was stated, orange marks incidents and mint marks responses. <a href="{{ page.pdf_url | relative_url }}">Download the deck (PDF)</a></figcaption>
 </figure>
 <figure class="paper-figure centered-figure">
-  <a href="{{ '/fault-lines/' | relative_url }}"><img src="{{ '/assets/fault-lines/edition-5/deck-page-2-map.jpg' | relative_url }}" alt="Slide 2 of edition 5: a world map of register cases in the United States, Europe and Asia-Pacific, a severity legend, and a bar chart of cases added per week: 4, 11, 3, 17 and 6." width="1080" height="1351" loading="lazy" decoding="async"></a>
-  <figcaption><strong>Edition 5, slide 2.</strong> Three weeks, five continents. The bars count cases added to the register per week; the register grew more thorough over time, so the trend is indicative. <a href="{{ '/fault-lines/' | relative_url }}">Open the interactive version</a></figcaption>
+  <a href="{{ '/fault-lines/' | relative_url }}"><img src="{{ '/assets/fault-lines/edition-6/deck-page-4-map.jpg' | relative_url }}" alt="Slide 4 of edition 6: a world map of register cases in the United States, Europe and Asia-Pacific, a severity legend, and a bar chart of cases added per week: 12, 9, 29, 33 and 23." width="1080" height="1350" loading="lazy" decoding="async"></a>
+  <figcaption><strong>Edition 6, slide 4.</strong> Three weeks, six continents: essential services hit. The bars count cases added to the register per week; the register grew more thorough over time, so the trend is indicative. <a href="{{ '/fault-lines/' | relative_url }}">Open the interactive version</a></figcaption>
 </figure>
 </div>
 
@@ -259,6 +271,8 @@ The count of cases is a weaker signal. The register added 4, 11, 3, 17 and 6 cas
 The deck also reads the week in Washington, Berlin and Brussels, proposes containment by sector and a wallet channel between isolated operators, and ends with nine patterns that each cross a company boundary. The connection status is explicit: the cases are connected by pattern, not by a proven common cause.
 
 <h2 id="interactive-map">The interactive map and its time journey</h2>
+
+<p class="fault-lines-pages"><a href="{{ '/fault-lines/' | relative_url }}">Cyber Pressure Map</a> · <a href="{{ '/fault-lines/patterns/' | relative_url }}">Nine Patterns</a> · <a href="{{ '/fault-lines/crypto-emergency/' | relative_url }}">Emergency Planning</a> · <a href="{{ '/fault-lines/business-wallet/' | relative_url }}">Business Wallet</a></p>
 
 The [interactive map]({{ '/fault-lines/' | relative_url }}) is a standalone site that follows the weekly register. It shows incidents, responses and defensive AI capabilities with the deck's encoding: size for severity, a filled marker where AI use was stated, an outer ring for a burst. Themes, kinds and regions can be filtered, and each marker opens its sources.
 

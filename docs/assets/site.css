@@ -38,9 +38,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-body,
 button,
-input {
+input,
+select,
+textarea {
   font: inherit;
 }
 
@@ -1878,3 +1879,47 @@ a {
 }
 .hero-actions > .share-control {min-width:0;align-items:stretch}
 @media(max-width:379px){.hero-actions{grid-template-columns:1fr}}
+
+/* Hero: two primary actions, then a quiet row for the source link and Share. */
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.hero-meta a,
+.portal-body .hero-meta .share-button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  color: var(--white);
+  background: none;
+  border: 0;
+  border-radius: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  opacity: 0.85;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.hero-meta a:hover,
+.portal-body .hero-meta .share-button:hover {
+  opacity: 1;
+}
+.hero-meta .share-menu {
+  top: auto;
+  right: auto;
+  bottom: calc(100% + 0.6rem);
+  left: 0;
+}
+.hero-meta .share-menu::before {
+  top: auto;
+  right: auto;
+  bottom: -0.42rem;
+  left: 1.35rem;
+  border-width: 0 1px 1px 0;
+}
