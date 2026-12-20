@@ -73,11 +73,14 @@ Publishing remains a human decision: a merge to `main` of
 ## Checks
 
 ```bash
-node scripts/fault-lines.mjs          # validate and rewrite the static (no-JavaScript) blocks
-pnpm run fault-lines:check            # validate and fail if the static blocks are stale
+node scripts/fault-lines.mjs          # validate; rewrite the static blocks and the ?v= asset versions
+pnpm run fault-lines:check            # validate and fail if either is stale
 ```
 
-`pnpm run check` runs the same check. Then build and look at the map on a
+The script stamps every local stylesheet and script link on the four pages
+with `?v=` and a hash of the file, so a browser never pairs a new page with
+an old `app.css` or `app.js` from its cache. Run it after any change to
+those files too. `pnpm run check` runs the same check. Then build and look at the map on a
 desktop and a phone width: filters, the North America and Europe views, the
 time journey from week 1 to the last week, and a case's source links.
 
