@@ -3,12 +3,14 @@
 // (crawler and no-JavaScript) parts of docs/fault-lines/index.html from it.
 //
 //   node scripts/fault-lines.mjs           validate, then rewrite the static blocks
+//                                          and the ?v= asset versions of the four pages
 //   node scripts/fault-lines.mjs --check   validate and fail if the blocks are stale
 //
 // The register docs/fault-lines/data/register.json is the single source of truth.
 // FAULT-LINES-WEEKLY-UPDATE.md describes the weekly procedure.
 
 import { readFile, writeFile, access } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -133,10 +135,42 @@ for (const [name, content] of Object.entries(blocks)) {
   if (!pattern.test(html)) { console.error(`index.html: missing fault-lines:${name} markers.`); process.exit(1); }
   html = html.replace(pattern, (_, start, end) => `${start}${content}${end}`);
 }
+
+// ------------------------------------------------------------ asset versions
+// Each page links its own stylesheet and scripts with ?v=<content hash>, so a
+// browser never pairs a new page with an app.css or app.js still in its cache.
+// Line endings are normalised first, so Windows and Linux compute the same hash.
+const faultLinesDir = path.join(root, "docs/fault-lines");
+const pagePaths = ["index.html", "patterns/index.html", "crypto-emergency/index.html", "business-wallet/index.html"]
+  .map(page => path.join(faultLinesDir, page));
+const hashes = new Map();
+const versionOf = async file => {
+  if (!hashes.has(file)) hashes.set(file, createHash("sha256").update((await readFile(file, "utf8")).replace(/\r\n/g, "\n")).digest("hex").slice(0, 10));
+  return hashes.get(file);
+};
+const ASSET = /(<(?:link|script)\b[^>]*?\b(?:href|src)=")([^"?#:]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(")/g;
+const versioned = async (page, text) => {
+  const dir = path.dirname(page);
+  let out = "", last = 0;
+  for (const m of text.matchAll(ASSET)) {
+    const file = path.resolve(dir, m[2]);
+    if (!file.startsWith(faultLinesDir + path.sep) || !(await exists(file))) continue;
+    out += text.slice(last, m.index) + m[1] + m[2] + "?v=" + (await versionOf(file)) + m[3];
+    last = m.index + m[0].length;
+  }
+  return out + text.slice(last);
+};
+const pages = [];
+for (const page of pagePaths) {
+  if (!(await exists(page))) { console.error(`${path.relative(root, page)} is missing.`); process.exit(1); }
+  const before = page === htmlPath ? original : await readFile(page, "utf8");
+  pages.push({ page, before, after: await versioned(page, page === htmlPath ? html : before) });
+}
+const stale = pages.filter(p => p.after !== p.before).map(p => path.relative(root, p.page).split(path.sep).join("/"));
 if (check) {
-  if (html !== original) { console.error("docs/fault-lines/index.html is stale. Run: node scripts/fault-lines.mjs"); process.exit(1); }
-  console.log(`Fault Lines register valid: ${cases.length} entries, edition ${edition.number}; static page is current.`);
+  if (stale.length) { console.error(`Stale: ${stale.join(", ")}. Run: node scripts/fault-lines.mjs`); process.exit(1); }
+  console.log(`Fault Lines register valid: ${cases.length} entries, edition ${edition.number}; static page and asset versions are current.`);
 } else {
-  await writeFile(htmlPath, html);
-  console.log(`Fault Lines register valid: ${cases.length} entries. Static blocks written to docs/fault-lines/index.html.`);
+  for (const p of pages) if (p.after !== p.before) await writeFile(p.page, p.after);
+  console.log(`Fault Lines register valid: ${cases.length} entries. ${stale.length ? `Updated: ${stale.join(", ")}.` : "Nothing to update."}`);
 }
