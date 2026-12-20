@@ -10,8 +10,9 @@
 
 import { readFile, writeFile, access } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dataPath = path.join(root, "docs/fault-lines/data/register.json");
 const htmlPath = path.join(root, "docs/fault-lines/index.html");
 const check = process.argv.includes("--check");
@@ -59,6 +60,9 @@ for (const theme of themes || []) {
 }
 for (const watch of watches || []) {
   if (!(Number.isInteger(watch.level) && watch.level >= 0 && watch.level < watch.steps.length)) fail(`watch ${watch.id}: level outside its steps.`);
+  for (const field of ["level_qualifier", "change_note"]) {
+    if (field in watch && !(typeof watch[field] === "string" && watch[field].trim())) fail(`watch ${watch.id}: ${field} must be a non-empty string.`);
+  }
 }
 
 const seen = new Set();
@@ -98,6 +102,15 @@ if (errors.length) {
 
 // ------------------------------------------------------------ static blocks
 const esc = value => String(value).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// A watch at its top level has no step up: its "next" says what moves it down,
+// so it is shown without the "Next:" prefix.
+const watchText = watch => {
+  const top = watch.steps.length - 1;
+  const level = `Level ${watch.level} of ${top}: ${esc(watch.level_label)}${watch.level_qualifier ? `, ${esc(watch.level_qualifier)}` : ""}.`;
+  const change = watch.change_note ? ` ${esc(watch.change_note)}` : "";
+  const next = watch.level === top ? ` ${esc(watch.next)}` : ` Next: ${esc(watch.next)}`;
+  return level + change + next;
+};
 const label = (list, id) => list.find(entry => entry.id === id)?.label ?? id;
 const edition = editions.find(e => e.number === map.current_edition);
 const fmt = iso => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -108,7 +121,7 @@ const blocks = {
     `<tr><td class="mono">${esc(item.date_label)}</td><td><a href="?case=${esc(item.id)}">${esc(item.title)}</a></td><td>${esc(item.place)}</td><td>${esc(label(kinds, item.kind))}</td><td>${esc(item.themes.map(id => themes.find(t => t.id === id).number).join(", ") || "–")}</td><td>${esc(label(evidence, item.evidence))}</td></tr>`
   ).join(""),
   themes: `<ol class="themes-list">${themes.map(theme => `<li><strong>${theme.number} · ${esc(theme.label)}</strong> ${esc(theme.summary)} <a href="?theme=${esc(theme.id)}">Show on map</a>${theme.added_because ? `<span class="added">${esc(theme.added_because)}</span>` : ""}</li>`).join("")}</ol>`,
-  watches: `<p>Levels set in edition ${edition.number}, ${esc(fmt(edition.date))}. A level moves only when its named next step is documented.</p><ul class="watches">${watches.map(watch => `<li><strong>${esc(watch.label)}</strong><span class="steps" aria-hidden="true">${watch.steps.map((_, i) => `<span class="${i < watch.level ? "on" : ""}${i === watch.level ? ` now${watch.level >= 3 ? " hot" : ""}` : ""}">${i}</span>`).join("")}</span><span>Level ${watch.level} of ${watch.steps.length - 1}: ${esc(watch.level_label)}. Next: ${esc(watch.next)}</span></li>`).join("")}</ul>`,
+  watches: `<p>Levels set in edition ${edition.number}, ${esc(fmt(edition.date))}. A level moves only when its named next step is documented.</p><ul class="watches">${watches.map(watch => `<li><strong>${esc(watch.label)}</strong><span class="steps" aria-hidden="true">${watch.steps.map((_, i) => `<span class="${i < watch.level ? "on" : ""}${i === watch.level ? ` now${watch.level >= 3 ? " hot" : ""}` : ""}">${i}</span>`).join("")}</span><span>${watchText(watch)}</span></li>`).join("")}</ul>`,
   severity: `<ul>${severity.map(s => `<li><strong>${s.level}</strong> ${esc(s.label)}</li>`).join("")}</ul>`,
   evidence: `<ul>${evidence.map(e => `<li><span class="badge ${esc(e.id)}">${esc(e.label)}</span> ${esc(e.meaning)}</li>`).join("")}</ul>`
 };

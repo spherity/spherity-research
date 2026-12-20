@@ -129,3 +129,100 @@ footer.site p { margin: .35rem 0; font-size: .88rem; }
 noscript p { background: var(--panel); padding: .75rem 1rem; border-left: 3px solid var(--orange); }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* table tools: search, time frame, filters, page size, pager (edition 6) */
+.table-tools{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.6rem 1rem;margin:.25rem 0 .9rem;padding:.75rem;border:1px solid var(--line);border-radius:3px;background:var(--navy-2)}
+.tt-field{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.tt-label{font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-size:.68rem}
+.tt-input{appearance:none;font:inherit;font-size:.85rem;color:var(--text);background:var(--navy);border:1px solid var(--line);border-radius:3px;min-height:2rem;padding:.3rem .5rem;color-scheme:dark}
+select.tt-input{padding-right:1.6rem;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 12px) 50%,calc(100% - 7px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.tt-search{width:min(22rem,80vw)}
+.tt-input:focus-visible,.tt-check input:focus-visible{outline:3px solid var(--focus);outline-offset:1px}
+.tt-check{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--mono);font-size:.78rem;min-height:2rem}
+.tt-check input{accent-color:var(--mint);width:1rem;height:1rem}
+.tt-quick{align-self:flex-end}
+.pager{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.75rem 0 0}
+.pager-info{color:var(--muted);font-size:.8rem;margin-right:.5rem}
+.pager .btn[aria-current=page]{background:var(--mint);border-color:var(--mint);color:#062236;font-weight:600}
+.pager .btn:disabled{opacity:.45;cursor:default}
+.case-list td.muted{color:var(--muted)}
+/* Spherity logo: small, white, at the start of the top line; links to the contact page (author's requests, 20 Dec 2026).
+   The supplied white logo (2000 x 1125, logo area x 164-1835, y 324-800) is cropped here, so the file stays unchanged.
+   Logo height = 1.15em: box width 1672/477 x 1.15em; image scaled to 2000/477 x 1.15em and shifted by the margins. */
+.kicker .brand{display:inline-block;position:relative;overflow:hidden;width:4.031em;height:1.15em;vertical-align:-.28em;margin-right:.6rem;text-decoration:none}
+.kicker .brand img{position:absolute;left:-.395em;top:-.781em;width:4.822em;height:auto;max-width:none}
+.kicker .brand:hover,.kicker .brand:focus-visible{opacity:.8}
+/* Nine patterns: cards on the map page and the subpage patterns/ (added 20 Dec 2026). Icons: the deck's slide-26 icons, stroke only. */
+.section-lede{max-width:62rem;margin:0 0 .9rem}
+.pattern-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+@media (width<=960px){.pattern-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (width<=600px){.pattern-cards{grid-template-columns:1fr}}
+.pattern-card{display:flex;flex-direction:column;background:var(--navy-2);border:1px solid var(--line);border-radius:4px;padding:.8rem .9rem .85rem;min-width:0}
+.pc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.5rem}
+.pc-num{font-family:var(--mono);font-size:.85rem;letter-spacing:.08em;color:var(--muted)}
+.pc-icon{width:2.4rem;height:2.4rem;flex:none}
+.pc-icon path,.pc-icon circle,.pc-icon rect{fill:none;stroke:var(--mint);stroke-width:2;vector-effect:non-scaling-stroke}
+.pc-name{margin:.3rem 0 .25rem;font-size:1.1rem}
+.pc-def{margin:0 0 .6rem;font-size:.92rem}
+.pc-count{margin:auto 0 .55rem;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.pc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;margin:0;font-size:.88rem}
+.pc-none{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+a.btn{text-decoration:none}
+a.btn:hover{border-color:var(--mint)}
+.pattern-card [hidden],.pp-pattern [hidden]{display:none!important}
+#fl-list-title:focus{outline:none}
+#fl-list-title:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.detail .pattern-row a{color:var(--mint)}
+/* subpage */
+.pp-howto{max-width:62rem;margin:0 0 1rem;padding-left:1.1rem}
+.pp-howto li{margin:.35rem 0}
+.pp-toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;max-width:62rem}
+@media (width<=700px){.pp-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pp-toc a{display:flex;align-items:center;gap:.55rem;min-height:2.6rem;padding:.35rem .6rem;border:1px solid var(--line);border-radius:3px;background:var(--navy-2);color:var(--text);text-decoration:none}
+.pp-toc a:hover{border-color:var(--mint)}
+.pp-toc-icon{width:1.6rem;height:1.6rem}
+.pp-pattern{border-top:1px solid var(--line);margin-top:2rem;padding-top:.5rem;scroll-margin-top:1rem}
+.pp-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.pp-head h2{margin:.5rem 0}
+.pp-head .pc-icon{width:2.8rem;height:2.8rem}
+.pp-short{font-size:1.15rem;margin:.1rem 0 .9rem;color:var(--mint)}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:.5rem 1.5rem}
+.pp-grid h3{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:.6rem 0 .35rem}
+.pp-grid p,.pp-grid ul{margin:.3rem 0;font-size:.95rem}
+.pp-grid ul{padding-left:1.1rem}
+.pp-action strong{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#062236;background:var(--orange);border-radius:2px;padding:.08rem .35rem;margin-right:.35rem}
+.pp-note,.pp-limit{max-width:62rem;font-size:.92rem;margin:.7rem 0 0}
+.pp-limit{color:var(--muted)}
+.pp-limit strong,.pp-note strong{color:var(--text)}
+.pp-proposition{max-width:62rem;border:1px dotted var(--text);border-radius:3px;padding:.55rem .75rem;margin:.8rem 0 0;font-size:.92rem}
+.pp-proposition p{margin:0}
+.pp-by{color:var(--muted)}
+.pp-recent-title{margin-top:1.1rem}
+.pp-count{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin:0 0 .4rem}
+.pp-cases{list-style:none;margin:0;padding:0}
+.pp-cases li{display:grid;grid-template-columns:8.5rem minmax(0,1fr) minmax(0,16rem);gap:.25rem 1rem;border-top:1px solid var(--line);padding:.45rem 0;font-size:.9rem}
+.pp-date{font-family:var(--mono);color:var(--muted);font-size:.82rem}
+.pp-place{color:var(--muted);font-size:.85rem}
+.pp-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem;font-size:.82rem;min-width:0}
+.pp-src{overflow-wrap:anywhere}
+.pp-none{color:var(--muted);font-size:.92rem;max-width:62rem}
+.pp-all{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:.75rem 0 0;font-size:.9rem}
+.pp-method{border-top:1px solid var(--line);margin-top:2.5rem}
+.pp-evidence{list-style:none;padding:0;margin:.4rem 0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.9rem}
+@media (width<=760px){.pp-cases li{grid-template-columns:1fr}}
+.badge.proposition{color:var(--orange);border-color:var(--orange);border-style:dotted}
+/* one navigation for the page family: breadcrumb and section row (20 Dec 2026, tools/add_section_nav.js) */
+.fl-crumbs{display:block}
+.fl-crumbs [aria-current=page]{color:var(--text)}
+.fl-crumbs .fl-sep{margin:0 .15rem}
+.fl-sections{margin:1rem 0 0}
+.fl-sections ul{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.fl-tab{display:inline-flex;align-items:center;min-height:2.3rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:3px;background:var(--navy-2);color:var(--text);font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;text-decoration:none}
+a.fl-tab:hover{border-color:var(--mint);color:var(--mint)}
+.fl-tab[aria-current=page]{background:var(--mint);border-color:var(--mint);color:#062236;font-weight:600}
+@media (width<=640px){.fl-sections ul{display:grid;grid-template-columns:1fr 1fr}.fl-sections li{display:flex}.fl-tab{width:100%;justify-content:center;text-align:center;padding:.4rem .5rem;font-size:.74rem}}
+.fl-related{border-top:1px solid var(--line);margin-top:2.5rem;padding:1.5rem 0 .5rem}
+.fl-related h2{margin-top:0}
+.fl-related ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:.5rem 1.5rem}
+.fl-related li{border-top:1px solid var(--line);padding:.55rem 0}
+.fl-related .fl-rel-d{display:block;color:var(--muted);font-size:.85rem}

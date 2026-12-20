@@ -484,6 +484,8 @@ The plan is a design. It has not been exercised. In the plan, national authoriti
 
 The management summary turns phase 0 into deadlines. Within 30 days, the management board names one accountable lead, who asks the providers of market communication, gateway administration and control systems for algorithm, key size and update path. Within 90 days, the inventory of stability-critical processes is complete, a directory is exchanged with direct counterparts, a two-channel rule is in the operating instructions, and one table-top drill has been held. The measures “help only if they exist before a break”.
 
+<p><a href="{{ '/fault-lines/crypto-emergency/' | relative_url }}">A practical, cross-sector guide: Emergency Planning <span aria-hidden="true">→</span></a></p>
+
 <h2 id="priorities">Twelve priorities</h2>
 
 The table lists twelve priorities. They are our assessment, taken from Table 10 of the emergency-plan paper, which is captioned “Priorities. Our assessment.” O marks a step an operator can take alone or with its direct counterparts. S marks a step that needs a sector decision.
@@ -519,6 +521,8 @@ The trust-stack paper treats the response as an architectural problem. It gives 
 The papers propose business wallets with two key families as the first part of the trust stack to build. In our assessment a wallet layer is the one part an organisation can build now, without waiting for a rule, a standard or new field devices, and it must exist before a break. These advantages hold only with a post-quantum profile, offline verification against trust anchors cached before the event, and an independent fallback. A wallet is not post-quantum by itself. It never replaces the out-of-band fallback, and no wallet reaches smart meter gateways or control boxes. The EU regulation on European Business Wallets is still proposed.
 
 The emergency-plan paper compares three structural ways out of the single-curve dependence: a new AS4 security profile and PKI; an overlay that keeps AS4 but moves identity, authority and the directory to algorithm-agile organisational credentials; and replacement by wallet-to-wallet exchange under the proposed European Business Wallets regulation. In the paper's assessment, the evidence supports starting the first two side by side now, the overlay with a pilot, and deciding on the third once that regulation is adopted and its implementing acts and post-quantum profiles exist. The papers state requirements that any conforming product can meet, and ask that an independent body evaluates any pilot.
+
+<p><a href="{{ '/fault-lines/business-wallet/' | relative_url }}">The wallet as an authorised channel for critical operations <span aria-hidden="true">→</span></a></p>
 
 <h2 id="educational-material">Educational material</h2>
 

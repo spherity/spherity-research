@@ -153,6 +153,16 @@
       for (const id of item.themes) { const t = themeById(id); tags.append(el("span", { class: "theme-tag" }, `${t.number} ${t.label}`)); }
       panel.append(tags);
     }
+    const pats = patternsOf(item).map(id => patternList().find(x => x.id === id)).filter(Boolean);
+    if (pats.length) {
+      const row = el("p", { class: "row pattern-row" }, "Patterns: ");
+      pats.forEach((p, i) => {
+        const id = p.id;
+        if (i) row.append(document.createTextNode(" · "));
+        row.append(el("a", { href: `patterns/#${id}` }, `${p.code} ${p.label}`));
+      });
+      panel.append(row);
+    }
     panel.append(el("p", { class: "row" }, "Sources"));
     const list = el("ul");
     for (const source of item.sources) {
@@ -164,10 +174,97 @@
     panel.append(list);
   }
 
+  // ------------------------------------------------- table: filter, search, pages
+  // Applies on top of the map view (themes, kinds, time journey): search text, a date range,
+  // evidence, severity, sector, AI stated; then 10, 20 or 50 rows per page.
+  const table = { q: "", from: "", to: "", evidence: "", severity: "", sector: "", pattern: "", ai: false, size: 20, page: 0 };
+  // The nine patterns (data.patterns): each entry lists its pattern ids in "patterns"; older data has only the primary
+  // "pattern" label, which is mapped to its id here.
+  const patternList = () => state.data.patterns || [];
+  const patternsOf = item => item.patterns || (item.pattern ? patternList().filter(p => p.label === item.pattern).map(p => p.id) : []);
+  const patternCount = id => state.data.cases.filter(c => patternsOf(c).includes(id)).length;
+  let showPattern = null;   // set by buildTableTools
+  const searchText = item => [item.title, item.place, item.summary, item.sector, item.date_label, item.pattern, ...(item.sources || []).map(s => s.label)].filter(Boolean).join(" ").toLowerCase();
+  const tableMatch = item => {
+    if (table.pattern && !patternsOf(item).includes(table.pattern)) return false;
+    if (table.q && !table.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => searchText(item).includes(w))) return false;
+    if (table.from && item.date < table.from) return false;
+    if (table.to && item.date > table.to) return false;
+    if (table.evidence && item.evidence !== table.evidence) return false;
+    if (table.severity && !(item.kind === "incident" && item.severity >= Number(table.severity))) return false;
+    if (table.sector && item.sector !== table.sector) return false;
+    if (table.ai && !item.ai_stated) return false;
+    return true;
+  };
+
+  function buildTableTools() {
+    const scroll = root.querySelector(".table-scroll");
+    if (!scroll || $("#fl-table-tools")) return;
+    const field = (label, control) => { const wrap = el("label", { class: "tt-field" }); wrap.append(el("span", { class: "tt-label" }, label), control); return wrap; };
+    const select = (id, options) => { const s = el("select", { id, class: "tt-input" }); for (const [value, text] of options) s.append(el("option", { value }, text)); return s; };
+    const dates = state.data.cases.map(c => c.date).sort();
+    const tools = el("div", { id: "fl-table-tools", class: "table-tools", role: "search", "aria-label": "Filter and search the entries" });
+    const q = el("input", { id: "tt-q", class: "tt-input tt-search", type: "search", placeholder: "Search: name, place, sector, source …", autocomplete: "off" });
+    const from = el("input", { id: "tt-from", class: "tt-input", type: "date", min: dates[0], max: dates[dates.length - 1] });
+    const to = el("input", { id: "tt-to", class: "tt-input", type: "date", min: dates[0], max: dates[dates.length - 1] });
+    const evidence = select("tt-evidence", [["", "Any"], ...state.data.evidence_labels.map(e => [e.id, e.label])]);
+    const severity = select("tt-severity", [["", "Any"], ["2", "2 and up"], ["3", "3 and up"], ["4", "4 only"]]);
+    const sectors = [...new Set(state.data.cases.map(c => c.sector).filter(Boolean))].sort();
+    const sector = select("tt-sector", [["", "Any"], ...sectors.map(s => [s, s.replace(/-/g, " ")])]);
+    const pattern = select("tt-pattern", [["", "Any"], ...patternList().map(p => [p.id, `${p.code} ${p.label} (${patternCount(p.id)})`])]);
+    pattern.value = table.pattern;
+    const ai = el("input", { id: "tt-ai", type: "checkbox" });
+    const aiWrap = el("label", { class: "tt-check" }); aiWrap.append(ai, el("span", {}, "AI use stated"));
+    const size = select("tt-size", [["10", "10"], ["20", "20"], ["50", "50"]]); size.value = String(table.size);
+    const reset = el("button", { type: "button", class: "btn", id: "tt-reset" }, "Reset");
+    const quick = el("div", { class: "chips tt-quick", role: "group", "aria-label": "Time frame" });
+    for (const [days, text] of [[7, "Last 7 days"], [14, "Last 14 days"], [30, "Last 30 days"], [0, "All dates"]]) quick.append(el("button", { type: "button", class: "chip", "data-days": String(days) }, text));
+    tools.append(field("Search", q), field("From", from), field("To", to), quick, field("Evidence", evidence), field("Severity", severity), field("Sector", sector));
+    if (patternList().length) tools.append(field("Pattern", pattern));
+    tools.append(aiWrap, field("Per page", size), reset);
+    scroll.before(tools);
+    const pager = el("nav", { id: "fl-pager", class: "pager", "aria-label": "Pages of entries" });
+    scroll.after(pager);
+
+    const update = () => { table.q = q.value.trim(); table.from = from.value; table.to = to.value; table.evidence = evidence.value; table.severity = severity.value; table.sector = sector.value; table.pattern = pattern.value; table.ai = ai.checked; table.size = Number(size.value); table.page = 0; renderList(); writeUrl(); };
+    for (const c of [from, to, evidence, severity, sector, pattern, ai, size]) c.addEventListener("change", update);
+    let timer; q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(update, 150); });
+    quick.addEventListener("click", event => {
+      const b = event.target.closest("[data-days]"); if (!b) return;
+      const days = Number(b.dataset.days), last = dates[dates.length - 1];
+      to.value = days ? last : ""; from.value = days ? new Date(parseDate(last) - (days - 1) * DAY).toISOString().slice(0, 10) : "";
+      update();
+    });
+    reset.addEventListener("click", () => { q.value = ""; from.value = ""; to.value = ""; evidence.value = ""; severity.value = ""; sector.value = ""; pattern.value = ""; ai.checked = false; size.value = "20"; update(); });
+    // Used by the "Show cases" control of a pattern card: clear the other table filters, then filter by that pattern.
+    showPattern = id => { q.value = ""; from.value = ""; to.value = ""; evidence.value = ""; severity.value = ""; sector.value = ""; ai.checked = false; pattern.value = id; update(); };
+    pager.addEventListener("click", event => {
+      const b = event.target.closest("[data-page]"); if (!b || b.disabled) return;
+      table.page = Number(b.dataset.page); renderList(); $("#fl-list-title").scrollIntoView({ block: "start" });
+    });
+  }
+
+  function renderPager(total) {
+    const pager = $("#fl-pager"); if (!pager) return;
+    const pages = Math.max(1, Math.ceil(total / table.size));
+    pager.replaceChildren();
+    const first = total ? table.page * table.size + 1 : 0, last = Math.min(total, (table.page + 1) * table.size);
+    pager.append(el("span", { class: "mono pager-info", "aria-live": "polite" }, `${first}–${last} of ${total}`));
+    const btn = (page, text, label) => { const b = el("button", { type: "button", class: "btn", "data-page": String(page), "aria-label": label }, text); if (page < 0 || page >= pages || page === table.page) b.disabled = true; if (page === table.page && /^\d+$/.test(text)) b.setAttribute("aria-current", "page"); return b; };
+    pager.append(btn(table.page - 1, "‹ Prev", "Previous page"));
+    for (let p = 0; p < pages; p++) if (pages <= 7 || p === 0 || p === pages - 1 || Math.abs(p - table.page) <= 1) pager.append(btn(p, String(p + 1), `Page ${p + 1}`)); else if (Math.abs(p - table.page) === 2) pager.append(el("span", { class: "mono" }, "…"));
+    pager.append(btn(table.page + 1, "Next ›", "Next page"));
+  }
+
   function renderList() {
     const body = $("#fl-list tbody");
     body.replaceChildren();
-    const rows = state.data.cases.filter(c => inTime(c) && matches(c)).sort((a, b) => b.date.localeCompare(a.date));
+    const inView = state.data.cases.filter(c => inTime(c) && matches(c));
+    const all = inView.filter(tableMatch).sort((a, b) => b.date.localeCompare(a.date));
+    const pages = Math.max(1, Math.ceil(all.length / table.size));
+    if (table.page >= pages) table.page = pages - 1;
+    const rows = all.slice(table.page * table.size, (table.page + 1) * table.size);
+    if (!all.length) { const tr = el("tr"); tr.append(el("td", { colspan: "6", class: "muted" }, "No entries match these filters.")); body.append(tr); }
     for (const item of rows) {
       const tr = el("tr");
       tr.append(el("td", { class: "mono" }, item.date_label));
@@ -177,7 +274,8 @@
       tr.append(name, el("td", {}, item.place), el("td", {}, labelFor("kinds", item.kind)), el("td", {}, item.themes.map(id => themeById(id).number).join(", ") || "–"), el("td", {}, labelFor("evidence_labels", item.evidence)));
       body.append(tr);
     }
-    $("#fl-list-count").textContent = `${rows.length} entries`;
+    $("#fl-list-count").textContent = all.length === inView.length ? `${all.length} entries` : `${all.length} of ${inView.length} entries`;
+    renderPager(all.length);
   }
 
   // ------------------------------------------------------------ time journey
@@ -283,6 +381,7 @@
     if (state.region !== "world") params.set("region", state.region);
     if (state.step !== state.steps.length - 1) params.set("week", String(state.step + 1));
     if (state.selected) params.set("case", state.selected);
+    if (table.pattern) params.set("pattern", table.pattern);
     const query = params.toString();
     history.replaceState(null, "", query ? `?${query}` : location.pathname);
   }
@@ -297,6 +396,36 @@
     state.step = Number.isInteger(week) && week >= 1 && week <= state.steps.length ? week - 1 : state.steps.length - 1;
     const id = params.get("case");
     if (id && state.data.cases.some(c => c.id === id)) state.selected = id;
+    const pattern = params.get("pattern");
+    if (pattern && patternList().some(p => p.id === pattern)) table.pattern = pattern;
+  }
+
+  // Section "Nine patterns to look out for" (outside the app root): live counts from the data, and "Show cases",
+  // which shows all entries of a pattern in the table (all themes, kinds and weeks; other table filters cleared).
+  function wirePatternCards() {
+    for (const node of document.querySelectorAll("[data-pattern-count]")) {
+      const n = patternCount(node.dataset.patternCount);
+      node.textContent = `${n} ${n === 1 ? "entry" : "entries"} in this register`;
+    }
+    for (const link of document.querySelectorAll("[data-pattern-show]")) {
+      const id = link.dataset.patternShow;
+      const n = patternCount(id);
+      link.hidden = n === 0;
+      const none = link.parentElement?.querySelector("[data-pattern-none]");
+      if (none) none.hidden = n !== 0;
+      link.setAttribute("aria-label", `Show the ${n} ${n === 1 ? "entry" : "entries"} for ${patternList().find(p => p.id === id)?.label || id} in the table`);
+      link.addEventListener("click", event => {
+        if (!showPattern || !patternList().some(p => p.id === id)) return;   // fall back to the link (?pattern=…)
+        event.preventDefault();
+        state.theme = "all"; state.kinds = new Set(state.data.kinds.map(k => k.id)); state.step = state.steps.length - 1; state.selected = null;
+        showPattern(id);
+        renderAll();
+        const title = $("#fl-list-title");
+        title.setAttribute("tabindex", "-1");
+        title.scrollIntoView({ block: "start" });
+        title.focus({ preventScroll: true });
+      });
+    }
   }
 
   function renderControls() {
@@ -329,6 +458,7 @@
     for (const [id, region] of Object.entries(REGIONS)) regions.append(el("button", { type: "button", class: "btn", "data-region": id }, region.label));
     const slider = $("#fl-slider");
     slider.max = String(state.steps.length - 1);
+    buildTableTools();
 
     root.addEventListener("click", event => {
       const target = event.target.closest("button, .marker");
@@ -352,6 +482,7 @@
 
   // ------------------------------------------------------------------ start
   async function start() {
+    const initialHash = location.hash;   // writeUrl() drops the hash
     const response = await fetch(root.dataset.src || "data/register.json", { credentials: "same-origin" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
@@ -362,8 +493,10 @@
     buildSteps();
     readUrl();
     buildControls();
+    wirePatternCards();
     root.classList.add("is-ready");
     renderAll();
+    if (table.pattern && initialHash === "#fl-list-title") $("#fl-list-title").scrollIntoView({ block: "start" });
   }
 
   start().catch(error => {

@@ -60,6 +60,10 @@ Publishing remains a human decision: a merge to `main` of
   exactly and keep quotation marks inside `summary`.
 - **Watches**: change `level` only when the named `next` step is documented,
   and update `level_label` and `next` with it.
+  Optional: `level_qualifier` (shown after the label, e.g. "on our scale, not a
+  war") and `change_note` (why the level moved). Drop `change_note` once the
+  change is no longer this week's news. At the top level, `next` says what
+  moves the watch down; it is shown without the "Next:" prefix.
 - **New edition**: add it to `editions` (with `pdf`, `cover`, `pages`,
   `register_cases` and `weekly_counts` whose `week_start` dates fall on the
   timeline's weekly steps) and set `map.current_edition`. Render the cover with

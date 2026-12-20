@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<meta name="description" content="How business wallets with classical and post-quantum keys could give operators an authorised channel for containment, IT/OT separation and black start.">
+<meta name="author" content="Dr. Carsten Stöcker, Spherity Research">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Spherity Research">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://spherity.github.io/spherity-research/fault-lines/business-wallet/">
+<meta property="og:title" content="A second, authorised channel for critical operations">
+<meta property="og:description" content="How business wallets with classical and post-quantum keys could give operators an authorised channel for containment, IT/OT separation and black start.">
+<meta property="og:image" content="https://spherity.github.io/spherity-research/fault-lines/social/business-wallet-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spherity Research card: “A second, authorised channel.” Operators A and B, each with a person releasing data at the air gap and a business wallet with a classical and a post-quantum key, joined by an authorised channel; e-mail and file transfer marked unreliable.">
+<meta property="article:modified_time" content="2026-12-20">
+<meta property="article:published_time" content="2026-12-20">
+<meta property="article:author" content="Dr. Carsten Stöcker">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A second, authorised channel for critical operations">
+<meta name="twitter:description" content="How business wallets with classical and post-quantum keys could give operators an authorised channel for containment, IT/OT separation and black start.">
+<meta name="twitter:image" content="https://spherity.github.io/spherity-research/fault-lines/social/business-wallet-card.png">
+<meta name="twitter:image:alt" content="Spherity Research card: “A second, authorised channel.” Operators A and B, each with a person releasing data at the air gap and a business wallet with a classical and a post-quantum key, joined by an authorised channel; e-mail and file transfer marked unreliable.">
+<meta name="citation_title" content="A second, authorised channel for critical operations: the European Business Wallet">
+<meta name="citation_author" content="Stöcker, Carsten">
+<meta name="citation_publication_date" content="2026/12/20">
+<meta name="citation_publisher" content="Spherity GmbH">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://spherity.github.io/spherity-research/fault-lines/business-wallet/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/#article",
+   "url": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/",
+   "mainEntityOfPage": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/",
+   "headline": "A second, authorised channel for critical operations",
+   "name": "A second, authorised channel for critical operations: the European Business Wallet",
+   "description": "How business wallets with classical and post-quantum keys could give operators an authorised channel for containment, IT/OT separation and black start.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://spherity.github.io/spherity-research/#website"
+   },
+   "publisher": {
+    "@id": "https://www.spherity.com/#organization"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://spherity.github.io/spherity-research/#dr-carsten-stoecker",
+    "name": "Dr. Carsten Stöcker"
+   },
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://spherity.github.io/spherity-research/fault-lines/social/business-wallet-card.png",
+    "width": 1200,
+    "height": 630,
+    "caption": "Spherity Research card: “A second, authorised channel.” Operators A and B, each with a person releasing data at the air gap and a business wallet with a classical and a post-quantum key, joined by an authorised channel; e-mail and file transfer marked unreliable.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "acquireLicensePage": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/",
+    "creditText": "Spherity Research / Spherity GmbH",
+    "copyrightNotice": "© 2026 Spherity GmbH",
+    "creator": {
+     "@type": "Organization",
+     "name": "Spherity GmbH",
+     "url": "https://www.spherity.com/"
+    }
+   },
+   "keywords": [
+    "European Business Wallet",
+    "authorised channel",
+    "crypto agility",
+    "zero trust architecture",
+    "W3C verifiable credentials",
+    "decentralized identifiers",
+    "post-quantum signatures",
+    "IT/OT separation",
+    "black start",
+    "critical infrastructure"
+   ],
+   "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.24966780",
+    "url": "https://doi.org/10.5281/zenodo.24966780",
+    "name": "A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case",
+    "author": {
+     "@type": "Person",
+     "@id": "https://spherity.github.io/spherity-research/#dr-carsten-stoecker",
+     "name": "Dr. Carsten Stöcker"
+    }
+   },
+   "breadcrumb": {
+    "@id": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/#breadcrumbs"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/#breadcrumbs",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Spherity Research",
+     "item": "https://spherity.github.io/spherity-research/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Reading the Fault Lines",
+     "item": "https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cyber Pressure Map",
+     "item": "https://spherity.github.io/spherity-research/fault-lines/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Business Wallet",
+     "item": "https://spherity.github.io/spherity-research/fault-lines/business-wallet/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<title>European Business Wallet for Critical Operations | Spherity</title>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://spherity.github.io/spherity-research/fault-lines/business-wallet/">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../app.css">
+<style>
+/* Page-specific styles for business-wallet/ (20 Dec 2026). Uses the variables of ../app.css. */
+.bw-main{max-width:1100px}
+.bw-main p,.bw-main li{max-width:62rem}
+.bw-sec{border-top:1px solid var(--line);margin-top:2.2rem;padding-top:.4rem;scroll-margin-top:1rem}
+.bw-sec h2{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.bw-num{font-family:var(--mono);font-size:.85rem;letter-spacing:.08em;color:var(--muted)}
+.bw-short{font-size:1.12rem;color:var(--mint);margin:.1rem 0 .8rem}
+.bw-sec h3{margin-top:1.3rem}
+.bw-toc ol{list-style:none;margin:.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;max-width:62rem}
+@media (width<=760px){.bw-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (width<=420px){.bw-toc ol{grid-template-columns:1fr}}
+.bw-toc a{display:flex;align-items:center;gap:.55rem;min-height:2.6rem;padding:.35rem .6rem;border:1px solid var(--line);border-radius:3px;background:var(--navy-2);color:var(--text);text-decoration:none;font-size:.92rem}
+.bw-toc a:hover{border-color:var(--mint)}
+.bw-toc .bw-num{flex:none}
+.bw-box{max-width:62rem;border:1px solid var(--line);border-left:3px solid var(--mint);background:var(--navy-2);border-radius:3px;padding:.7rem .9rem;margin:.9rem 0}
+.bw-box p{margin:.3rem 0}
+.bw-box.bw-disclose{border-left-color:var(--orange)}
+.bw-glance{margin:.4rem 0;padding-left:1.1rem}
+.bw-glance li{margin:.35rem 0}
+.bw-legend{list-style:none;padding:0;margin:.5rem 0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.88rem}
+.bw-legend .badge{margin-right:.35rem}
+.badge.assess{color:var(--text);border-style:dashed;border-color:var(--text)}
+.bw-figure{margin:1rem 0 .4rem;border:1px solid var(--line);background:#061f33;border-radius:4px;padding:.5rem}
+.bw-figure svg{display:block;width:100%;height:auto}
+.bw-figure .bw-svg-narrow{display:none}
+@media (width<=700px){.bw-figure .bw-svg-wide{display:none}.bw-figure .bw-svg-narrow{display:block;max-width:420px;margin:0 auto}}
+.bw-figure figcaption{font-size:.82rem;color:var(--muted);margin:.5rem .2rem .1rem}
+.bw-steps{counter-reset:s;list-style:none;padding:0;margin:.6rem 0}
+.bw-steps li{counter-increment:s;position:relative;padding:.15rem 0 .15rem 2.3rem;margin:.55rem 0}
+.bw-steps li::before{content:counter(s);position:absolute;left:0;top:.1rem;width:1.6rem;height:1.6rem;display:grid;place-items:center;font-family:var(--mono);font-size:.8rem;border:1px solid var(--mint);color:var(--mint);border-radius:2px}
+.bw-do{max-width:62rem;margin:1rem 0 0;padding:.55rem .75rem;border:1px solid var(--orange);border-radius:3px;font-size:.95rem}
+.bw-do strong.bw-do-label{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#062236;background:var(--orange);border-radius:2px;padding:.08rem .35rem;margin-right:.4rem}
+.bw-table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}
+.bw-table caption{text-align:left;color:var(--muted);font-size:.82rem;padding:0 0 .35rem;caption-side:top}
+.bw-table th,.bw-table td{text-align:left;vertical-align:top;border-top:1px solid var(--line);padding:.45rem .5rem}
+.bw-table thead th{font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-size:.7rem;font-weight:600}
+.bw-table tbody th{font-weight:600}
+@media (width<=760px){
+ .bw-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .bw-table,.bw-table caption,.bw-table tbody,.bw-table tr,.bw-table th,.bw-table td{display:block;width:100%}
+ .bw-table tr{border-top:1px solid var(--line);padding:.4rem 0}
+ .bw-table th,.bw-table td{border:0;padding:.18rem 0}
+ .bw-table td[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+}
+.bw-limits li{margin:.45rem 0}
+.bw-sources{font-size:.88rem;padding-left:2.2rem}
+.bw-sources li{margin:.35rem 0;overflow-wrap:anywhere}
+.bw-meta{color:var(--muted);font-size:.85rem}
+.bw-main code{font-family:var(--mono);font-size:.85em;overflow-wrap:anywhere}
+sup.bw-ref{font-size:.72em;line-height:0}
+sup.bw-ref a{text-decoration:none}
+</style>
+</head>
+<body class="pp-page">
+<a class="skip" href="#bw-main">Skip to the content</a>
+<header class="site"> <div class="wrap">
+<nav class="kicker fl-crumbs" aria-label="Breadcrumb"><a class="brand" href="https://www.spherity.com/contact" title="Contact Spherity"><img src="../spherity-logo-white.webp" alt="Spherity: contact us" width="2000" height="1125"></a> <a href="https://spherity.github.io/spherity-research/">Spherity Research</a> <span class="fl-sep" aria-hidden="true">·</span> <a href="https://spherity.github.io/spherity-research/cyber-defence-fault-lines-weekly-briefing.html">Reading the Fault Lines</a> <span class="fl-sep" aria-hidden="true">·</span> <a href="../">Cyber Pressure Map</a> <span class="fl-sep" aria-hidden="true">·</span> <span aria-current="page">Business Wallet</span></nav>
+<h1>A second, authorised channel for critical operations. <span class="accent">Build it before the crisis, use it every day.</span></h1>
+<p class="lede">When critical systems are cut off from office IT, operators, authorities and service providers still have to talk to each other. Forecasts, schedules, instructions and emergency notices must reach the right people, and the receiver must be able to check who sent them and whether the sender may give that instruction. This page explains how business wallets could provide such a channel: authorised, crypto-agile, built on open W3C and IETF standards, and reusable in everyday processes.</p>
+<p class="meta-links"><a href="../patterns/#pqc-migration">Pattern 09: PQC and AI cryptanalysis</a> <a href="#sources">Sources</a> <a href="https://www.spherity.com/contact">Contact Spherity</a></p>
+<p class="bw-meta">Spherity Research · Dr. Carsten Stöcker · 20 December 2026</p>
+<!-- fl-sections:start --><nav class="fl-sections" aria-label="Reading the Fault Lines: pages"><ul><li><a class="fl-tab" href="../">Cyber Pressure Map</a></li><li><a class="fl-tab" href="../patterns/">Nine Patterns</a></li><li><a class="fl-tab" href="../crypto-emergency/">Emergency Planning</a></li><li><span class="fl-tab" aria-current="page">Business Wallet</span></li></ul></nav><!-- fl-sections:end --></div> </header>
+
+<main id="bw-main" class="wrap bw-main">
+
+<section aria-labelledby="bw-glance-title">
+<h2 id="bw-glance-title">At a glance</h2>
+<ul class="bw-glance">
+<li><strong>The gap.</strong> In a cyber incident or a doubt about an algorithm, critical systems are isolated and keep running. E-mail and file transfer then fail as a trusted route, because they depend on office IT and usually on one algorithm family. Coordination across organisations still has to happen.</li>
+<li><strong>The proposal.</strong> Each organisation holds a business wallet: its legal identity, the roles and mandates of its staff, and signing keys in two algorithm families, one classical and one post-quantum. A person releases data at the air gap. The receiver checks the sender, the sender's authority and both signatures, offline. Call-back and paper stay.</li>
+<li><strong>Why it holds.</strong> It applies Zero Trust to messages between organisations: no trust from network location, authority checked per message. It is crypto-agile: the algorithm can change while the identity stays.</li>
+<li><strong>Why now.</strong> Onboarding cannot be done safely after a break, over channels whose signatures are in doubt. Like black-start capability, the channel has to exist and be exercised before it is needed.</li>
+<li><strong>Why it pays.</strong> The same wallet serves sector processes, data spaces, AI agents acting for an organisation, reporting to authorities and product passports. On 11 December 2026 the European Parliament and the Council reached a political agreement on the European Business Wallets regulation. It is not yet adopted.</li>
+</ul>
+<div class="bw-box bw-disclose">
+<p><strong>Disclosure.</strong> Spherity develops wallet and identity software, including software intended for European Business Wallets. The channel described here is a proposal. It has not been tested in a sector exercise. We name no products and judge the proposal against requirements that any conformant software can meet (<a href="#what-to-do">section 11</a>).</p>
+</div>
+<p>Evidence labels used on this page:</p>
+<ul class="bw-legend">
+<li><span class="badge documented">Documented</span>an official or primary source says it</li>
+<li><span class="badge proposition">Proposal</span>our design, not tested</li>
+<li><span class="badge assess">Assessment</span>Spherity Research assessment, for example a transfer to another sector</li>
+</ul>
+<nav class="bw-toc" aria-label="Sections on this page"><ol>
+<li><a href="#problem"><span class="bw-num">01</span><span>The problem in a crisis</span></a></li>
+<li><a href="#channel"><span class="bw-num">02</span><span>How the channel works</span></a></li>
+<li><a href="#offline"><span class="bw-num">03</span><span>Offline and across the air gap</span></a></li>
+<li><a href="#agility"><span class="bw-num">04</span><span>Why it is crypto-agile</span></a></li>
+<li><a href="#zero-trust"><span class="bw-num">05</span><span>Why it fits Zero Trust</span></a></li>
+<li><a href="#standards"><span class="bw-num">06</span><span>Standards it builds on</span></a></li>
+<li><a href="#black-start"><span class="bw-num">07</span><span>Black start and the five phases</span></a></li>
+<li><a href="#everyday"><span class="bw-num">08</span><span>The same wallet in normal operation</span></a></li>
+<li><a href="#eu-status"><span class="bw-num">09</span><span>The EU Business Wallet: status</span></a></li>
+<li><a href="#limits"><span class="bw-num">10</span><span>Limits</span></a></li>
+<li><a href="#what-to-do"><span class="bw-num">11</span><span>What to do now</span></a></li>
+<li><a href="#sources"><span class="bw-num">12</span><span>Sources</span></a></li>
+</ol></nav>
+</section>
+
+<!-- 01 -->
+<section class="bw-sec" id="problem" aria-labelledby="h-problem">
+<h2 id="h-problem"><span class="bw-num">01</span>The problem in a crisis</h2>
+<p class="bw-short">The control room keeps running. The route to everyone else does not.</p>
+<p>Critical infrastructure separates its operational technology (OT), the systems that control physical processes, from office IT. In an incident, operators tighten that separation further. A worked emergency plan for the electricity sector closes the external interfaces that operation does not need, such as remote maintenance, vendor access and office links, and keeps only the links needed to observe and control the system.<sup class="bw-ref"><a href="#s1">[1]</a></sup> Its first rule is that availability comes first: a doubt about cryptography never switches the grid off; authority moves to channels that do not depend on the doubted algorithm.<sup class="bw-ref"><a href="#s1">[1]</a></sup> <span class="badge documented">Documented</span></p>
+<p>Isolation solves one problem and creates another. Operators, neighbouring operators, large customers, service providers and authorities must still coordinate across sites, departments and organisations. They exchange:</p>
+<ul>
+<li>forecasts, schedules and nominations;</li>
+<li>dispatch and control plans, and grid-stability instructions (or the equivalent in other sectors: pressure and flow set-points, routing decisions, clearing instructions);</li>
+<li>emergency notices and situation reports;</li>
+<li>warnings and orders from authorities, including the declaration of an emergency level;</li>
+<li>the contact and authority lists themselves: who may instruct whom.</li>
+</ul>
+<p>The worked case lists these as information that must stay authentic, and names the contact and authority list as critical because it says who may instruct whom in an emergency.<sup class="bw-ref"><a href="#s1">[1]</a></sup> The main threat in that plan is forged authenticity, not lost confidentiality: a forged instruction, schedule or certificate acts at once.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<h3>Why e-mail and file transfer are not enough</h3>
+<p>Today much of this traffic runs over e-mail and file transfer. Both depend on office IT, which is what an incident isolates first. Both also tend to rest on one algorithm family. In the worked case, the backup route for schedules is signed e-mail with RSA; a file-transfer route for congestion-management data requires at least the 256-bit curve P-256; and the B2B market-communication profile fixes one curve, brainpoolP256r1, with no alternative named.<sup class="bw-ref"><a href="#s1">[1]</a></sup> The plan concludes that in a doubt about the algorithm, only the telephone half of the "telephone plus verified mailbox" standard counts as independent, unless the mailbox is authenticated in another algorithm family or under a pre-shared key.<sup class="bw-ref"><a href="#s1">[1]</a></sup> <span class="badge documented">Documented</span> (from public specifications, not measured on devices)</p>
+<p>No break of a standard key size has been shown. The point is preparedness: in December 2026 several agencies urged faster migration,<sup class="bw-ref"><a href="#s1">[1]</a></sup> and ENISA wrote that it monitors how frontier AI may affect "certain categories of post-quantum algorithms".<sup class="bw-ref"><a href="#s25">[25]</a></sup> A channel that rests on one family fails with that family.</p>
+<h3>What has to be checkable</h3>
+<p>A receiver in a crisis must answer three questions before acting: Who sent this? Is that organisation, and that person, authorised to give this instruction to us? Has it been changed? A phone number on a letterhead or a sender address does not answer the second question. Network location does not answer any of them.</p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> List every message type that crosses your organisation's boundary in an emergency. Mark each as stability-critical or deferrable, and write down how the receiver checks who may send it.</p>
+</section>
+
+<!-- 02 -->
+<section class="bw-sec" id="channel" aria-labelledby="h-channel">
+<h2 id="h-channel"><span class="bw-num">02</span>How the channel works</h2>
+<p class="bw-short">One wallet per organisation, a human at the air gap, two signatures, and a receiver who checks authority.</p>
+<p><span class="badge proposition">Proposal</span> The design below follows the "overlay" path of the worked case: existing protocols and routes stay; identity, role, authority and the directory move to credentials in organisational wallets, with keys in at least two algorithm families.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+
+<figure class="bw-figure" aria-labelledby="bw-fig1-cap">
+<svg class="bw-svg-wide" viewBox="0 0 1120 790" role="img" aria-labelledby="bw-fig1-title bw-fig1-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="bw-fig1-title">The authorised channel between two operators in a crisis, and the same wallet in normal operation</title>
+<desc id="bw-fig1-desc">Operator A and operator B each have an isolated critical system that keeps running. A person releases data at the air gap to the organisation's business wallet, which holds identity, roles and mandates, a classical and a post-quantum key, and its own key management. The two wallets exchange forecasts, schedules, dispatch plans, grid-stability instructions, emergency notices, authority declarations and situation reports over an authorised channel, signed in two algorithm families. An authority also holds a wallet and declares the emergency level. The receiver checks offline who sent a message, whether the sender is authorised and whether both signatures are valid, against trust lists cached before the event. E-mail and file transfer are marked as unreliable because they depend on office IT and one algorithm. Call-back, paper code lists and pre-shared keys stay as the independent route. In normal operation the same wallet serves sector B2B processes, data spaces, trusted and safe AI, B2G reporting and registers, digital product passports and supply chains.</desc>
+<defs>
+<marker id="bwArrM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2ef0bf"/></marker>
+<marker id="bwArrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef3f7"/></marker>
+</defs>
+<rect x="0" y="0" width="1120" height="790" fill="#061f33"/>
+<text x="24" y="34" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">IN A CRISIS</text>
+<!-- authority -->
+<rect x="400" y="48" width="320" height="66" rx="4" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="1.5"/>
+<text x="560" y="73" text-anchor="middle" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">AUTHORITY / REGULATOR · WALLET</text>
+<text x="560" y="97" text-anchor="middle" fill="#eef3f7" font-size="14">declares the emergency level, sends warnings</text>
+<line x1="560" y1="114" x2="560" y2="292" stroke="#2ef0bf" stroke-width="2" marker-end="url(#bwArrM)"/>
+<!-- operator A -->
+<rect x="24" y="140" width="330" height="400" rx="4" fill="#0b2f4a" stroke="#2a6a96" stroke-width="1.5"/>
+<text x="42" y="166" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">OPERATOR A</text>
+<rect x="44" y="180" width="290" height="96" rx="3" fill="#10466b" stroke="#a9bfd0" stroke-dasharray="6 4"/>
+<text x="60" y="201" fill="#a9bfd0" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ISOLATED (OT)</text>
+<text x="60" y="226" fill="#eef3f7" font-size="17" font-weight="700">Critical system</text>
+<text x="60" y="248" fill="#eef3f7" font-size="13.5">keeps running: availability first</text>
+<text x="60" y="266" fill="#a9bfd0" font-size="12">control room, plant, network control</text>
+<line x1="189" y1="277" x2="189" y2="302" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrT)"/>
+<rect x="44" y="306" width="290" height="58" rx="3" fill="#0e3a5a" stroke="#eef3f7"/>
+<circle cx="72" cy="326" r="7" fill="none" stroke="#eef3f7" stroke-width="2"/>
+<path d="M60,352 q12,-18 24,0" fill="none" stroke="#eef3f7" stroke-width="2"/>
+<text x="96" y="330" fill="#eef3f7" font-size="14.5" font-weight="600">Human release at the air gap</text>
+<text x="96" y="350" fill="#a9bfd0" font-size="12">a person checks and releases the data</text>
+<line x1="189" y1="365" x2="189" y2="390" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrT)"/>
+<rect x="44" y="394" width="290" height="132" rx="3" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="2"/>
+<text x="60" y="416" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">BUSINESS WALLET</text>
+<text x="60" y="439" fill="#eef3f7" font-size="14">Identity · roles · mandates</text>
+<rect x="60" y="451" width="118" height="26" rx="2" fill="none" stroke="#2ef0bf"/>
+<text x="119" y="469" text-anchor="middle" fill="#eef3f7" font-size="12.5">classical key</text>
+<rect x="186" y="451" width="134" height="26" rx="2" fill="none" stroke="#2ef0bf"/>
+<text x="253" y="469" text-anchor="middle" fill="#eef3f7" font-size="12.5">post-quantum key</text>
+<text x="60" y="500" fill="#a9bfd0" font-size="12">own key management</text>
+<text x="60" y="516" fill="#a9bfd0" font-size="12">(hardware security module)</text>
+<!-- operator B -->
+<rect x="766" y="140" width="330" height="400" rx="4" fill="#0b2f4a" stroke="#2a6a96" stroke-width="1.5"/>
+<text x="784" y="166" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">OPERATOR B</text>
+<rect x="786" y="180" width="290" height="96" rx="3" fill="#10466b" stroke="#a9bfd0" stroke-dasharray="6 4"/>
+<text x="802" y="201" fill="#a9bfd0" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ISOLATED (OT)</text>
+<text x="802" y="226" fill="#eef3f7" font-size="17" font-weight="700">Critical system</text>
+<text x="802" y="248" fill="#eef3f7" font-size="13.5">keeps running: availability first</text>
+<text x="802" y="266" fill="#a9bfd0" font-size="12">control room, plant, network control</text>
+<line x1="931" y1="302" x2="931" y2="279" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrT)"/>
+<rect x="786" y="306" width="290" height="58" rx="3" fill="#0e3a5a" stroke="#eef3f7"/>
+<circle cx="814" cy="326" r="7" fill="none" stroke="#eef3f7" stroke-width="2"/>
+<path d="M802,352 q12,-18 24,0" fill="none" stroke="#eef3f7" stroke-width="2"/>
+<text x="838" y="330" fill="#eef3f7" font-size="14.5" font-weight="600">Human release at the air gap</text>
+<text x="838" y="350" fill="#a9bfd0" font-size="12">a person checks before data goes in</text>
+<line x1="931" y1="390" x2="931" y2="367" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrT)"/>
+<rect x="786" y="394" width="290" height="132" rx="3" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="2"/>
+<text x="802" y="416" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">BUSINESS WALLET</text>
+<text x="802" y="439" fill="#eef3f7" font-size="14">Identity · roles · mandates</text>
+<rect x="802" y="451" width="118" height="26" rx="2" fill="none" stroke="#2ef0bf"/>
+<text x="861" y="469" text-anchor="middle" fill="#eef3f7" font-size="12.5">classical key</text>
+<rect x="928" y="451" width="134" height="26" rx="2" fill="none" stroke="#2ef0bf"/>
+<text x="995" y="469" text-anchor="middle" fill="#eef3f7" font-size="12.5">post-quantum key</text>
+<text x="802" y="500" fill="#a9bfd0" font-size="12">own key management</text>
+<text x="802" y="516" fill="#a9bfd0" font-size="12">(hardware security module)</text>
+<!-- channel -->
+<text x="560" y="314" text-anchor="middle" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">AUTHORISED CHANNEL</text>
+<text x="560" y="333" text-anchor="middle" fill="#eef3f7" font-size="13">signed in two algorithm families; both must verify</text>
+<g font-size="13" fill="#eef3f7" text-anchor="middle">
+<rect x="384" y="346" width="98" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="433" y="364">Forecasts</text>
+<rect x="490" y="346" width="98" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="539" y="364">Schedules</text>
+<rect x="596" y="346" width="140" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="666" y="364">Dispatch plans</text>
+<rect x="384" y="380" width="204" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="486" y="398">Grid-stability instructions</text>
+<rect x="596" y="380" width="140" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="666" y="398">Emergency notices</text>
+<rect x="384" y="414" width="182" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="475" y="432">Authority declarations</text>
+<rect x="574" y="414" width="162" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="655" y="432">Situation reports</text>
+</g>
+<line x1="340" y1="460" x2="780" y2="460" stroke="#2ef0bf" stroke-width="4" marker-start="url(#bwArrM)" marker-end="url(#bwArrM)"/>
+<text x="560" y="486" text-anchor="middle" fill="#eef3f7" font-size="13">Receiver checks offline: who sent it, is the sender</text>
+<text x="560" y="504" text-anchor="middle" fill="#eef3f7" font-size="13">authorised, are both signatures valid</text>
+<text x="560" y="524" text-anchor="middle" fill="#a9bfd0" font-size="12">against trust lists cached and hash-committed before the event</text>
+<!-- email -->
+<path d="M189,540 V570 H931 V540" fill="none" stroke="#f8a86b" stroke-width="2" stroke-dasharray="7 6"/>
+<g stroke="#f8a86b" stroke-width="3"><line x1="550" y1="560" x2="570" y2="580"/><line x1="570" y1="560" x2="550" y2="580"/></g>
+<text x="560" y="600" text-anchor="middle" fill="#f8a86b" font-size="13.5">E-mail and file transfer: unreliable, they depend on office IT and on one algorithm</text>
+<text x="560" y="626" text-anchor="middle" fill="#a9bfd0" font-size="13">Call-back to a directory number, paper code lists and pre-shared keys stay as the independent route</text>
+<!-- normal operation -->
+<rect x="24" y="648" width="1072" height="126" rx="4" fill="#0b2f4a" stroke="#2ef0bf" stroke-width="1.2"/>
+<text x="42" y="674" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">IN NORMAL OPERATION · THE SAME WALLET</text>
+<g font-size="13" fill="#eef3f7" text-anchor="middle">
+<rect x="42" y="688" width="168" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="126" y="708">Sector B2B processes</text>
+<rect x="220" y="688" width="104" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="272" y="708">Data spaces</text>
+<rect x="334" y="688" width="146" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="407" y="708">Trusted / Safe AI</text>
+<rect x="490" y="688" width="218" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="599" y="708">B2G reporting and registers</text>
+<rect x="718" y="688" width="204" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="820" y="708">Digital product passports</text>
+<rect x="932" y="688" width="146" height="30" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="1005" y="708">Supply chains</text>
+</g>
+<text x="42" y="750" fill="#eef3f7" font-size="13.5">Build once, use many times: identities, roles and keys onboarded for the crisis also serve everyday processes.</text>
+</svg>
+<svg class="bw-svg-narrow" viewBox="0 0 360 1110" role="img" aria-labelledby="bw-fig1n-title bw-fig1n-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="bw-fig1n-title">The authorised channel between two operators in a crisis, and the same wallet in normal operation</title>
+<desc id="bw-fig1n-desc">Vertical version of the same diagram. Operator A: an isolated critical system keeps running; a person releases data at the air gap; the business wallet holds identity, roles, mandates and a classical and a post-quantum key with its own key management. The authorised channel carries forecasts, schedules, dispatch plans, grid-stability instructions, emergency notices, authority declarations and situation reports to operator B, whose wallet and human release pass them to its isolated system. An authority declares the emergency level through its own wallet. The receiver checks the sender, the sender's authority and both signatures offline. E-mail and file transfer are unreliable. Call-back, paper code lists and pre-shared keys stay. In normal operation the same wallet serves sector B2B processes, data spaces, trusted and safe AI, B2G reporting and registers, digital product passports and supply chains.</desc>
+<defs>
+<marker id="bwArrMn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2ef0bf"/></marker>
+<marker id="bwArrTn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#eef3f7"/></marker>
+</defs>
+<rect x="0" y="0" width="360" height="1110" fill="#061f33"/>
+<text x="16" y="24" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">IN A CRISIS</text>
+<rect x="16" y="34" width="328" height="54" rx="4" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="1.5"/>
+<text x="180" y="56" text-anchor="middle" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1">AUTHORITY / REGULATOR · WALLET</text>
+<text x="180" y="77" text-anchor="middle" fill="#eef3f7" font-size="13">declares the emergency level</text>
+<!-- A -->
+<rect x="16" y="102" width="328" height="224" rx="4" fill="#0b2f4a" stroke="#2a6a96" stroke-width="1.5"/>
+<text x="30" y="124" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">OPERATOR A</text>
+<rect x="30" y="134" width="300" height="50" rx="3" fill="#10466b" stroke="#a9bfd0" stroke-dasharray="6 4"/>
+<text x="42" y="154" fill="#eef3f7" font-size="14" font-weight="700">Critical system (isolated)</text>
+<text x="42" y="174" fill="#eef3f7" font-size="12.5">keeps running: availability first</text>
+<line x1="180" y1="185" x2="180" y2="197" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrTn)"/>
+<rect x="30" y="200" width="300" height="34" rx="3" fill="#0e3a5a" stroke="#eef3f7"/>
+<text x="42" y="222" fill="#eef3f7" font-size="13" font-weight="600">Human release at the air gap</text>
+<line x1="180" y1="235" x2="180" y2="247" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrTn)"/>
+<rect x="30" y="250" width="300" height="66" rx="3" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="2"/>
+<text x="42" y="268" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1">BUSINESS WALLET · own keys (HSM)</text>
+<rect x="42" y="280" width="112" height="24" rx="2" fill="none" stroke="#2ef0bf"/><text x="98" y="297" text-anchor="middle" fill="#eef3f7" font-size="12">classical key</text>
+<rect x="162" y="280" width="156" height="24" rx="2" fill="none" stroke="#2ef0bf"/><text x="240" y="297" text-anchor="middle" fill="#eef3f7" font-size="12">post-quantum key</text>
+<!-- channel -->
+<line x1="30" y1="330" x2="30" y2="586" stroke="#2ef0bf" stroke-width="4" marker-start="url(#bwArrMn)" marker-end="url(#bwArrMn)"/>
+<text x="50" y="352" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">AUTHORISED CHANNEL</text>
+<text x="50" y="370" fill="#eef3f7" font-size="12">two algorithm families; both must verify</text>
+<g font-size="12.5" fill="#eef3f7">
+<rect x="50" y="380" width="128" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="397">Forecasts</text>
+<rect x="186" y="380" width="128" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="196" y="397">Schedules</text>
+<rect x="50" y="410" width="264" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="427">Dispatch and control plans</text>
+<rect x="50" y="440" width="264" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="457">Grid-stability instructions</text>
+<rect x="50" y="470" width="264" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="487">Emergency notices</text>
+<rect x="50" y="500" width="264" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="517">Authority declarations</text>
+<rect x="50" y="530" width="264" height="24" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="60" y="547">Situation reports</text>
+</g>
+<text x="50" y="574" fill="#a9bfd0" font-size="11.5">checked offline against cached trust lists</text>
+<!-- B -->
+<rect x="16" y="592" width="328" height="224" rx="4" fill="#0b2f4a" stroke="#2a6a96" stroke-width="1.5"/>
+<text x="30" y="614" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="2">OPERATOR B</text>
+<rect x="30" y="624" width="300" height="66" rx="3" fill="#0e3a5a" stroke="#2ef0bf" stroke-width="2"/>
+<text x="42" y="642" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1">BUSINESS WALLET · own keys (HSM)</text>
+<rect x="42" y="654" width="112" height="24" rx="2" fill="none" stroke="#2ef0bf"/><text x="98" y="671" text-anchor="middle" fill="#eef3f7" font-size="12">classical key</text>
+<rect x="162" y="654" width="156" height="24" rx="2" fill="none" stroke="#2ef0bf"/><text x="240" y="671" text-anchor="middle" fill="#eef3f7" font-size="12">post-quantum key</text>
+<line x1="180" y1="691" x2="180" y2="703" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrTn)"/>
+<rect x="30" y="706" width="300" height="34" rx="3" fill="#0e3a5a" stroke="#eef3f7"/>
+<text x="42" y="728" fill="#eef3f7" font-size="13" font-weight="600">Human release at the air gap</text>
+<line x1="180" y1="741" x2="180" y2="753" stroke="#eef3f7" stroke-width="1.5" marker-end="url(#bwArrTn)"/>
+<rect x="30" y="756" width="300" height="50" rx="3" fill="#10466b" stroke="#a9bfd0" stroke-dasharray="6 4"/>
+<text x="42" y="776" fill="#eef3f7" font-size="14" font-weight="700">Critical system (isolated)</text>
+<text x="42" y="796" fill="#eef3f7" font-size="12.5">keeps running: availability first</text>
+<!-- email, fallback -->
+<line x1="16" y1="838" x2="344" y2="838" stroke="#f8a86b" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="16" y="860" fill="#f8a86b" font-size="12.5">E-mail and file transfer: unreliable, they</text>
+<text x="16" y="877" fill="#f8a86b" font-size="12.5">depend on office IT and on one algorithm.</text>
+<text x="16" y="902" fill="#a9bfd0" font-size="12.5">Call-back, paper code lists and pre-shared</text>
+<text x="16" y="919" fill="#a9bfd0" font-size="12.5">keys stay as the independent route.</text>
+<!-- normal -->
+<rect x="16" y="938" width="328" height="162" rx="4" fill="#0b2f4a" stroke="#2ef0bf" stroke-width="1.2"/>
+<text x="30" y="960" fill="#2ef0bf" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.2">NORMAL OPERATION · SAME WALLET</text>
+<g font-size="12" fill="#eef3f7">
+<rect x="30" y="972" width="148" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="38" y="990">Sector B2B processes</text>
+<rect x="186" y="972" width="144" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="194" y="990">Data spaces</text>
+<rect x="30" y="1004" width="148" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="38" y="1022">Trusted / Safe AI</text>
+<rect x="186" y="1004" width="144" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="194" y="1022">B2G and registers</text>
+<rect x="30" y="1036" width="148" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="38" y="1054">Product passports</text>
+<rect x="186" y="1036" width="144" height="26" rx="2" fill="#10466b" stroke="#2a6a96"/><text x="194" y="1054">Supply chains</text>
+</g>
+<text x="30" y="1086" fill="#eef3f7" font-size="12">Build once, use many times.</text>
+</svg>
+<figcaption id="bw-fig1-cap">Figure 1. The authorised channel. Our proposal, based on the overlay path of the worked case<sup class="bw-ref"><a href="#s1">[1]</a></sup>; not tested in a sector exercise. Field devices are not reached by wallets.</figcaption>
+</figure>
+
+<h3>Step by step</h3>
+<ol class="bw-steps">
+<li><strong>One business wallet per organisation.</strong> It holds the organisation's legal identity, credentials for the roles and mandates of its staff (who may represent the organisation, and for what), and signing keys in two algorithm families: a classical one and a post-quantum one, which rest on different mathematical problems. The EU proposal names the delegation of mandates to authorised representatives in its definition of a business wallet, and the managing and revoking of user authorisations among its core functions.<sup class="bw-ref"><a href="#s3">[3]</a></sup> <span class="badge documented">Documented</span> for the proposal; the two key families are our proposal.</li>
+<li><strong>Own key management.</strong> Each organisation generates and keeps its keys itself, in a hardware security module or comparable tamper-resistant device. The proposal defines such a "wallet secure cryptographic device".<sup class="bw-ref"><a href="#s3">[3]</a></sup> No central party holds the keys of everyone.</li>
+<li><strong>A person releases data at the air gap.</strong> Data leaves or enters the isolated system only after a named person has checked it. The release is a one-way, deliberate step, not a standing network connection. <span class="badge proposition">Proposal</span></li>
+<li><strong>The sender's wallet signs twice.</strong> It signs the message, or a detached signature over the message's hash, with both key families. In the overlay design, the existing message and its envelope stay unchanged and the wallet signature travels beside it, matched by message identifier.<sup class="bw-ref"><a href="#s1">[1]</a></sup> A European signature standard of June 2026 sets the acceptance rule for hybrid signatures: "Acceptance requires both signatures to be valid."<sup class="bw-ref"><a href="#s22">[22]</a></sup></li>
+<li><strong>The receiver checks authority, not only origin.</strong> Before anything passes its own air gap, the receiver verifies: the organisation's identity credential; the role or mandate credential of the person who released the message, and whether it covers this kind of instruction; whether any of these was revoked; and both signatures. All of this is checked against trust lists and directory extracts cached before the event (<a href="#offline">section 03</a>).</li>
+<li><strong>A second check for high-impact instructions.</strong> In the worked plan, an instruction with physical effect between organisations above an agreed threshold counts only with a voice call-back to the directory number and a code from a paper list, or a message authentication code under a pre-shared key.<sup class="bw-ref"><a href="#s1">[1]</a></sup> The wallet channel adds a digital proof; it does not remove that rule. In a pilot, a failed or missing wallet signature should trigger a call-back, not reject a stability-critical message by itself.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ol>
+<h3>What it does not do</h3>
+<ul>
+<li>It does not reach field devices, smart-metering gateways or control boxes. They follow their own migration track.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>It is not a telecontrol link. An operator's own telecontrol stays inside its separated network.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>It does not hold back signals that are too fast for a human step, such as the activation of balancing reserve. These run under plausibility checks and ceilings on switchable power.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Name, for each critical counterparty, the people who may release and receive instructions, and the kinds of instruction each may give. That list is the content of the role and mandate credentials later.</p>
+</section>
+
+<!-- 03 -->
+<section class="bw-sec" id="offline" aria-labelledby="h-offline">
+<h2 id="h-offline"><span class="bw-num">03</span>Offline and across the air gap</h2>
+<p class="bw-short">A crisis channel must verify without calling home.</p>
+<p>Signed credentials can, in principle, be checked without asking the issuer. The W3C Data Integrity specification states that "no network requests are required when verifying a proof" on a conforming secured document, and recommends caching where contexts or keys are referenced by URL.<sup class="bw-ref"><a href="#s10">[10]</a></sup> DIDComm Messaging v2.1 is designed to be transport-agnostic, lists "sneakernet" among possible transports, and states as a goal that it "works offline".<sup class="bw-ref"><a href="#s21">[21]</a></sup> <span class="badge documented">Documented</span></p>
+<p>That is the property a channel across an air gap needs: a signed message can be carried on a one-way link or removable medium, checked at the receiving side and released by a person, with no live connection between the two networks.</p>
+<h3>What must be in place before the event</h3>
+<p><span class="badge proposition">Proposal</span> Offline verification only works if everything the verifier needs was distributed in advance. The worked plan asks that a wallet path verify "offline against trust lists and directory extracts cached and committed by hash before the event", and add no online dependency to stability-critical processes or black start.<sup class="bw-ref"><a href="#s1">[1]</a></sup> In practice that means a signed bundle, refreshed on a schedule and held at both ends:</p>
+<ul>
+<li>the trust anchors: which issuers are recognised for identity, roles and mandates;</li>
+<li>the public keys of every counterparty, in both families, for example their DID documents;</li>
+<li>the status lists for revocation, with a stated maximum age;</li>
+<li>the algorithm policy: which algorithms are accepted, and that both must verify;</li>
+<li>the directory of authorised contacts, with call-back numbers;</li>
+<li>hash commitments to all of the above, published to several parties, so that a copy can be checked later even if a signing algorithm is in doubt.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<h3>Where online dependencies hide</h3>
+<ul>
+<li><strong>Key lookup.</strong> The common <code>did:web</code> method fetches the DID document over HTTPS, so it depends on DNS and TLS at the moment of lookup.<sup class="bw-ref"><a href="#s15">[15]</a></sup> In a crisis, use cached and hash-committed copies.</li>
+<li><strong>Revocation.</strong> Offline checks use the last status list. A credential revoked after the last refresh will still look valid. For high-impact instructions the call-back covers that gap. <span class="badge assess">Assessment</span></li>
+<li><strong>The EU directory and delivery service.</strong> The EU proposal creates a European Digital Directory as a web application with an API, run by the Commission, and a qualified electronic registered delivery service.<sup class="bw-ref"><a href="#s3">[3]</a></sup> Both are online services. The Council text asks providers for "continuous availability, redundancy and fallback mechanisms in case of service failure".<sup class="bw-ref"><a href="#s4">[4]</a></sup> That binds service providers, not control rooms.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<p><strong>Not yet specified.</strong> There is no published profile for offline verification of business-wallet messages, no post-quantum profile for business wallets, and no agreed independent fallback for them. The worked case names all three as conditions.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Test whether your verifier works with the network cable pulled. If it does not, write down every lookup it makes; each one needs a cached, hash-committed copy.</p>
+</section>
+
+<!-- 04 -->
+<section class="bw-sec" id="agility" aria-labelledby="h-agility">
+<h2 id="h-agility"><span class="bw-num">04</span>Why it is crypto-agile</h2>
+<p class="bw-short">Swap the algorithm, keep the identity.</p>
+<p>NIST defines crypto agility as "the capabilities needed to replace and adapt cryptographic algorithms" in protocols, applications, software, hardware, firmware and infrastructures while preserving security and ongoing operations.<sup class="bw-ref"><a href="#s24">[24]</a></sup> ENISA recommended on 7 December 2026 that systems be built so that it is "quite easy to change the cipher algorithm or the key length when needed", and that "Crypto hybridisation that combines two or more cryptographic methods or algorithms is recommended".<sup class="bw-ref"><a href="#s25">[25]</a></sup> <span class="badge documented">Documented</span></p>
+<p>Most channels between organisations today bind identity to one certificate in one algorithm. Changing the algorithm means a new certificate generation, a new profile and a flag day for every participant. In the worked case, the sector PKI issues and replaces one triple of certificates per market role together.<sup class="bw-ref"><a href="#s1">[1]</a></sup> A wallet separates the three things that a certificate bundles: who the organisation is, what it may do, and which key it signs with.</p>
+<table class="bw-table">
+<caption>Table 1. Where agility sits in the wallet trust stack. Mechanisms exist in each layer; profiles that require post-quantum algorithms are still missing. Status as of 20 Dec 2026.</caption>
+<thead><tr><th scope="col">Layer</th><th scope="col">Mechanism for changing the algorithm</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">Identifier and keys</th><td data-label="Mechanism">A DID document can list several verification methods; a new key is added and the old one removed while the identifier stays.<sup class="bw-ref"><a href="#s12">[12]</a></sup></td><td data-label="Status">DIDs v1.0: W3C Recommendation; v1.1: Candidate Recommendation Draft, 16 Dec 2026.<sup class="bw-ref"><a href="#s13">[13]</a></sup></td></tr>
+<tr><th scope="row">Credentials and proofs</th><td data-label="Mechanism">One credential can carry several proofs (a "proof set"). The cryptosuite is named in the proof, so it can change without changing the format. The specification describes signing one item "using RSA, ECDSA, and Falcon algorithms in parallel" so that it survives the failure of one.<sup class="bw-ref"><a href="#s10">[10]</a></sup></td><td data-label="Status">Data Integrity 1.0: W3C Recommendation. Quantum-resistant cryptosuites: First Public Working Draft, marked experimental.<sup class="bw-ref"><a href="#s14">[14]</a></sup></td></tr>
+<tr><th scope="row">Token formats</th><td data-label="Mechanism">JOSE and COSE name the algorithm in the header. ML-DSA-44, -65 and -87 are registered for both.<sup class="bw-ref"><a href="#s16">[16]</a></sup></td><td data-label="Status">RFC 9964: Proposed Standard, May 2026. VC JOSE/COSE: W3C Recommendation, 13 Oct 2026.<sup class="bw-ref"><a href="#s11">[11]</a></sup></td></tr>
+<tr><th scope="row">Exchange protocols</th><td data-label="Mechanism">Issuance and presentation protocols carry algorithm identifiers as metadata; the data-space claims protocol leaves the signature algorithm to a profile.<sup class="bw-ref"><a href="#s1">[1]</a></sup></td><td data-label="Status">OpenID4VCI and OpenID4VP: Final. Eclipse DCP v1.0: stable. No post-quantum profile.</td></tr>
+<tr><th scope="row">Trust anchors and registers</th><td data-label="Mechanism">Trust lists and directories can list new issuer keys beside old ones.</td><td data-label="Status">The EU proposal names no algorithm.<sup class="bw-ref"><a href="#s1">[1]</a></sup></td></tr>
+<tr><th scope="row">Key management</th><td data-label="Mechanism">New algorithms arrive by software or firmware update of the module.</td><td data-label="Status">Depends on the hardware; ask the vendor for an upgrade path.</td></tr>
+</tbody>
+</table>
+<h3>Two rules that make it real</h3>
+<p><strong>Both proofs must verify.</strong> Data Integrity allows a verifier to check only a subset of proofs.<sup class="bw-ref"><a href="#s10">[10]</a></sup> A crisis profile must close that door: accept a message only if the classical and the post-quantum proof are both valid, as the European signature standard requires for hybrid signatures.<sup class="bw-ref"><a href="#s22">[22]</a></sup> A verifier that accepts either proof alone is only as strong as the weaker one.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<p><strong>Algorithm policy is data.</strong> The list of accepted algorithms should be a signed, published configuration, not code. When an algorithm falls into doubt, the policy changes and the channel stays.<sup class="bw-ref"><a href="#s1">[1]</a></sup> <span class="badge proposition">Proposal</span></p>
+<h3>Honest gaps</h3>
+<ul>
+<li>A wallet is not post-quantum by itself. A wallet that supports only today's minimum profile, ECDSA with P-256, would fail together with a doubted 256-bit curve.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>The W3C quantum-resistant cryptosuites say: "This specification is experimental, do not use it in any production setting."<sup class="bw-ref"><a href="#s14">[14]</a></sup> Production use today means ML-DSA through JOSE/COSE (RFC 9964), or a profile that a sector agrees.</li>
+<li>DIDComm v2.1 names only classical algorithms (EdDSA and ECDSA signatures; X25519 and elliptic-curve key agreement).<sup class="bw-ref"><a href="#s21">[21]</a></sup> Post-quantum key encapsulation for JOSE is not yet an RFC.<sup class="bw-ref"><a href="#s1">[1]</a></sup> Confidentiality on the channel therefore still needs work.</li>
+<li>Size grows. An ML-DSA-65 signature has 3,309 bytes,<sup class="bw-ref"><a href="#s16">[16]</a></sup> against 64 bytes for ECDSA with a 256-bit curve.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Ask your wallet or PKI vendor to show an algorithm change on a test identity: add a post-quantum key, sign with both, retire the old key, and keep the identifier. Measure how long it takes.</p>
+</section>
+
+<!-- 05 -->
+<section class="bw-sec" id="zero-trust" aria-labelledby="h-zt">
+<h2 id="h-zt"><span class="bw-num">05</span>Why it fits Zero Trust</h2>
+<p class="bw-short">Being on the right network, or using the right mailbox, proves nothing.</p>
+<p>NIST SP 800-207 defines a Zero Trust Architecture (ZTA) by tenets. Among them: "Network location alone does not imply trust"; access is "granted on a per-session basis" with least privilege; access is "determined by dynamic policy", including the identity of the requester and its attributes; and "All resource authentication and authorization are dynamic and strictly enforced before access is allowed".<sup class="bw-ref"><a href="#s23">[23]</a></sup> The standard also allows identities from "a federated community".<sup class="bw-ref"><a href="#s23">[23]</a></sup> <span class="badge documented">Documented</span></p>
+<p><span class="badge assess">Assessment</span> SP 800-207 was written for access to an enterprise's resources. Applied to instructions between organisations in a crisis, its tenets translate as follows.</p>
+<table class="bw-table">
+<caption>Table 2. Zero Trust tenets (NIST SP 800-207, section 2.1) applied to the crisis channel. Our assessment.</caption>
+<thead><tr><th scope="col">Tenet</th><th scope="col">On the channel</th><th scope="col">Caveat</th></tr></thead>
+<tbody>
+<tr><th scope="row">No trust from network location (tenet 2)</th><td data-label="On the channel">A message is not trusted because it came over the isolated network, a leased line or a known mail domain. It carries its own proof of origin and authority.</td><td data-label="Caveat">The air gap stays a protection; it is no longer the proof.</td></tr>
+<tr><th scope="row">Per-session, least privilege (tenet 3)</th><td data-label="On the channel">Each message is checked on its own. A mandate covers named kinds of instruction; a credential to submit schedules does not allow an emergency curtailment order.</td><td data-label="Caveat">Roles must be defined per sector before the event.</td></tr>
+<tr><th scope="row">Dynamic policy (tenet 4)</th><td data-label="On the channel">The receiver's policy evaluates the organisation's identity, the person's role and mandate, the declared emergency level and the algorithm policy.</td><td data-label="Caveat">Offline, the policy uses cached status and may be hours old.</td></tr>
+<tr><th scope="row">Monitor posture (tenet 5)</th><td data-label="On the channel">Revocation of a credential or key, and a change of the algorithm policy, are the channel's posture signals.</td><td data-label="Caveat">Revocation reaches the receiver only with the next refresh.</td></tr>
+<tr><th scope="row">Enforce before access (tenet 6)</th><td data-label="On the channel">Verification happens before the human release into the receiving system, never after.</td><td data-label="Caveat">The human release must not become a rubber stamp; drills measure it.</td></tr>
+</tbody>
+</table>
+<p>The EU legislation points the same way. The Council's text requires a wallet access-control mechanism in which access is "controlled by real-time validation of roles and mandates", with events "bound to cryptographically verifiable proofs of authorisation, suitable for audit and legal proceedings", and with role mappings "traceable to their legitimate issuers".<sup class="bw-ref"><a href="#s4">[4]</a></sup> <span class="badge documented">Documented</span> (Council general approach of June 2026; the final agreed text was not public in the sources we checked.)</p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> For one critical instruction, write the policy the receiver applies today, in one sentence. If it mentions a network, an IP address or a mailbox, it is location-based trust.</p>
+</section>
+
+<!-- 06 -->
+<section class="bw-sec" id="standards" aria-labelledby="h-standards">
+<h2 id="h-standards"><span class="bw-num">06</span>Standards it builds on</h2>
+<p class="bw-short">Open standards, with their exact status. Several are final; the post-quantum pieces are not.</p>
+<table class="bw-table">
+<caption>Table 3. Open standards for the channel and their status as stated by the publisher, checked on 20 Dec 2026.</caption>
+<thead><tr><th scope="col">Standard</th><th scope="col">Publisher and status</th><th scope="col">Role in the channel</th></tr></thead>
+<tbody>
+<tr><th scope="row">Verifiable Credentials Data Model v2.0</th><td data-label="Status">W3C Recommendation, 15 May 2025<sup class="bw-ref"><a href="#s9">[9]</a></sup></td><td data-label="Role">Format for identity, role and mandate credentials (VC: a tamper-evident set of claims by an issuer).</td></tr>
+<tr><th scope="row">Verifiable Credential Data Integrity 1.0</th><td data-label="Status">W3C Recommendation, 15 May 2025<sup class="bw-ref"><a href="#s10">[10]</a></sup></td><td data-label="Role">Proofs embedded in the credential; proof sets for two algorithm families; offline verification.</td></tr>
+<tr><th scope="row">Securing Verifiable Credentials using JOSE and COSE</th><td data-label="Status">W3C Recommendation, 13 Oct 2026<sup class="bw-ref"><a href="#s11">[11]</a></sup></td><td data-label="Role">Credentials as signed JSON or CBOR tokens.</td></tr>
+<tr><th scope="row">Decentralized Identifiers (DIDs) v1.0 / v1.1</th><td data-label="Status">v1.0: W3C Recommendation, 19 Jul 2022<sup class="bw-ref"><a href="#s12">[12]</a></sup>; v1.1: Candidate Recommendation Draft, 16 Dec 2026<sup class="bw-ref"><a href="#s13">[13]</a></sup></td><td data-label="Role">A stable identifier whose keys can rotate (DID: decentralised identifier).</td></tr>
+<tr><th scope="row">Quantum-Resistant Cryptosuites v1.0</th><td data-label="Status">W3C First Public Working Draft, 16 Jun 2026; "experimental"<sup class="bw-ref"><a href="#s14">[14]</a></sup></td><td data-label="Role">Post-quantum Data Integrity proofs (ML-DSA, SLH-DSA and others). Not for production yet.</td></tr>
+<tr><th scope="row"><code>did:web</code> method</th><td data-label="Status">W3C Credentials Community Group draft, not a W3C standard<sup class="bw-ref"><a href="#s15">[15]</a></sup></td><td data-label="Role">DID documents hosted on a web domain; needs cached copies offline.</td></tr>
+<tr><th scope="row">RFC 9964: ML-DSA for JOSE and COSE</th><td data-label="Status">IETF Proposed Standard, May 2026<sup class="bw-ref"><a href="#s16">[16]</a></sup></td><td data-label="Role">The post-quantum signature for tokens today.</td></tr>
+<tr><th scope="row">SD-JWT VC</th><td data-label="Status">IETF Internet-Draft -28, approved, in the RFC Editor queue<sup class="bw-ref"><a href="#s17">[17]</a></sup></td><td data-label="Role">Credentials with selective disclosure.</td></tr>
+<tr><th scope="row">OpenID for Verifiable Credential Issuance 1.0 (OID4VCI)</th><td data-label="Status">OpenID Foundation, Final, 16 Sep 2025<sup class="bw-ref"><a href="#s18">[18]</a></sup></td><td data-label="Role">Issuing credentials into the wallet.</td></tr>
+<tr><th scope="row">OpenID for Verifiable Presentations 1.0 (OID4VP)</th><td data-label="Status">OpenID Foundation, Final, 9 Jul 2025<sup class="bw-ref"><a href="#s19">[19]</a></sup></td><td data-label="Role">Presenting credentials to a verifier.</td></tr>
+<tr><th scope="row">Eclipse Decentralized Claims Protocol (DCP) v1.0</th><td data-label="Status">Eclipse Foundation, release "considered to be stable"<sup class="bw-ref"><a href="#s20">[20]</a></sup></td><td data-label="Role">Organisational identity and credentials in data spaces.</td></tr>
+<tr><th scope="row">DIDComm Messaging v2.1</th><td data-label="Status">Decentralized Identity Foundation, "Working Group Approved"<sup class="bw-ref"><a href="#s21">[21]</a></sup></td><td data-label="Role">Signed and encrypted messages over any transport, including offline.</td></tr>
+<tr><th scope="row">ETSI TS 119 312 V2.1.1</th><td data-label="Status">ETSI Technical Specification, June 2026<sup class="bw-ref"><a href="#s22">[22]</a></sup></td><td data-label="Role">Cryptographic suites for trust services; hybrid signatures need both to be valid.</td></tr>
+<tr><th scope="row">NIST SP 800-207 and CSWP 39upd1</th><td data-label="Status">NIST, final (2020; 2025, updated 29 Jun 2026)<sup class="bw-ref"><a href="#s23">[23]</a></sup><sup class="bw-ref"><a href="#s24">[24]</a></sup></td><td data-label="Role">Zero Trust tenets; crypto-agility practice.</td></tr>
+</tbody>
+</table>
+<p>The EU Business Wallet is to build on the technology of the EU Digital Identity Wallets under the eIDAS framework.<sup class="bw-ref"><a href="#s7">[7]</a></sup> Which of the standards above its implementing acts will reference is not yet decided (<a href="#eu-status">section 09</a>).</p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> In procurement, ask for these open standards by name and for no dependence on a single vendor. Ask how the product will support a post-quantum profile when one is agreed.</p>
+</section>
+
+<!-- 07 -->
+<section class="bw-sec" id="black-start" aria-labelledby="h-bs">
+<h2 id="h-bs"><span class="bw-num">07</span>Black start and the five emergency phases</h2>
+<p class="bw-short">Black-start planning for trust: built in advance, exercised regularly.</p>
+<p>Grid operators already know how to restart a system without its normal infrastructure. European rules for electricity emergencies require voice communication systems with backup power and a backup control room, yearly tests of communication systems, and a test of black-start capability at least every three years (Regulation (EU) 2017/2196, Articles 41, 42, 44, 46 and 48).<sup class="bw-ref"><a href="#s30">[30]</a></sup> <span class="badge documented">Documented</span></p>
+<p><span class="badge assess">Assessment</span> Trust needs the same discipline. A channel that is set up after a break would be onboarded over the very signatures that are in doubt. The worked case says so directly: the wallet layer "must exist before a break, because onboarding ... cannot be done safely over channels whose signatures are in doubt".<sup class="bw-ref"><a href="#s1">[1]</a></sup> The picture is an analogy; it does not replace grid-restoration plans.</p>
+<p>The cryptographic emergency plan has five phases that run in parallel to the migration to post-quantum cryptography. The method is set out on <a href="../crypto-emergency/">the companion page</a>. Here is the role of the channel in each phase.</p>
+<table class="bw-table">
+<caption>Table 4. The channel in the five phases of the emergency plan. Phases after the worked case<sup class="bw-ref"><a href="#s1">[1]</a></sup>; the role of the channel is our proposal.</caption>
+<thead><tr><th scope="col">Phase</th><th scope="col">What happens</th><th scope="col">Role of the wallet channel</th></tr></thead>
+<tbody>
+<tr><th scope="row">0 Prepare (now)</th><td data-label="What happens">Inventory; a directory of who may instruct whom with call-back numbers, exchanged on paper; pre-shared keys; hash commitments; trigger levels and who declares them; a first drill.</td><td data-label="Role of the channel">Onboard the critical parties; issue role and mandate credentials; exchange and hash-commit trust anchors; pilot and drill the channel.</td></tr>
+<tr><th scope="row">1 Contain (hours)</th><td data-label="What happens">Stop accepting the doubted algorithm where a second one exists; two-channel rule for instructions with physical effect; close interfaces that operation does not need.</td><td data-label="Role of the channel">If the doubt concerns the classical family, the post-quantum proof plus call-back carries authenticity, and the reverse. Policy change, not a new channel.</td></tr>
+<tr><th scope="row">2 Operate in degraded mode (days to weeks)</th><td data-label="What happens">Operation by voice, paper and existing procedures; deferrable market processes may be suspended by the regulator; daily situation report.</td><td data-label="Role of the channel">Carries schedules, dispatch and control plans, situation reports and authority declarations between control rooms, each released by a person.</td></tr>
+<tr><th scope="row">3 Recover (weeks to months)</th><td data-label="What happens">New roots and certificate generations; devices switched to keys prepared before the event, or replaced.</td><td data-label="Role of the channel">Extended to further parties from the existing base, never introduced from nothing; new onboarding uses the out-of-band directory.</td></tr>
+<tr><th scope="row">4 Rebuild (months to years)</th><td data-label="What happens">Rules require two algorithm families, algorithm policy as data, an inventory duty and a yearly drill.</td><td data-label="Role of the channel">May become a regular channel; then voice, paper and pre-shared keys remain as the independent route.</td></tr>
+</tbody>
+</table>
+<p><strong>Who declares.</strong> In the worked plan, the regulator and the national cybersecurity authority set the trigger levels and declare and withdraw them, confirmed on a second channel against the directory.<sup class="bw-ref"><a href="#s1">[1]</a></sup> A declaration signed by the authority's wallet, in two families, is a natural payload for the channel. <span class="badge proposition">Proposal</span></p>
+<p><strong>A precedent for building in advance.</strong> In June 2023 WHO took up the EU's digital COVID-19 certification system as the first building block of a global network, to protect against "on-going and future health threats", including pandemics; by then 80 countries and territories were connected to the EU system.<sup class="bw-ref"><a href="#s26">[26]</a></sup> A trust infrastructure built for one crisis was kept for the next one.</p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Add one inject to your next crisis exercise: "the signature algorithm of our B2B channel is in doubt". Measure how long it takes to send one authenticated schedule to a partner without it.</p>
+</section>
+
+<!-- 08 -->
+<section class="bw-sec" id="everyday" aria-labelledby="h-everyday">
+<h2 id="h-everyday"><span class="bw-num">08</span>The same wallet in normal operation</h2>
+<p class="bw-short">Build once, use many times. This is what makes the channel a no-regret move.</p>
+<p>A crisis channel that is used once a year decays. A wallet that the organisation uses every day stays current: its credentials are renewed, its keys rotated and its staff trained. The identity, role and directory layer is sector-neutral under eIDAS and the proposed regulation, so one migration of that layer could serve many sectors.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<p><strong>Where the double use stops.</strong> The worked case is precise: onboarded identities, role credentials, keys in a second family and practice with policy as data carry over. The fallback role does not. A fallback is worth having because it fails independently of the main channel. Once the wallet carries everyday traffic, voice, the paper directory and pre-shared keys are needed again as the independent route.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<h3>Use cases</h3>
+<ul>
+<li><strong>Sector-specific B2B processes.</strong> Regulated data exchange between market participants, for example B2B market communication in energy, can keep its message format and transport (often AS4, an OASIS messaging standard) and add a wallet signature beside each unchanged message, in a second algorithm family. A pilot among volunteer partners needs no rule change in our reading; regular use in a regulated process needs the regulator's decision.<sup class="bw-ref"><a href="#s1">[1]</a></sup> The same pattern fits bilateral file exchange: a credential binds the partner's transfer keys to the legal person and its role, and a hybrid signature covers each file.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Data spaces.</strong> In data spaces built on connectors such as the Eclipse Dataspace Components, the participant's keys and proofs sit in the wallet layer, and protocols such as DCP carry them. The connectors must become crypto-agile themselves: in the public code read for the worked case, the key converter accepts only elliptic-curve, Edwards-curve and RSA keys, and no post-quantum path was found.<sup class="bw-ref"><a href="#s1">[1]</a></sup> DCP states that the concrete signature algorithm is not specified and lets a profile limit it.<sup class="bw-ref"><a href="#s1">[1]</a></sup> A wallet with two key families covers the participant's part; the verifier code in every connector, the issuers and the data-space profile must follow.</li>
+<li><strong>Trusted and safe AI.</strong> AI agents increasingly act for organisations. The OpenID Foundation notes that current frameworks were not built for "recursive delegation chains" or trust across domains.<sup class="bw-ref"><a href="#s27">[27]</a></sup> <span class="badge proposition">Proposal</span> The wallet can issue an agent a credential that names the agent, the scope of what it may do and an expiry; a receiver checks the agent's signature, the credential and the chain back to the legal person, and revoking the credential withdraws the authority.<sup class="bw-ref"><a href="#s1">[1]</a></sup> Data and instructions given to or produced by an agent can carry the organisation's signature, so their provenance is checkable. Instructions with physical effect still pass a human release. Delegation from a legal person to a device or service is not yet specified in the EU proposal.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>B2G: reporting to and from authorities.</strong> Under the proposal, public sector bodies must let businesses identify and authenticate, sign or seal, submit documents, and send or receive notifications with a business wallet, for reporting obligations and administrative procedures.<sup class="bw-ref"><a href="#s3">[3]</a></sup> Candidates: incident reporting, regulatory reporting, permits, and public asset and certificate registers. In the other direction, warnings and orders from authorities can be signed and checked.</li>
+<li><strong>Digital product passports.</strong> The EU ecodesign rules require that "data authentication, reliability and integrity shall be ensured" for product passports, and industrial batteries above 2 kWh, stationary storage included, need a passport from 18 February 2027 (Regulation (EU) 2024/1781, Article 11; Regulation (EU) 2023/1542, Article 77).<sup class="bw-ref"><a href="#s31">[31]</a></sup><sup class="bw-ref"><a href="#s32">[32]</a></sup> Passport data signed by the manufacturer's wallet, in two families, stays verifiable over a long product life. Spherity Research has described access-controlled passports that rely on organisational and role credentials.<sup class="bw-ref"><a href="#s29">[29]</a></sup></li>
+<li><strong>Supply chains.</strong> Supplier onboarding, signed register data and proof of who may order or certify reuse the same identities.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<h3>Across critical sectors</h3>
+<p><span class="badge assess">Assessment</span> The method was worked out for electricity. The table transfers it to other sectors. It is our assessment and has not been reviewed by operators in those sectors.</p>
+<table class="bw-table">
+<caption>Table 5. The channel by sector: what keeps running, what crosses organisations, who declares, and the everyday reuse. Spherity Research assessment.</caption>
+<thead><tr><th scope="col">Sector</th><th scope="col">Critical system that keeps running</th><th scope="col">Messages across organisations in a crisis</th><th scope="col">Who declares or instructs</th><th scope="col">Everyday reuse of the wallet</th></tr></thead>
+<tbody>
+<tr><th scope="row">Energy</th><td data-label="Critical system">Network control, generation control, protection</td><td data-label="Crisis messages">Forecasts, schedules, dispatch and control plans, grid-stability instructions, restoration coordination</td><td data-label="Who declares">Sector regulator and national cybersecurity authority with the transmission operators</td><td data-label="Everyday reuse">B2B market communication, data spaces, public asset and certificate registers, battery passports</td></tr>
+<tr><th scope="row">Water</th><td data-label="Critical system">Treatment and distribution control</td><td data-label="Crisis messages">Boil-water and supply notices, chemical and power supply requests, mutual-aid requests</td><td data-label="Who declares">Health and water authorities, civil protection</td><td data-label="Everyday reuse">Laboratory results, permits, regulatory reporting</td></tr>
+<tr><th scope="row">Health</th><td data-label="Critical system">Clinical systems, medical devices, hospital operations</td><td data-label="Crisis messages">Patient transfers, capacity reports, supply orders, public-health alerts</td><td data-label="Who declares">Health authorities</td><td data-label="Everyday reuse">Exchange between providers and laboratories, pharmaceutical supply chain, professional credentials</td></tr>
+<tr><th scope="row">Transport and logistics</th><td data-label="Critical system">Traffic and rail control, port and airport operations</td><td data-label="Crisis messages">Routing and slot changes, safety notices, priority cargo instructions</td><td data-label="Who declares">Transport authorities, infrastructure managers</td><td data-label="Everyday reuse">Consignment documents, operator licences, customs and border processes</td></tr>
+<tr><th scope="row">Telecoms</th><td data-label="Critical system">Core network and network operations centres</td><td data-label="Crisis messages">Priority-service requests, interconnection changes, outage reports</td><td data-label="Who declares">Telecoms regulator, emergency services</td><td data-label="Everyday reuse">Wholesale orders, number porting, regulatory reporting</td></tr>
+<tr><th scope="row">Finance</th><td data-label="Critical system">Payment and settlement systems</td><td data-label="Crisis messages">Settlement instructions, liquidity requests, incident notices to supervisors</td><td data-label="Who declares">Central bank and supervisors</td><td data-label="Everyday reuse">Know-your-business checks, mandates and powers of attorney, supervisory reporting</td></tr>
+<tr><th scope="row">Public administration (B2G)</th><td data-label="Critical system">Registers, emergency management systems</td><td data-label="Crisis messages">Declarations, warnings and orders; requests for support</td><td data-label="Who declares">Government crisis centres, civil protection</td><td data-label="Everyday reuse">Reporting, permits, procurement, notifications under the proposed regulation</td></tr>
+</tbody>
+</table>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Pick one everyday process with a few partners, such as a recurring report or a bilateral file exchange, and run it with wallet signatures in two families. Use the same partners in the next crisis drill.</p>
+</section>
+
+<!-- 09 -->
+<section class="bw-sec" id="eu-status" aria-labelledby="h-eu">
+<h2 id="h-eu"><span class="bw-num">09</span>The EU Business Wallet: what it is and where it stands</h2>
+<p class="bw-short">Politically agreed on 11 December 2026. Not yet adopted, and not yet technically specified.</p>
+<h3>What the proposal says</h3>
+<p>The Commission proposed a regulation establishing European Business Wallets on 19 November 2025, COM(2025) 838.<sup class="bw-ref"><a href="#s3">[3]</a></sup> <span class="badge documented">Documented</span></p>
+<ul>
+<li><strong>Definition.</strong> A digital solution that lets its owner store, manage and present the owner's identification data and electronic attestations of attributes, use signatures, seals, registered delivery and time stamps, and create, manage and delegate mandates to authorised representatives (Article 3).<sup class="bw-ref"><a href="#s3">[3]</a></sup></li>
+<li><strong>Core functions (Article 5).</strong> Among them: issue, store and present attestations; selective disclosure; qualified electronic signatures and seals; qualified time stamps; transmitting documents and data through a qualified electronic registered delivery service "capable of supporting confidentiality and integrity"; authorising several users and managing and revoking those authorisations; and a log of all transactions.<sup class="bw-ref"><a href="#s3">[3]</a></sup></li>
+<li><strong>Directory (Article 10).</strong> The Commission runs a European Digital Directory as a web application with an API for system-to-system communication.<sup class="bw-ref"><a href="#s3">[3]</a></sup></li>
+<li><strong>Public sector (Article 16).</strong> Public sector bodies must enable businesses to identify and authenticate, sign or seal, submit documents and send or receive notifications with the wallet.<sup class="bw-ref"><a href="#s3">[3]</a></sup></li>
+<li><strong>Purpose.</strong> The Commission describes the wallets as a harmonised way for companies to prove their identity, share verified documents, sign and seal, delegate others to act for them, and communicate with businesses and public administrations through a secure channel.<sup class="bw-ref"><a href="#s8">[8]</a></sup></li>
+<li><strong>Voluntary for business.</strong> The explanatory memorandum states that "the proposal does not impose any obligation on economic operators".<sup class="bw-ref"><a href="#s3">[3]</a></sup></li>
+</ul>
+<h3>Where it stands on 20 December 2026</h3>
+<ul>
+<li><strong>Council.</strong> General approach adopted in June 2026; the text put to the Council is dated 2 June 2026.<sup class="bw-ref"><a href="#s4">[4]</a></sup><sup class="bw-ref"><a href="#s1">[1]</a></sup> It adds an access-control mechanism with "real-time validation of roles and mandates" and requires that owner identification data be "cryptographically bound" to the wallet unit.<sup class="bw-ref"><a href="#s4">[4]</a></sup></li>
+<li><strong>Parliament.</strong> The industry committee (ITRE) voted on 10 September 2026; plenary confirmed the decision to enter negotiations on 7 October 2026.<sup class="bw-ref"><a href="#s5">[5]</a></sup></li>
+<li><strong>Political agreement.</strong> On 11 December 2026 the Commission welcomed "the political agreement by the European Parliament and the Council".<sup class="bw-ref"><a href="#s6">[6]</a></sup> According to the Commission, use remains voluntary for businesses; public authorities "will have to accept its core functions"; the Commission has 12 months to define the core technical requirements and specifications, and public administrations then have 2 years to enable their use. The wallets "will build on the technology and features of the EU Digital Identity Wallets".<sup class="bw-ref"><a href="#s7">[7]</a></sup></li>
+<li><strong>Not yet law.</strong> A political agreement must still be formally adopted by Parliament and Council. On 20 December 2026 the Parliament's procedure file listed no plenary vote and no adoption, and we did not find the agreed text published.<sup class="bw-ref"><a href="#s5">[5]</a></sup> Details in this section that come from the proposal or the Council text may change in the final act.</li>
+</ul>
+<h3>Relation to the EUDI wallet and eIDAS</h3>
+<p>The business wallet complements the European Digital Identity framework (Regulation (EU) No 910/2014 as amended by Regulation (EU) 2024/1183): the Council text describes it as building on that ecosystem and adding the digital management of representation rights and authorisations, and a secure channel for official documents and attestations, supported by a common directory.<sup class="bw-ref"><a href="#s4">[4]</a></sup> Business wallets must be able to exchange identification data and attestations with EUDI wallets (Article 5(1)(c)); self-employed people and sole traders may use their EUDI wallets for the registered delivery service.<sup class="bw-ref"><a href="#s3">[3]</a></sup></p>
+<h3>What it does not settle</h3>
+<ul>
+<li>Neither the proposal nor the Council text names an algorithm, post-quantum cryptography or crypto agility, as far as the worked case searched them.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>The reference architecture for personal wallets requires at least ECDSA with P-256 and refers to the European list of agreed cryptographic mechanisms; its section on wallets for legal persons was removed in view of the separate business wallet (as reported in the worked case).<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>The protocol of the registered delivery channel is left to an implementing act.<sup class="bw-ref"><a href="#s1">[1]</a></sup> The worked case does not expect business wallets in regulated market processes before about 2029.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<p><span class="badge assess">Assessment</span> The crisis channel does not have to wait for the regulation. It can be built and piloted now on open standards and on the agencies' guidance on hybrid mechanisms and crypto agility, and then aligned with the EU Business Wallet as its specifications appear. An operator that starts now builds towards the European target, not beside it.<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Sector bodies and authorities: feed crisis requirements into the technical specifications the Commission will define in the next 12 months, in particular two algorithm families, algorithm policy as data and offline verification.</p>
+</section>
+
+<!-- 10 -->
+<section class="bw-sec" id="limits" aria-labelledby="h-limits">
+<h2 id="h-limits"><span class="bw-num">10</span>Limits</h2>
+<p class="bw-short">What this proposal does not claim.</p>
+<ul class="bw-limits">
+<li><strong>A proposal, not tested.</strong> The channel and the emergency plan have not been exercised in a sector drill. The worked case states that its plan is a design that has not been exercised.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Field devices are not reached.</strong> No wallet path reaches smart-metering gateways, control boxes, security modules or other field devices. The slowest part of each sector is untouched.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>It complements, it does not replace.</strong> Call-back against a directory, paper code lists and pre-shared symmetric keys stay. They do not depend on any public-key algorithm, so they still work if both families are in doubt.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Regulated processes need the regulator.</strong> A pilot beside unchanged messages may need no rule change; regular use within a regulated process needs a decision of the regulator. A sector data-space specification of 1 December 2026, for example, allows wallet-based proofs only for processes that are not regulated.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Not post-quantum by default.</strong> Without a post-quantum profile, the channel protects only against a break of the other family.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Not yet law.</strong> The EU Business Wallet regulation is politically agreed but not adopted, and its technical specifications do not exist yet (<a href="#eu-status">section 09</a>).</li>
+<li><strong>Two stacks cost effort.</strong> Running wallet signatures beside the existing channel doubles some work for years.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li><strong>Issuers must exist.</strong> Role credentials such as "is the grid operator with identifier X" need an issuer the regulator recognises.<sup class="bw-ref"><a href="#s1">[1]</a></sup> Outside test settings, such issuers are largely missing.</li>
+<li><strong>Interest.</strong> Spherity develops wallet and identity software and has a commercial interest in this proposal. The author of the worked case declares the same interest.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ul>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Judge any wallet proposal, including this one, by an independent drill: offline verification and a measured switch-over time, evaluated by a body such as the national cybersecurity authority or the regulator.</p>
+</section>
+
+<!-- 11 -->
+<section class="bw-sec" id="what-to-do" aria-labelledby="h-do">
+<h2 id="h-do"><span class="bw-num">11</span>What to do now</h2>
+<p class="bw-short">Short steps. Most need no new rule.</p>
+<h3>Operators</h3>
+<ol>
+<li>Set up a directory of authorised contacts with call-back numbers, exchange it in person or on paper with your critical counterparties, and publish its hash.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>Sort every cross-organisation message into stability-critical and deferrable.</li>
+<li>Pilot a second signature in another algorithm family with a few partners, on one real flow, and drill it in an exercise with the network disconnected.</li>
+<li>Put crypto agility into procurement: two algorithm families, algorithm policy as data, an upgrade path in every security module.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+</ol>
+<h3>Sector bodies</h3>
+<ol>
+<li>Define the roles and mandates that may give each kind of instruction in a crisis.</li>
+<li>Write a crisis profile: accepted algorithms, both proofs required, offline verification, maximum age of status lists.</li>
+<li>Run a sector exercise that includes a doubted algorithm.</li>
+</ol>
+<h3>Authorities and regulators</h3>
+<ol>
+<li>Decide who declares a cryptographic emergency level and how the declaration is authenticated on a second channel.<sup class="bw-ref"><a href="#s1">[1]</a></sup></li>
+<li>Say whether, and under which conditions, a wallet signature beside an unchanged regulated message may be piloted.</li>
+<li>Recognise issuers for role credentials, and evaluate a pilot independently.</li>
+</ol>
+<h3>What to ask of any wallet software</h3>
+<p>Five requirements from the worked case, which any conformant product can meet:<sup class="bw-ref"><a href="#s1">[1]</a></sup></p>
+<ol>
+<li>Keys in two algorithm families, with a verifier that accepts a message only if both signatures are valid.</li>
+<li>Algorithm policy published as data.</li>
+<li>Offline verification against trust anchors cached before the event.</li>
+<li>Open standards and no dependence on one vendor.</li>
+<li>A pilot that passes a drill with offline verification and a measured switch-over time.</li>
+</ol>
+<p class="bw-do"><strong class="bw-do-label">Do now</strong> Start with step 1 for operators. It costs little, needs no software, and is useful whatever the threat turns out to be.</p>
+</section>
+
+<!-- method -->
+<section class="bw-sec" id="method" aria-labelledby="h-method">
+<h2 id="h-method">Method</h2>
+<p>This page applies the method of Spherity Research's paper on a cryptographic emergency plan for critical infrastructure, which uses the German electricity sector as the worked case,<sup class="bw-ref"><a href="#s1">[1]</a></sup> and its companion paper on a crypto-agile trust stack.<sup class="bw-ref"><a href="#s2">[2]</a></sup> The sector terms are generalised, and the transfer to other sectors is our assessment. Every standard and legislative status was checked on the publisher's page on 20 December 2026. Where we could not open a primary text ourselves, we say that it is cited in the worked case. The everyday use cases draw on Spherity Research pages on business wallets in an energy data space<sup class="bw-ref"><a href="#s28">[28]</a></sup> and on access-controlled product passports.<sup class="bw-ref"><a href="#s29">[29]</a></sup></p>
+<p>This page is analysis and a proposal. It is not operational, legal or procurement advice, and it does not claim that any algorithm is broken. Related: <a href="../crypto-emergency/">the cryptographic emergency plan</a> · <a href="../patterns/#pqc-migration">Pattern 09: PQC and AI cryptanalysis</a> · <a href="../">the map</a>.</p>
+</section>
+
+<!-- sources -->
+<section class="bw-sec" id="sources" aria-labelledby="h-sources">
+<h2 id="h-sources"><span class="bw-num">12</span>Sources</h2>
+<p class="bw-meta">All links opened on 20 December 2026 unless stated.</p>
+<ol class="bw-sources">
+<li id="s1">C. Stöcker, Spherity GmbH: "A cryptographic emergency plan for critical infrastructure: the German electricity sector as the worked case", version 1.0, report, 8 Dec 2026, CC BY 4.0. <a href="https://doi.org/10.5281/zenodo.24966780" rel="external noopener">https://doi.org/10.5281/zenodo.24966780</a> (sections 6, 7 and 10; cites Regulation (EU) 2017/2196, the ESPR and the EUDI architecture framework)</li>
+<li id="s2">C. Stöcker, Spherity GmbH: "Cryptanalytic power is concentrating: a crypto-agile trust stack for those outside the first circle of disclosure", version 1.0, report, 8 Dec 2026. <a href="https://doi.org/10.5281/zenodo.24966778" rel="external noopener">https://doi.org/10.5281/zenodo.24966778</a></li>
+<li id="s3">European Commission: Proposal for a Regulation on the establishment of European Business Wallets, COM(2025) 838 final, 19 Nov 2025; Council document 15701/25, 20 Nov 2025 (Articles 3, 5, 10, 16; explanatory memorandum). <a href="https://data.consilium.europa.eu/doc/document/ST-15701-2025-INIT/en/pdf" rel="external noopener">https://data.consilium.europa.eu/doc/document/ST-15701-2025-INIT/en/pdf</a></li>
+<li id="s4">Council of the European Union: Proposal for a Regulation on the establishment of European Business Wallets, General approach, document 9684/26, 2 Jun 2026 (Annex, access control mechanism and registered delivery). <a href="https://data.consilium.europa.eu/doc/document/ST-9684-2026-INIT/en/pdf" rel="external noopener">https://data.consilium.europa.eu/doc/document/ST-9684-2026-INIT/en/pdf</a></li>
+<li id="s5">European Parliament, Legislative Observatory: procedure file 2025/0358(COD), "Establishment of European Business Wallets", consulted 20 Dec 2026. <a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0358(COD)" rel="external noopener">https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0358(COD)</a></li>
+<li id="s6">European Commission, Shaping Europe's digital future: "Commission welcomes political agreement on European Business Wallets", 11 Dec 2026. <a href="https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets" rel="external noopener">https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets</a></li>
+<li id="s7">European Commission: press release IP/26/2812 on the political agreement on European Business Wallets, 11 Dec 2026. <a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812" rel="external noopener">https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812</a></li>
+<li id="s8">European Commission, Shaping Europe's digital future: "European Business Wallets", policy page, last update 20 Nov 2026. <a href="https://digital-strategy.ec.europa.eu/en/policies/business-wallets" rel="external noopener">https://digital-strategy.ec.europa.eu/en/policies/business-wallets</a></li>
+<li id="s9">W3C: Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025. <a href="https://www.w3.org/TR/vc-data-model-2.0/" rel="external noopener">https://www.w3.org/TR/vc-data-model-2.0/</a></li>
+<li id="s10">W3C: Verifiable Credential Data Integrity 1.0, W3C Recommendation, 15 May 2025 (sections 2.1, 4.5, 5.4, 5.14). <a href="https://www.w3.org/TR/vc-data-integrity/" rel="external noopener">https://www.w3.org/TR/vc-data-integrity/</a></li>
+<li id="s11">W3C: Securing Verifiable Credentials using JOSE and COSE, W3C Recommendation, 13 Oct 2026. <a href="https://www.w3.org/TR/vc-jose-cose/" rel="external noopener">https://www.w3.org/TR/vc-jose-cose/</a></li>
+<li id="s12">W3C: Decentralized Identifiers (DIDs) v1.0, W3C Recommendation, 19 Jul 2022 (sections 5.2, 9.7). <a href="https://www.w3.org/TR/did-core/" rel="external noopener">https://www.w3.org/TR/did-core/</a></li>
+<li id="s13">W3C: Decentralized Identifiers (DIDs) v1.1, Candidate Recommendation Draft, 16 Dec 2026. <a href="https://www.w3.org/TR/did-1.1/" rel="external noopener">https://www.w3.org/TR/did-1.1/</a></li>
+<li id="s14">W3C: Quantum-Resistant Cryptosuites v1.0, First Public Working Draft, 16 Jun 2026. <a href="https://www.w3.org/TR/vc-di-quantum-resistant/" rel="external noopener">https://www.w3.org/TR/vc-di-quantum-resistant/</a></li>
+<li id="s15">W3C Credentials Community Group: did:web Method Specification, draft, undated. <a href="https://w3c-ccg.github.io/did-method-web/" rel="external noopener">https://w3c-ccg.github.io/did-method-web/</a></li>
+<li id="s16">M. Prorock, O. Steele: RFC 9964, ML-DSA for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE), IETF, Proposed Standard, May 2026. <a href="https://www.rfc-editor.org/rfc/rfc9964" rel="external noopener">https://www.rfc-editor.org/rfc/rfc9964</a></li>
+<li id="s17">IETF: SD-JWT-based Verifiable Digital Credentials (SD-JWT VC), draft-ietf-oauth-sd-jwt-vc-28, 30 Nov 2026, state "RFC Ed Queue". <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/" rel="external noopener">https://datatracker.ietf.org/doc/draft-ietf-oauth-sd-jwt-vc/</a></li>
+<li id="s18">OpenID Foundation: OpenID for Verifiable Credential Issuance 1.0, Final, 16 Sep 2025. <a href="https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html" rel="external noopener">https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html</a></li>
+<li id="s19">OpenID Foundation: OpenID for Verifiable Presentations 1.0, Final, 9 Jul 2025. <a href="https://openid.net/specs/openid-4-verifiable-presentations-1_0.html" rel="external noopener">https://openid.net/specs/openid-4-verifiable-presentations-1_0.html</a></li>
+<li id="s20">Eclipse Foundation, Eclipse Dataspace Working Group: Eclipse Decentralized Claims Protocol v1.0 (v1.0.1 page), 2025. <a href="https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/" rel="external noopener">https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/</a></li>
+<li id="s21">Decentralized Identity Foundation: DIDComm Messaging v2.1, status "Working Group Approved", undated. <a href="https://identity.foundation/didcomm-messaging/spec/v2.1/" rel="external noopener">https://identity.foundation/didcomm-messaging/spec/v2.1/</a></li>
+<li id="s22">ETSI: TS 119 312 V2.1.1 (2026-06), Electronic Signatures and Trust Infrastructures (ESI); Cryptographic Suites, clause 6.4.1. <a href="https://www.etsi.org/deliver/etsi_ts/119300_119399/119312/02.01.01_60/ts_119312v020101p.pdf" rel="external noopener">https://www.etsi.org/deliver/etsi_ts/119300_119399/119312/02.01.01_60/ts_119312v020101p.pdf</a></li>
+<li id="s23">NIST: SP 800-207, Zero Trust Architecture, August 2020, section 2.1. <a href="https://doi.org/10.6028/NIST.SP.800-207" rel="external noopener">https://doi.org/10.6028/NIST.SP.800-207</a></li>
+<li id="s24">NIST: CSWP 39upd1, Considerations for Achieving Crypto Agility: Strategies and Practices, 19 Dec 2025, updated 29 Jun 2026 (supersedes CSWP 39). <a href="https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final" rel="external noopener">https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final</a></li>
+<li id="s25">ENISA: "Impact of AI on Post Quantum Cryptography", news item, 7 Dec 2026. <a href="https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography" rel="external noopener">https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography</a></li>
+<li id="s26">WHO: "The European Commission and WHO launch landmark digital health initiative to strengthen global health security", news release, 5 Jun 2023. <a href="https://www.who.int/news/item/05-06-2023-the-european-commission-and-who-launch-landmark-digital-health-initiative-to-strengthen-global-health-security" rel="external noopener">https://www.who.int/news/item/05-06-2023-the-european-commission-and-who-launch-landmark-digital-health-initiative-to-strengthen-global-health-security</a></li>
+<li id="s27">OpenID Foundation: "New whitepaper tackles AI agent identity challenges" (on "Identity Management for Agentic AI"), 7 Oct 2025. <a href="https://openid.net/new-whitepaper-tackles-ai-agent-identity-challenges/" rel="external noopener">https://openid.net/new-whitepaper-tackles-ai-agent-identity-challenges/</a></li>
+<li id="s28">Spherity Research: "European Business Wallet and Market Role Credentials for DPP Access Control: The energy data-X Reference Case", 11 Aug 2026, updated 7 Sep 2026. <a href="https://spherity.github.io/spherity-research/energy-data-x-ebw-market-role-credentials-dpp-access-control.html">https://spherity.github.io/spherity-research/energy-data-x-ebw-market-role-credentials-dpp-access-control.html</a></li>
+<li id="s29">Spherity Research: "Verifiable, Access-Controlled Digital Product Passports", 1 Aug 2026, updated 7 Sep 2026. <a href="https://spherity.github.io/spherity-research/verifiable-access-controlled-digital-product-passports.html">https://spherity.github.io/spherity-research/verifiable-access-controlled-digital-product-passports.html</a></li>
+<li id="s30">European Commission: Commission Regulation (EU) 2017/2196 of 24 November 2017 establishing a network code on electricity emergency and restoration, Articles 41, 42, 44, 46 and 48. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2196" rel="external noopener">https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R2196</a></li>
+<li id="s31">European Parliament and Council: Regulation (EU) 2024/1781 of 13 June 2024 establishing a framework for the setting of ecodesign requirements for sustainable products, Article 11(g). <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781" rel="external noopener">https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1781</a></li>
+<li id="s32">European Parliament and Council: Regulation (EU) 2023/1542 of 12 July 2023 concerning batteries and waste batteries, Article 77(1). <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1542" rel="external noopener">https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1542</a></li>
+</ol>
+</section>
+</main>
+
+<!-- fl-related:start --><section class="fl-related" aria-labelledby="fl-related-title"><div class="wrap"><h2 id="fl-related-title">Related Spherity Research</h2><ul><li><a href="https://spherity.github.io/spherity-research/ebw-roadmap.html">European Business Wallets: Regulation, Roadmap and Business Value</a> <span class="fl-rel-d">regulatory status and roadmap</span></li><li><a href="https://spherity.github.io/spherity-research/ebw-zero-trust-ai-agents.html">European Business Wallets as the Legal Control Plane for Zero Trust AI Agents</a> <span class="fl-rel-d">research paper</span></li><li><a href="https://spherity.github.io/spherity-research/beyond-zero-trust-m-trust-authorised-agentic-actors.html">Beyond Single-Enterprise ZTA: Multi-Trust Architectures for Authorised Agentic Actors</a> <span class="fl-rel-d">research paper</span></li><li><a href="https://spherity.github.io/spherity-research/quantum-resilient-organizational-identity.html">Quantum-Resilient Organizational Identity</a> <span class="fl-rel-d">the PQC Corridor paper</span></li><li><a href="https://spherity.github.io/spherity-research/energy-data-X-European-Business-Wallet-market-role-credentials-BESS-2026.pdf">European Business Wallet and Market Role Credentials for DPP Access Control: The energy data-X Reference Case</a> <span class="fl-rel-d">reference case (PDF)</span></li><li><a href="https://spherity.github.io/spherity-research/cryptographic-resilience-critical-infrastructure.html">Cryptographic Resilience for Critical Infrastructure</a> <span class="fl-rel-d">the research topic: two papers and a management summary</span></li></ul></div></section><!-- fl-related:end -->
+<footer class="site"> <div class="wrap">
+<p><strong>Reading the Fault Lines</strong> is a weekly briefing by <a href="https://spherity.github.io/spherity-research/">Spherity Research</a>. This page belongs to it: <a href="../">the map</a> · <a href="../patterns/">the nine patterns</a> · <a href="../crypto-emergency/">the cryptographic emergency plan</a>.</p>
+<p>Disclosure: Spherity develops wallet and identity software. This page is analysis and a proposal, not operational, legal or procurement advice. Quotations and linked sources belong to their publishers.</p>
+<p>Text: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, Spherity Research / Spherity GmbH. Spherity names and logos are not licensed. <a href="https://www.spherity.com/contact" rel="external">Contact Spherity</a></p>
+</div> </footer>
+</body>
+</html>

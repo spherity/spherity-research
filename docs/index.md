@@ -164,6 +164,7 @@ image_height: 630
     <nav aria-label="Primary navigation">
       <a class="nav-cta contact-spherity" href="https://www.spherity.com/contact" rel="external">Contact Spherity <span aria-hidden="true">↗</span></a>
       <a href="#publications">Publications</a>
+      <a href="{{ "/fault-lines/" | relative_url }}">Fault Lines</a>
       <a href="{{ "/case-studies/" | relative_url }}">Case studies</a>
       <a href="#research-scope">Research scope</a>
       <a href="#faq">FAQ</a>
@@ -189,8 +190,9 @@ image_height: 630
         <div class="hero-actions">
           <a class="button button-primary" href="#publications">Explore publications <span aria-hidden="true">↓</span></a>
           <a class="button button-ghost" href="{{ '/case-studies/' | relative_url }}">Explore case studies <span aria-hidden="true">→</span></a>
-          <a class="button button-ghost" href="https://github.com/spherity/spherity-research">View source on GitHub <span aria-hidden="true">↗</span></a>
-          <a class="button button-contact" href="https://www.spherity.com/contact" rel="external">Contact Spherity <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <a href="https://github.com/spherity/spherity-research" rel="external">Source on GitHub <span aria-hidden="true">↗</span></a>
           {% include share.html id="homepage-share" title=page.title text=page.description url=page.url %}
         </div>
       </div>
