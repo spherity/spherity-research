@@ -119,6 +119,8 @@ await cp(path.join(sourceDirectory, "assets"), path.join(outputDirectory, "asset
 
 await cp(path.join(sourceDirectory, 'dpp-explorer'), path.join(outputDirectory, 'dpp-explorer'), { recursive: true });
 await cp(path.join(sourceDirectory, 'downloads'), path.join(outputDirectory, 'downloads'), { recursive: true });
+// Reading the Fault Lines: plain HTML pages without front matter, which Jekyll copies unchanged.
+await cp(path.join(sourceDirectory, 'fault-lines'), path.join(outputDirectory, 'fault-lines'), { recursive: true });
 
 const passthroughFiles = await glob("*.{html,pdf,txt,csv,ico}", {
   cwd: sourceDirectory,
