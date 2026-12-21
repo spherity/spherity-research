@@ -149,7 +149,7 @@ select.tt-input{padding-right:1.6rem;background-image:linear-gradient(45deg,tran
 /* Spherity logo: small, white, at the start of the top line; links to the contact page (author's requests, 20 Dec 2026).
    The supplied white logo (2000 x 1125, logo area x 164-1835, y 324-800) is cropped here, so the file stays unchanged.
    Logo height = 1.15em: box width 1672/477 x 1.15em; image scaled to 2000/477 x 1.15em and shifted by the margins. */
-.kicker .brand{display:inline-block;position:relative;overflow:hidden;width:4.031em;height:1.15em;vertical-align:-.28em;margin-right:.6rem;text-decoration:none}
+.kicker .brand{display:inline-block;position:relative;overflow:hidden;font-size:1.75em;width:4.031em;height:1.15em;vertical-align:-.28em;margin-right:.6rem;text-decoration:none}
 .kicker .brand img{position:absolute;left:-.395em;top:-.781em;width:4.822em;height:auto;max-width:none}
 .kicker .brand:hover,.kicker .brand:focus-visible{opacity:.8}
 /* Nine patterns: cards on the map page and the subpage patterns/ (added 20 Dec 2026). Icons: the deck's slide-26 icons, stroke only. */
